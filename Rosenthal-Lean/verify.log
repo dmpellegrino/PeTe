@@ -1,0 +1,147 @@
+RosScale
+RosCount
+'RosCount.marked_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosCount.marked_tuples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosCount.choices_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosBlocks
+'RosBlocks.partition_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosComplex
+'RosComplex.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosReverse
+'RosReverse.reverse_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosBinom
+'RosBinom.choose_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosMarked
+'RosMarked.fixed_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosUnion
+RosExist
+'RosExist.partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosSparse
+'RosSparse.order_statistic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosSparse.le_ranked_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosBridge
+'RosBridge.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosLog
+'RosLog.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosParam
+RosUniform
+'RosUniform.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosUniform.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosUniform.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosTail
+'RosTail.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosChoice
+'RosChoice.lemma21' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosDyadic
+'RosDyadic.dyadic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosMinkowski
+'RosMinkowski.sparse_sum_from_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosGeo
+'RosGeo.geometric_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosFamily
+'RosFamily.lemma22' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosSort
+'RosSort.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosDense
+'RosDense.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosPartition
+'RosPartition.lemma23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosPartition.squared_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosAssembly
+'RosAssembly.real_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosCost
+RosRound
+'RosRound.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosRound.weight_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosRound.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosPadding
+'RosPadding.real_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosEuclid
+'RosEuclid.euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosSum
+'RosSum.direct_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosMiddle
+RosNorm
+'RosNorm.normalise' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosUpper
+'RosUpper.powered' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosMain
+'RosMain.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosMain.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosMain.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosSigns
+'RosSigns.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosRows
+'RosRows.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosKh
+'RosKh.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosKh.real' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosJSCalc
+RosJS
+'RosJS.johnson_schechtman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosJS.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosGaussian
+'RosGaussian.sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosFinal
+'RosFinal.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosFinal.gaussian_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosBudget
+'RosBudget.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosBudget.rate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosBudget.ceil_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosJensen
+'RosJensen.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosMGF
+'RosMGF.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosLow
+'RosLow.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosRandom
+RosMatrix
+'RosMatrix.net_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosNet
+'RosNet.exists_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosExtend
+'RosExtend.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosExtend.normalise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosExtend.extend_powered' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosComplete
+'RosComplete.sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosComplete.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosCheck
+def RosComplex.lp : {n : ℕ} → ℝ≥0∞ → {K : Type} → [inst : NormedAddCommGroup K] → (Fin n → K) → ℝ :=
+fun {n} p {K} [NormedAddCommGroup K] x => ‖(WithLp.equiv p (Fin n → K)).symm x‖
+def RosComplex.ros : {n : ℕ} → ℝ≥0∞ → {K : Type} → [inst : NormedAddCommGroup K] → ℝ → (Fin n → K) → ℝ :=
+fun {n} p {K} [NormedAddCommGroup K] w x => max (RosComplex.lp p x) (w * RosComplex.lp 2 x)
+def RosMain.Fits : ℝ≥0∞ → (F : Type) → [inst : NormedField F] → ℕ → ℕ → ℝ → ℝ → Prop :=
+fun p F [NormedField F] n N w D =>
+  ∃ a,
+    0 < a ∧
+      ∃ T,
+        ∀ (x : Fin n → F),
+          a * RosComplex.ros p w x ≤ RosComplex.lp p (T x) ∧ RosComplex.lp p (T x) ≤ a * D * RosComplex.ros p w x
+def RosUpper.target : ℝ → ℝ → ℕ → ℝ :=
+fun p w n => min (↑n ^ (p / 2)) (↑n + w ^ (2 * p) * ↑n ^ (p - 1))
+def RosMain.Optimal : ℝ≥0∞ → (F : Type) → [inst : NormedField F] → ℕ → ℝ → ℝ → ℝ → ℝ → Prop :=
+fun p F [NormedField F] n w D c H =>
+  ∃ N, IsLeast {M | Fits p F n M w D} N ∧ c * target p.toReal w n ≤ ↑N ∧ ↑N ≤ H * target p.toReal w n
+RosComplete.sections {p : ℝ} (hp : 2 < p) : ∃ C, 1 ≤ C ∧ RosMiddle.Sections p C
+RosJS.johnson_schechtman {p : ℝ≥0∞} [Fact (1 ≤ p)] (hp : 2 < p.toReal) : JS p
+theorem RosenthalTheoremA : ∀ (p : ℝ≥0∞) [inst : Fact (1 ≤ p)],
+  2 < p.toReal →
+    (∃ D₀ H,
+        1 ≤ D₀ ∧
+          1 ≤ H ∧
+            ∀ D ≥ D₀,
+              ∃ c,
+                0 < c ∧ ∀ (n : ℕ), 0 < n → ∀ (w : ℝ), 0 ≤ w → w ≤ 1 → Optimal p ℝ n w D c H ∧ Optimal p ℂ n w D c H) ∧
+      ∀ (D : ℝ),
+        1 ≤ D →
+          ∃ c,
+            0 < c ∧
+              ∀ (n N : ℕ),
+                0 < n → ∀ (w : ℝ), 0 ≤ w → w ≤ 1 → Fits p ℝ n N w D ∨ Fits p ℂ n N w D → c * target p.toReal w n ≤ ↑N :=
+fun p [Fact (1 ≤ p)] hp => ⟨RosComplete.theoremA p hp, fun x hD => RosJS.lower hp hD⟩
+'RosComplete.sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosJS.johnson_schechtman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosenthalTheoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
