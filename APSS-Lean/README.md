@@ -1,6 +1,6 @@
 # APSS conjectures — Lean formalization
 
-Companion formalization for *Norms of structured random matrices and a probabilistic Pitt theorem*, by Daniel M. Pellegrino and Eduardo V. Teixeira.
+Companion formalization for *The Adamczak–Prochno–Strzelecka–Strzelecki conjectures and a probabilistic Pitt theorem*, by Daniel M. Pellegrino and Eduardo V. Teixeira.
 
 ## Scope
 
