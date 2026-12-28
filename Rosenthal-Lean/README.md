@@ -1,4 +1,21 @@
-# Optimal embeddings of finite-dimensional Rosenthal spaces
+# Optimal embeddings of finite-dimensional Rosenthal spaces — Lean formalization
+
+Daniel M. Pellegrino and Eduardo V. Teixeira · Lean 4.19.0
+
+## Latest certificate: manuscript V48 (checkpoint 19, 28 December 2026)
+
+[Open the updated formalization (V48)](V48/README.md).
+
+- Theorem A (arbitrary nonincreasing weights, both scalar fields, sharp dimension bounds and distortion thresholds): [RosWeightedMainV48.lean](V48/RosWeightedMainV48.lean).
+- Theorem B (critical distortion and quantitative example, both scalar fields): same terminal module.
+- Euclidean-section corollary, including both sharp examples: [RosWeightedGeomCorollaryFinal.lean](V48/RosWeightedGeomCorollaryFinal.lean).
+- Symmetric-basis corollary: [RosWeightedSymmetricBasisSectionSize.lean](V48/RosWeightedSymmetricBasisSectionSize.lean), conditional on the explicit classical JMST classification and FLM distortion-reduction conclusions.
+
+The main theorems and geometric corollary are certified without additional axioms; the two classical inputs to the final corollary are not formalized here. The updated project contains 286 Lean modules, a [build script](V48/build.sh) and the [verification log](V48/verification-19.log). The earlier equal-weight certificate remains below and in this directory.
+
+---
+
+## Optimal embeddings of finite-dimensional Rosenthal spaces
 
 Lean 4.19.0 · Theorem A of *Optimal embeddings of finite-dimensional Rosenthal spaces* by Daniel M. Pellegrino and Eduardo V. Teixeira
 
