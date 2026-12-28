@@ -1,0 +1,2129 @@
+Lean 4.19.0 / Mathlib v4.19.0 (c44e0c8ee63ca166450922a373c7409c5d26b00b)
+Strict -DwarningAsError=true; only actual project and Mathlib dependencies.
+
+BoxDualNorm.lean: PASS, 3 reports, sha256=b221c5e03dc01581c32fd67a9b8322802adb56e0e38c3645307de072bada3d1f
+FarmerJohnson.BoxDualNorm.coefficients_abs_le_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxDualNorm.coefficients_powered_le_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxDualNorm.norm_floor_bound [Classical.choice, Quot.sound, propext]
+
+BoxGradient.lean: PASS, 4 reports, sha256=cffb27ebf1d2406a967cafefcebe84ed8de635167714b054fee853df0a8e1a52
+FarmerJohnson.BoxGradient.coordinate_line_derivative [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxGradient.coordinate_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxGradient.gradient_endpoint_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxGradient.gradient_powered_le [Classical.choice, Quot.sound, propext]
+
+BoxLatticeTransfer.lean: PASS, 6 reports, sha256=9d3073a8c15301e5a8662d62b45f35a0bcec0bc354a7984c7721e9db18525da5
+FarmerJohnson.BoxLatticeTransfer.extend_label_scalar [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxLatticeTransfer.lattice_box_numerical [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxLatticeTransfer.ordinaryDenominator_le_global_scalar [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxLatticeTransfer.vector_pair_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxLatticeTransfer.vector_test_root_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.admissible_on_fintype [Classical.choice, Quot.sound, propext]
+
+BoxLimitRecovery.lean: PASS, 5 reports, sha256=b7135ebbc1f24bd60f0d30120c4094f4fe20827d7eb3f18217ba44fb8dca41d6
+FarmerJohnson.LinearRecovery.linearAdmissible_of_squareBox_endpoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.linearAdmissible_of_squareBox_estimates [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.linearAdmissible_of_squareBox_finite [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.squareBoxLambda_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.square_box_limit [Classical.choice, Quot.sound, propext]
+
+BoxMinkowski.lean: PASS, 1 reports, sha256=a72ec0ff8a9cddc753e31bd82add2f94fee43b53ebd0189b2a519e4851952f28
+FarmerJohnson.BoxMinkowski.weighted_root_bound [Classical.choice, Quot.sound, propext]
+
+BoxSegments.lean: PASS, 5 reports, sha256=32fd6831b2cb96fc128cca244ca5c5b789213ae41c2f9123282875eeed752892
+FarmerJohnson.BoxSegments.direction_mass [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxSegments.finish_bound [Quot.sound, propext]
+FarmerJohnson.BoxSegments.point_difference [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxSegments.starts_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxSegments.total_mass [Classical.choice, Quot.sound, propext]
+
+BoxTelescoping.lean: PASS, 4 reports, sha256=bb75926cc117ba23aa248bd1cc7de6487f3066307e52e0c8d491977465967fb4
+FarmerJohnson.BoxTelescoping.diff_powered_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxTelescoping.diff_step_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxTelescoping.normalized_diff_powered_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxTelescoping.slope_bound [Classical.choice, Quot.sound, propext]
+
+CKAffineChart.lean: PASS, 2 reports, sha256=f0ae4ed4061553e086d5b7c65b23c293281c0c60552db262a0d088d7110223c4
+FarmerJohnson.CK.augmentedVector_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_affine_isometric_chart [Classical.choice, Quot.sound, propext]
+
+CKBadSlotDecrease.lean: PASS, 3 reports, sha256=e51ea1642daa8da4bc8e042e3502ebe0209918047b7eeaeacc478f092876b99f
+FarmerJohnson.CK.badSlots_decrease [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.retained_bad_slot [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.retained_girth [Classical.choice, Quot.sound, propext]
+
+CKBadSlots.lean: PASS, 3 reports, sha256=9eff1a076e5be325cda03fb954ab3ef8887ee9b6e34b9152b0119f348f54406b
+FarmerJohnson.CK.edge_has_slot [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.highGirth_of_zero_slots [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_badSlots [Classical.choice, Quot.sound, propext]
+
+CKBinomialExpansionBound.lean: PASS, 2 reports, sha256=6a6814acd5c0400817109cb9d42ea3eef7c586b2ea0f4f506659001a29c24f92
+FarmerJohnson.CK.shortChooseSum_pow32_le_choose [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.shortChooseSum_pow_le_choose [Classical.choice, Quot.sound, propext]
+
+CKBinomialNumeric.lean: PASS, 3 reports, sha256=9720598beb789d45edf21c85e206498f1551e140bbc08f6d8d4e53e81bbf6c28
+FarmerJohnson.CK.choose_le_choose_between [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.choose_le_choose_to_half [Quot.sound, propext]
+FarmerJohnson.CK.shortChooseSum_pow32_le_choose_of_power_bounds [Classical.choice, Quot.sound, propext]
+
+CKBoundedDegreeBalls.lean: PASS, 7 reports, sha256=49afbd948d6ea73f15d93541d59b8e099fa8ac76ce2faf6ed63cf2c760891872
+FarmerJohnson.CK.liftBaseOf_injOn_closedNeighbors [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.lift_closedNeighbors_card_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.lift_nearVertices_card_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_closedNeighbors [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_nearVertices_of_walk [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.nearVertices_card_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.shortWalk_of_mem_nearVertices [Classical.choice, Quot.sound, propext]
+
+CKBoxCover.lean: PASS, 2 reports, sha256=1f01745eaca098037841e27d8c3a3836221ee1d3b3b319e98ef7f640dc70d7a8
+FarmerJohnson.CK.profile_expansion_rate [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profile_total_le_boxes [Classical.choice, Quot.sound, propext]
+
+CKBoxSum.lean: PASS, 2 reports, sha256=3fefab5b7529b2d5fa41cfb1e98ef112af8a1e820caa8af0ba2c3de124f7893c
+FarmerJohnson.CK.boxMass_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profileTerm_nonneg [Classical.choice, Quot.sound, propext]
+
+CKBumps.lean: PASS, 8 reports, sha256=d860b4ed59822ad0610c645e9de6f3e6895664694472c471e76cd6406d4a629b
+FarmerJohnson.CK.exists_disjoint_bumps [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_raw_bumps [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.marginBump_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.marginBump_disjoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.marginBump_eq_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.marginBump_tsupport_closed_region [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.marginBump_tsupport_disjoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.marginBump_unit [Classical.choice, Quot.sound, propext]
+
+CKChooseAnalytic.lean: PASS, 5 reports, sha256=870d799104d7b2d919f8acf0b3d97c967a434c99c63db9f970ac7461b5aef656
+FarmerJohnson.CK.choose_ge_div_pow [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.shortChooseSum_le_exp [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.shortChooseSum_le_generating [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.shortChooseSum_le_pow_four [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.shortChooseSum_le_pow_three [Classical.choice, Quot.sound, propext]
+
+CKCompactGlue.lean: PASS, 5 reports, sha256=74c9d60d29d88b940380b1834c325e3ae135525e5b44df6c8b5ba2c482f9b44d
+FarmerJohnson.CK.ckGlueMap_range_subset [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ckGlueMap_relativelyCompact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.scaledCompactImage_compact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.scaledCompactImage_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.small_union_totallyBounded [Classical.choice, Quot.sound, propext]
+
+CKCompatibleCutMetric.lean: PASS, 3 reports, sha256=0132e21e94c7c03c8c0e2fc9e0a3d69f5094b898a04447aee5e8685527e6bae5
+FarmerJohnson.CK.cut_pair_strict [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.cuts_incompatible_of_strict [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weighted_compatible_cut_fourPoint [Classical.choice, Quot.sound, propext]
+
+CKCutoffEstimate.lean: PASS, 3 reports, sha256=c1572693b90ea562b7f9362c15ba3907ba48f2aeaa81b3786ae8448e3171bfb8
+FarmerJohnson.CK.cutoff_product_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.cutoff_product_dist_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.cutoff_product_smooth [Classical.choice, Quot.sound, propext]
+
+CKCutoffPlacement.lean: PASS, 11 reports, sha256=20090b0728d885482ec4f9354ddd5f8007e2ad56b97b962d1ba4369c603140e4
+FarmerJohnson.CK.cutoffLeft_ge [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.cutoffLeft_monotone [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_placed_cutoffs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.placedCutoff_disjoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.placedCutoff_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.placedCutoff_locallyFinite [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.placedCutoff_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.placedCutoff_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.placedCutoff_tsupport [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.placedCutoff_unit [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.placedCutoff_zero [Classical.choice, Quot.sound, propext]
+
+CKEdgeCharts.lean: PASS, 6 reports, sha256=2e811c2492da724301fb9bc4a6a550642031f2482d9bddebc79a5ca175029711
+FarmerJohnson.CK.EdgePoint.edgeChart_cover [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.edgeChart_interior [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.edgeChart_length [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.edgeChart_route [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.edgeChart_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.segment_position [Classical.choice, Quot.sound, propext]
+
+CKEdgeCone.lean: PASS, 4 reports, sha256=530de4c5ec23d3af67434d1c44661a7fc5925fe998cdff0e7d10a868281e42d7
+FarmerJohnson.CK.forest_edge_cone [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.short_edge_cone [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_adj_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_edge_cone [Classical.choice, Quot.sound, propext]
+
+CKEdgeExpansion.lean: PASS, 4 reports, sha256=0529b152d8ec085a0666038df2baabfb7c4450d35de9658d54610d54949c6deb
+FarmerJohnson.CK.boundaryCount_le_degree [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.closedNbrs_card_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.cubic_edge_expansion_neighborhood [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.cubic_expander_fiber_oscillation [Classical.choice, Quot.sound, propext]
+
+CKEdgeGeodesic.lean: PASS, 8 reports, sha256=9c4cc33c384cd161e2db6f6ebdc38206da581570ae81fc71db0f2516b28d7283
+FarmerJohnson.CK.EdgePoint.exists_geodesic_split [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_access [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_append [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_chart [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_edge [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_reverse [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_route [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_zero [Classical.choice, Quot.sound, propext]
+
+CKEdgeInterpolation.lean: PASS, 7 reports, sha256=7b0d04ece0fd54e05a77b58c9d7923060f0c989dbf11351fe26dd0f08e4b0677
+FarmerJohnson.CK.edgeInterpolation_dist_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.edgeInterpolation_length [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.edgeInterpolation_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.edgeInterpolation_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.edgeInterpolation_sub [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.edgeInterpolation_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.edge_chart_cover_compact [Classical.choice, Quot.sound, propext]
+
+CKEdgeLabels.lean: PASS, 3 reports, sha256=5ecea2ef649ef449edf3f145c5b994b73e308ab62fb30581353ecbfe8597858d
+FarmerJohnson.CK.EdgePoint.graphLabel_dist_access [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.graphLabel_dist_le_route [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.graphLabel_norm_le [Classical.choice, Quot.sound, propext]
+
+CKEdgeMetric.lean: PASS, 12 reports, sha256=6d8426219de23081c41372369faffa882aabb0b939f8b99bef0af832cb2729e7
+FarmerJohnson.CK.EdgePoint.Route.code_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.edgeMetric [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.eq_of_metricDist_eq_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.exists_route_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.metricDist_comm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.metricDist_le_cost [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.metricDist_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.metricDist_self [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.metricDist_triangle [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.metricDist_vertex [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.routeValues_bddBelow [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.routeValues_nonempty [Classical.choice, Quot.sound, propext]
+
+CKEdgeRealization.lean: PASS, 4 reports, sha256=281251d947e5ca35285ecac185f90495f1020e9d493b01ca317288f5a124a41e
+FarmerJohnson.CK.EdgePoint.edgeChart_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.edgeCompact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.edgeVertex_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.graphLabel_lipschitz [Classical.choice, Quot.sound, propext]
+
+CKEdgeRoutes.lean: PASS, 7 reports, sha256=032d4be535e179b831cf5a2d5d349dbedaa6a1b53078a8da6712070ce1fd5313
+FarmerJohnson.CK.EdgePoint.Route.cost_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.Route.cost_reverse [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.Route.exists_comp_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.access_interior_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.access_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.access_pos_interior [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.port_triangle [Classical.choice, Quot.sound, propext]
+
+CKEdgeSideConsistency.lean: PASS, 2 reports, sha256=908f16637839abfa7aefec4bde092c4d77bd095d80eb37266cc96c306e4df3b4
+FarmerJohnson.CK.edge_same_side [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.opposite_cones_same_edge [Classical.choice, Quot.sound, propext]
+
+CKEdgeSplitFourPoint.lean: PASS, 2 reports, sha256=9610dba1ee6758c79bf291f6939b3bcdafd33a213bf46e13ab9cfb011dfaf441
+FarmerJohnson.CK.edge_split_triplet_fourPoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.three_pairings_of_fourPointOn [Classical.choice, Quot.sound, propext]
+
+CKExpanderOscillation.lean: PASS, 4 reports, sha256=96d8b8546abaebe3d539edea78b08f49bff8708629efc80a8a017f9a01afe630
+FarmerJohnson.CK.expander_fiber_oscillation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fiberMoment_mean_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mean_deviation_le_moment [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.rpow_add_two_bound [Classical.choice, Quot.sound, propext]
+
+CKExpanderTail.lean: PASS, 4 reports, sha256=7a749a57687d0b1f44258f1b8a9035f5627d333c8d20026a0a044d34d6b62a79
+FarmerJohnson.CK.absTail_geom [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.absTail_probability [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.closedNbrs_upperTail_succ [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.upperTail_geom [Classical.choice, Quot.sound, propext]
+
+CKExpansionProfiles.lean: PASS, 10 reports, sha256=e5803459ab2f015ac79c3a1b7bbd9aaf1000db0892e0e7929c0094eb730654d7
+FarmerJohnson.CK.exists_balanced_max_profile [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.four_slice_le_card_of_nonzero_weight [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftSlice_card_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftSlice_excess_le_total [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftSlice_subset [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profile_imbalance_le_excess [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profile_imbalance_lt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profile_le_of_nonzero_weight [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.source_le_target_of_nonzero_weight [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.stdK4_badExpansion_balanced_union_bound [Classical.choice, Quot.sound, propext]
+
+CKExpansionReindex.lean: PASS, 5 reports, sha256=b5054b1b51e24e9703e7391940db6459b2038bce83f5ce595ce9867fa6bdeada
+FarmerJohnson.CK.closedNbrs_card_equiv [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.closedNbrs_growth_equiv [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.closedNbrs_map_equiv [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_map_equiv_iff [Quot.sound, propext]
+FarmerJohnson.CK.numbered_fiber_expansion [Classical.choice, Quot.sound, propext]
+
+CKExpansionUnion.lean: PASS, 12 reports, sha256=b358967b1740de7d4fb379abcd8d0f247de722fa7e2e49b328d6e7d93b616c47
+FarmerJohnson.CK.badExpanded_implies_small_neighborhood [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.badNeighborhoodPairEvent_mass [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_false [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_pi_events [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftSlice_map_subset_closedNbrs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_liftSlice [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.outsideNbrs_card_le_boundary [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.stdK4Adj_symm [Quot.sound, propext]
+FarmerJohnson.CK.stdK4_badExpansion_union_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.witnessAllEdgeEvent_mass [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.witnessEdgeEvent_mass [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.witnessEdgeEvent_of_closedNbrs [Classical.choice, Quot.sound, propext]
+
+CKFarAuxChoices.lean: PASS, 7 reports, sha256=54f79490db21617a75ab1950cc40134ded60c6fddb875722234898bf2ec5f3e7
+FarmerJohnson.CK.auxFar_of_not_near [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.auxNearIndices_card_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.auxNearIndices_contains_self [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.auxNearVertices_card_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.card_preimage_finset_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.farAuxIndices_card_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.farAuxIndices_ne [Classical.choice, Quot.sound, propext]
+
+CKFiberLift.lean: PASS, 5 reports, sha256=9120efaab8664ff19634cfb1dfa62a0f7477818a5c134330cdfdf7baae589743
+FarmerJohnson.CK.fiber_mean_matching [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.independent_fiber_comparison [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.uniformFiberMass_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedLp_scale [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedLp_uniform_moment [Classical.choice, Quot.sound, propext]
+
+CKFiberTest.lean: PASS, 5 reports, sha256=bbd402bf0d956f51074c7d25f983552d2f92b8ffc65d15f832a89d2e145ea039
+FarmerJohnson.CK.fiberErrorConstant_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fiber_test_admissible_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fiber_test_denominator_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fiber_test_numerator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fiber_test_scalar_bound [Classical.choice, Quot.sound, propext]
+
+CKFiniteCriterion.lean: PASS, 3 reports, sha256=a6cc6e2fb4bfc2da413f8e804355fde02a972dd2a81011ca4a9e295abc05a8a2
+FarmerJohnson.CK.finiteCriterion_of_frequent [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finite_good_lift [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.metricGraphAvailability_of_finite_criterion [Classical.choice, Quot.sound, propext]
+
+CKFiniteEventProduct.lean: PASS, 8 reports, sha256=d8ed0f63f0bcce5a801e8eddd2b158f13f6054ea01f83fecb42ff9a31a12c987
+FarmerJohnson.CK.finiteEventMass_complementary_coordinates [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_congr [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_equiv [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_fst [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_prod [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_restrict_coordinates [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_snd [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_true [Classical.choice, Quot.sound, propext]
+
+CKForestBranch.lean: PASS, 4 reports, sha256=65e654f69efe388be1e13e61e4a81d95254d4d95f83e481f03ea3e9f4485c570
+FarmerJohnson.CK.forest_branch_paths [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.forest_distinct_heads_no_common [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.forest_head_diverge_path [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.forest_prefix_unique [Classical.choice, Quot.sound, propext]
+
+CKForestFourPoint.lean: PASS, 3 reports, sha256=5ac3ccd333afad26cedb687c1b6df342585dd74a7cf021edb0b3a06cfb5d958c
+FarmerJohnson.CK.walk_prefix_compare [propext]
+FarmerJohnson.CK.weightedDist_eq_path_weight [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_forest_fourPoint [Classical.choice, Quot.sound, propext]
+
+CKForestPathFourPoint.lean: PASS, 2 reports, sha256=96c7f1d845fb1901a0d8031430616b06229887e80beec8df4187793f885f1a18
+FarmerJohnson.CK.forest_path_weight_le_walk [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.forest_paths_fourPoint [Classical.choice, Quot.sound, propext]
+
+CKFourPointReduction.lean: PASS, 1 reports, sha256=fd6bf3789e4f9bacda50d59da9979422eacc409259ec0502d72022bd9022bcf4
+FarmerJohnson.CK.metricGraphAvailability_of_liftFourPoint [Classical.choice, Quot.sound, propext]
+
+CKFrequentConclusion.lean: PASS, 1 reports, sha256=8dc2810fe97d50fa9623677c6723a6245f9df94a64beae63e0fbde32f0cda77f
+FarmerJohnson.CK.metricGraphAvailability_of_frequent_girth [Classical.choice, Quot.sound, propext]
+
+CKFullGlue.lean: PASS, 2 reports, sha256=896b57f2ec776428e076d1a4789ba27e5a16e74e4595e802976926549f961b76
+FarmerJohnson.CK.ck_glue_full [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_points_off [Classical.choice, Quot.sound, propext]
+
+CKGlueBlocks.lean: PASS, 9 reports, sha256=3a3371b298b08ef366389ab4f639b56daea8acbc6a7ffdd3cf925fb35e1f0f81
+FarmerJohnson.CK.ckBlock_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ckBlock_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ckBlock_tsupport_subset [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.evaluation_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.evaluation_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.pointEvaluation_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.pointEvaluation_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.scaledEvaluation_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.scaledEvaluation_smooth [Classical.choice, Quot.sound, propext]
+
+CKGlueTheorem.lean: PASS, 7 reports, sha256=1f51f0a2aa63cf1141947d83489d7e7f16f3beac37ba88e9981af9ba71a33691
+FarmerJohnson.CK.ckGlueMap_chart [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ckGlueMap_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ckGlueMap_disjoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ckGlueMap_locallyFinite [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ckGlueMap_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ckGlueMap_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ck_glue_with_cutoffs [Classical.choice, Quot.sound, propext]
+
+CKGoodIncoming.lean: PASS, 1 reports, sha256=b2625460876422d97cb8eb14cdbff637702ab4aa11511baed10efad615432bac
+FarmerJohnson.CK.admissible_incoming [Classical.choice, Quot.sound, propext]
+
+CKGoodSwitch.lean: PASS, 4 reports, sha256=81c5b214418dcdb897fe929bc5cd7e671ee4d3aff28f98cbd5b2e53804bc8b1b
+FarmerJohnson.CK.admissible_count [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.admissible_retain [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.swapGood_decreases [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.swapGood_val [Classical.choice, Quot.sound, propext]
+
+CKGraphAvailability.lean: PASS, 5 reports, sha256=d6d93e37a9b364ff62ecaad024ba790ee69cedeb0f44e2eed8edb93dd330ffaf
+FarmerJohnson.CK.ck_testing_of_metric_graphs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_ck_smooth_all_failure_of_metric_graphs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_ck_to_realL2_smooth_all_failure_of_metric_graphs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fiber_sup_tests_of_metric_graph_availability [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finite_sup_norm_testing_of_metric_graphs [Classical.choice, Quot.sound, propext]
+
+CKGraphMetricBridge.lean: PASS, 1 reports, sha256=1f225cfb224cf77d43c054c74dfa098ecd7cb248ce8e0ccd79626700589b7763
+FarmerJohnson.CK.graph_realisaton_to_fiber_sup_test [Classical.choice, Quot.sound, propext]
+
+CKHypergeometric.lean: PASS, 6 reports, sha256=c89fb79982b21840321b021a992e6fde59fdf1b0d08fca7073a3cf201ca75b54
+FarmerJohnson.CK.card_perm_inclusion [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.card_perm_total [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_perm_map_of_card_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_card_subtype [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.perm_image_stabilizer_card_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.permutation_subset_mass [Classical.choice, Quot.sound, propext]
+
+CKIncomingSwitch.lean: PASS, 10 reports, sha256=db41a9b97aec2bb43e877c884c5e9f7d9b5cd8eadb02c1d6e08fc8c1c79b7c83
+FarmerJohnson.CK.cycle_detour_subset [Quot.sound, propext]
+FarmerJohnson.CK.incomingIndices_card_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.incomingLabels_card_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.incoming_label_of_bad_far [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.incoming_near_of_bad_far [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_incomingIndices [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_incomingLabels [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.old_edge_retained_in_switch [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchAssignment_at_left [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchAssignment_at_right [Classical.choice, Quot.sound, propext]
+
+CKK4Conclusion.lean: PASS, 3 reports, sha256=abde89c966e89e956a93935ab169d9b7b1b26e40ce2d78b76341cfc2a60ef2eb
+FarmerJohnson.CK.ck_failure_of_frequent_girth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.k4_bad_rate [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.k4_expansion_limit [Classical.choice, Quot.sound, propext]
+
+CKKuratowski.lean: PASS, 5 reports, sha256=5d568bef072600611d299b7bc42d1e0d4c6dbd93cb91bcc00b5b5510c4fb79b4
+FarmerJohnson.CK.coordinateExtension_at_vertex [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.coordinateExtension_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.graphKuratowski_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.vertexCoordinates_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.vertexCoordinates_root [Classical.choice, Quot.sound, propext]
+
+CKLaminarCuts.lean: PASS, 2 reports, sha256=82fa23bca88510cbbdcce6da9008ba6c1d1603b4c5ade0437a79de58ad96d7b1
+FarmerJohnson.CK.compatibleCuts_of_laminar [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weighted_laminar_cut_fourPoint [Classical.choice, Quot.sound, propext]
+
+CKLiftAssignments.lean: PASS, 4 reports, sha256=260a4fba3d0ed7eed3deb08adaf200ad991a4e076f3183564fef29ae1b5db8ae
+FarmerJohnson.CK.assignmentLift_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.assignmentLift_on_oriented [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.baseIndex_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.orientedPerm_inverse [Classical.choice, Quot.sound, propext]
+
+CKLiftBall.lean: PASS, 1 reports, sha256=9fa23706557bc18711872eacf3e3a664ab9dab5e9db5b0ec95cd6d3af8090404
+FarmerJohnson.CK.lift_ball_four [Classical.choice, Quot.sound, propext]
+
+CKLiftCone.lean: PASS, 3 reports, sha256=226d017f9eb944e4461db7587c885eab169366503782908de7e5d880d7b0813b
+FarmerJohnson.CK.lift_cone [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.lift_edge_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.lift_edge_unique [Classical.choice, Quot.sound, propext]
+
+CKLiftConnected.lean: PASS, 4 reports, sha256=2048099de38b74a5205c23f45a56728d48aca43f7ce3fb88a994978a5e79fabc
+FarmerJohnson.CK.component_card_gt_half [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.lift_preconnected_of_fiber_expansion [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_reachComponent [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.preconnected_of_edge_expansion [Classical.choice, Quot.sound, propext]
+
+CKLiftEdgeModel.lean: PASS, 5 reports, sha256=96fb562a66e1a4b6a7a458c7ea51c602b03cb929f793e976c745079d5d6562d3
+FarmerJohnson.CK.exists_liftEdge_of_adj [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftEdge_adj [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftEdge_dist_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftEdge_length_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealization_compact [Classical.choice, Quot.sound, propext]
+
+CKLiftEvent.lean: PASS, 4 reports, sha256=8303122834262efca38e51d856c60582700b56e5f0fae5c9b88902912e780156
+FarmerJohnson.CK.finiteEventMass_intersection [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_mono [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_union_le [Classical.choice, Quot.sound, propext]
+
+CKLiftExistenceReduction.lean: PASS, 1 reports, sha256=3ea857cadce94064d21bdd35cb92a2a6951d26fb998beabb745103fe3986ed24
+FarmerJohnson.CK.large_girth_expanding_lift_of_event_limits [Classical.choice, Quot.sound, propext]
+
+CKLiftGeodesic.lean: PASS, 3 reports, sha256=6d9b7efc1a7c15b226d7ce8767d155612f74630a2ce7aa656f4d0d03085449d1
+FarmerJohnson.CK.liftEdge_weight_cover [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealization_localTree_of_fourPoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealization_split [Classical.choice, Quot.sound, propext]
+
+CKLiftLabelGeometry.lean: PASS, 7 reports, sha256=4b45b3c31ec5ae251070f44008e0479c5f196c75a7b586448f54982a6227d988
+FarmerJohnson.CK.liftRealizationLabel_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealizationLabel_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealizationLabel_vertex [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealization_adj_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealization_horizontal_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealization_vertex_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftRealization_vertical_dist [Classical.choice, Quot.sound, propext]
+
+CKLiftNeighborhood.lean: PASS, 2 reports, sha256=e4947474c3bd92af8953c6b09800fa271be3f9786e9dbb23dce86db22cb6cf94
+FarmerJohnson.CK.lift_edge_upper [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.lift_vertex_neighborhood [Classical.choice, Quot.sound, propext]
+
+CKLiftRealizationBridge.lean: PASS, 1 reports, sha256=53945f84a1687b5b3bb9d9c1b17bfb6566720bc5e5e531eea7a6e97109f38a45
+FarmerJohnson.CK.lift_metricGraphRealization [Classical.choice, Quot.sound, propext]
+
+CKLiftSwitch.lean: PASS, 6 reports, sha256=603a4f4327286a91162aabaa9035b487b91718c4b9762fa1ece8c55b9def1912
+FarmerJohnson.CK.liftAdj_oriented [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftAdj_switch_oriented [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchAssignment_at [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchAssignment_involution [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchAssignment_off [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switch_perm_off [Classical.choice, Quot.sound, propext]
+
+CKLiftSwitchDecrease.lean: PASS, 1 reports, sha256=604d3e1769173a55681807d3b3d84125f30a95ccb13384ac5bfb4edfcc880f4a
+FarmerJohnson.CK.liftSwitch_decreases_shortCycle_count [Classical.choice, Quot.sound, propext]
+
+CKLiftSwitchEdges.lean: PASS, 6 reports, sha256=16883753da0ba73f4b4bbf2faadc719c54a25656a29be7794ae70cd957b749d9
+FarmerJohnson.CK.liftAtBase_distinct []
+FarmerJohnson.CK.liftAtBase_index []
+FarmerJohnson.CK.liftAtBase_projection []
+FarmerJohnson.CK.liftSwitch_edge_subset [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftSwitch_no_new_short_cycles [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switch_oriented_edge_subset [Classical.choice, Quot.sound, propext]
+
+CKLiftWeights.lean: PASS, 7 reports, sha256=94bd32387271de38425826b129df437d6e6b8cac787b51b377db205f64241f52
+FarmerJohnson.CK.liftWeight_ge [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftWeight_ge_label [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftWeight_symm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.lift_cycle_weight_gt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_ge_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_gt_of_egirth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_lower [Classical.choice, Quot.sound, propext]
+
+CKLocalTree.lean: PASS, 2 reports, sha256=608c2e2270b927a07e3efd0e07560bd01783abe219432ea3b54afb02ee95b9ef
+FarmerJohnson.CK.local_ball_helly_of_tree_ball [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.local_ball_helly_of_tree_balls [Classical.choice, Quot.sound, propext]
+
+CKLocalTreeReduction.lean: PASS, 2 reports, sha256=a1d37f8e68397313cf7682fba0f7d8bcc62d922fa6c7b907e3f042e5f0e29622
+FarmerJohnson.CK.ball_split_inside_of_fourPoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.metricTree_ball_of_split_fourPoint [Classical.choice, Quot.sound, propext]
+
+CKMaxInsertFourPoint.lean: PASS, 5 reports, sha256=1b9a446a65af3a7dbccc34d9f314a354b81626e8b3edb9779f57889cbd589697
+FarmerJohnson.CK.fourPoint_duplicate [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fourPoint_extend_finite_max [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fourPoint_extend_max [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.fourPoint_insert_max [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.max_insert_triplet_fourPoint [Classical.choice, Quot.sound, propext]
+
+CKMedian.lean: PASS, 2 reports, sha256=b6f398ef216f271a5236fa557f1aecb3b849d40a3866b76c33e44774db11aeb8
+FarmerJohnson.CK.exists_finite_median [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_median_absTail_probability [Classical.choice, Quot.sound, propext]
+
+CKPermutationLift.lean: PASS, 8 reports, sha256=d32d2cd56e33eca1262bbf6ef0753d118fd8944a22a656c7c301b9612b7a5d3f
+FarmerJohnson.CK.baseAdj_irrefl [propext]
+FarmerJohnson.CK.baseAdj_symm []
+FarmerJohnson.CK.liftAdj_irrefl [Quot.sound, propext]
+FarmerJohnson.CK.liftAdj_symm [Quot.sound]
+FarmerJohnson.CK.matching_is_edge [Quot.sound, propext]
+FarmerJohnson.CK.verticalAdj_iff_lift [Quot.sound, propext]
+FarmerJohnson.CK.verticalAdj_symm [Quot.sound, propext]
+FarmerJohnson.CK.vertical_degree [Classical.choice, Quot.sound, propext]
+
+CKPortFourPoint.lean: PASS, 2 reports, sha256=f59c4ff01d3a48c5f4f103733ada7b8dfd884584fb2a38715e6f8a018d908ff1
+FarmerJohnson.CK.EdgePoint.fourPoint_portRegion [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.vertexRegion_subset_portRegion [Classical.choice, Quot.sound, propext]
+
+CKPortMax.lean: PASS, 3 reports, sha256=a5b900f857e288f613607e0894c8191fb2a1b6cdb1e87185f3449b5ec683175b
+FarmerJohnson.CK.EdgePoint.interior_max_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.interior_max_same [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.port_access_bound [Classical.choice, Quot.sound, propext]
+
+CKPortNeighborhood.lean: PASS, 2 reports, sha256=b1562569173ad1e1b81e2f5a8adfaeeb23b26a2ee45cfbfff7cb1bd1450d38d4
+FarmerJohnson.CK.EdgePoint.port_near_ball [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.vertex_fourPoint_image [Classical.choice, Quot.sound, propext]
+
+CKPortSide.lean: PASS, 2 reports, sha256=cdc9954c11f9c6a11cced76cfd9a039a8db03bcde1d99421bf156c966ae40145
+FarmerJohnson.CK.EdgePoint.interior_max_side [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.via_side_bound [Classical.choice, Quot.sound, propext]
+
+CKProfileBoxes.lean: PASS, 3 reports, sha256=43c91a914c798ac3a95ca0caf7b7d6fdb3651ee4487bbc175d1db2dd5f909d83
+FarmerJohnson.CK.boxProfiles_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_boxProfiles [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profile_box_cover [Classical.choice, Quot.sound, propext]
+
+CKProfileCostBridge.lean: PASS, 2 reports, sha256=75fafe9091def23831d6e2aee4c90e13a9379110a8303860992f3cba248446d3
+FarmerJohnson.CK.expansionCost_eq_balanced_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.expansionCost_eq_profile_sum [Classical.choice, Quot.sound, propext]
+
+CKProfileCounting.lean: PASS, 7 reports, sha256=ede35d9597def548636179f02c3c41542270eeb2628ce69d6c4e35296b31c5f5
+FarmerJohnson.CK.joinLiftSlices_liftSlice [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.joinLiftSlices_mono [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftProfile_assembleProfile [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftProfile_fiber_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.liftSlice_joinLiftSlices [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.mem_joinLiftSlices [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.nestedSlice_card [Classical.choice, Quot.sound, propext]
+
+CKProfileCriterion.lean: PASS, 2 reports, sha256=a0e7aa74b33c80b9f3b74bf3832cd43e5ae1574ea917e9cc7e2b2aa8bd967026
+FarmerJohnson.CK.ck_failure_of_profile_estimate [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.expansionCost_decay [Classical.choice, Quot.sound, propext]
+
+CKProfileDecay.lean: PASS, 2 reports, sha256=c6bb7a485ea2d233760fbb8721d48999a59b1c83406af654e38203441171f183
+FarmerJohnson.CK.choose_two_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.sum_profile_decay [Classical.choice, Quot.sound, propext]
+
+CKProfileEstimate.lean: PASS, 7 reports, sha256=ea6c28afb91385f92a2fa1384e767af5eb7c296faec3e385aea1a8ed4997c354
+FarmerJohnson.CK.choose_le_shortChooseSum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.choose_local_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.choose_local_ratio_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.choose_neighbor_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.choose_split_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profile_count_weight_le_shortChoose [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.shortChooseSum_nonneg [Classical.choice, Quot.sound, propext]
+
+CKProfileUnion.lean: PASS, 7 reports, sha256=3b27a65dd319554e9d71e78245773267687a2862dac52d61197d81ca5ae323ea
+FarmerJohnson.CK.balanced_pair_sum_eq_nested [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profileCondition_liftProfile [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profileSizeA_liftProfile [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profileSizeB_liftProfile [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.profileWeight_liftProfile [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.stdK4_badExpansion_profile_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.sum_liftProfile [Classical.choice, Quot.sound, propext]
+
+CKPublishedFailure.lean: PASS, 1 reports, sha256=afb060dd745998b65605dece572ef934ba0ab7ce3a9f0db6931a3161584ff0ac
+FarmerJohnson.CK.exists_ck_smooth_all_failure_of_metric_graphs_infiniteDimensional [Classical.choice, Quot.sound, propext]
+
+CKRandomConclusion.lean: PASS, 3 reports, sha256=e07948e58cb617035a39b4c9931af188e5c85f8e95f88155f67e40923a3b61f7
+FarmerJohnson.CK.ck_failure_of_two_limits [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.metricGraphAvailability_of_random_lifts [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.random_laws_of_two_limits [Classical.choice, Quot.sound, propext]
+
+CKRelativeGirth.lean: PASS, 5 reports, sha256=75ff103f5480b57b6bdb58640b062544ef12d610eb431cd6d9ac5cf56dc77ad7
+FarmerJohnson.CK.eventuallyGirth_of_relative [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_mul_relative [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.frequentGirth_of_relative [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.highGirth_mass_succ [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.highGirth_mass_zero [Classical.choice, Quot.sound, propext]
+
+CKRelativeGirthConditional.lean: PASS, 3 reports, sha256=842b83a2c07c3fc79d69b6b1d6e48a467056ca54a3d4f62a76a5e1b4d8c4d138
+FarmerJohnson.CK.eventuallyGirth_of_conditional_relative [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.frequentGirth_of_conditional_relative [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.nonempty_of_positive_mass [Classical.choice, Quot.sound, propext]
+
+CKRelativeProof.lean: PASS, 8 reports, sha256=198cae7c97e8503d15955a2553efb1df638e7aff051e2deacb0655e1cbfb717c
+FarmerJohnson.CK.change_pred [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.generic_ratio [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.generic_rel [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.girthFraction_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.in_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.out_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.rel_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.relative_girth [Classical.choice, Quot.sound, propext]
+
+CKRemainingLaws.lean: PASS, 1 reports, sha256=4c9d51596a05836767dfdcd480440f57eb3a0f8cbbce93fe635b35aa2e9b12f8
+FarmerJohnson.CK.metricGraphAvailability_of_remaining_laws [Classical.choice, Quot.sound, propext]
+
+CKRetainFar.lean: PASS, 2 reports, sha256=671d1b1501e789cfb00c467c0bd545b6904024995dae112b7079c171ac1fa295
+FarmerJohnson.CK.next_girth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.retain_far [Classical.choice, Quot.sound, propext]
+
+CKRetraction.lean: PASS, 9 reports, sha256=84d519271b2a728894e41762491e8f44a0fb67ac2c1827fb8bc967e6290a5d2a
+FarmerJohnson.CK.evaluation_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.evaluation_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.evaluation_section [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_isometric_evaluation_section [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.infinite_ck_finite_retract [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.piLExtended_evaluation_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.sectionMap_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.sectionMap_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.sectionMap_lipschitz [Classical.choice, Quot.sound, propext]
+
+CKReversibleSwitch.lean: PASS, 2 reports, sha256=871824adf1682f62e4b3c086f8e2230f2b7a69b45ef81e53bb63c4831c60d079
+FarmerJohnson.CK.incoming_count_le_of_reverse [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switching_zero_mass_of_reverse_labels [Classical.choice, Quot.sound, propext]
+
+CKScalarCutoff.lean: PASS, 7 reports, sha256=78c6de1873e23478913f6f8cb5a6215b966bafebd1439309469077ab2d72c1f1
+FarmerJohnson.CK.baseCutoff_compactSupport [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.baseCutoff_lipschitz_exists [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.baseCutoff_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.baseCutoff_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.baseCutoff_tsupport [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.baseCutoff_unit [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.baseCutoff_zero_outside [Classical.choice, Quot.sound, propext]
+
+CKShortPathFourPoint.lean: PASS, 2 reports, sha256=bba3a7270b7e14b4d1fd9a45b401691916c82d4c4e7d7d4ebec31c53ffd82c99
+FarmerJohnson.CK.short_paths_fourPoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_transfer [Classical.choice, Quot.sound, propext]
+
+CKShortestPath.lean: PASS, 6 reports, sha256=df0cb80902db0af1e84d3645df04a110a1cb304a2395ba38562846c2ef66be3a
+FarmerJohnson.CK.bypass_eq_of_isPath [Quot.sound, propext]
+FarmerJohnson.CK.isPath_of_weightedDist_walk [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_bypass_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_bypass_lt_of_not_isPath [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_dropUntil_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_nonneg [Classical.choice, Quot.sound, propext]
+
+CKSmallForest.lean: PASS, 6 reports, sha256=05ff689d960221aea94a08c5aadf7f1cffd3154dedb4da5024fc17b294ebb745
+FarmerJohnson.CK.fromEdgeSet_le_of_subset [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.shortWalkUnion_acyclic [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.smallEdgeSubgraph_isAcyclic [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkUnionEdges_card_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkUnionEdges_contains [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkUnionEdges_subset [Classical.choice, Quot.sound, propext]
+
+CKSmoothAllFailure.lean: PASS, 4 reports, sha256=ea168cc6ba932da0f443ba8c8b0aaff001d0faabbee6f1626e8768b2db535c55
+FarmerJohnson.CK.admissible_horizontal_dilation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_ck_smooth_all_failure_of_frames [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_ck_smooth_all_failure_of_graphs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_ck_to_realL2_smooth_all_failure [Classical.choice, Quot.sound, propext]
+
+CKSmoothGlue.lean: PASS, 7 reports, sha256=6249e7a8db3eb2aa04ba9bbe4c16a0b6803b01be36e0d1e235d28f0d7416dab4
+FarmerJohnson.CK.block_zero_outside_tsupport [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.glueMap_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.glueMap_eq_block [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.glueMap_eq_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.glueMap_eventually_block_or_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.glueMap_fderiv_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.glueMap_smooth [Classical.choice, Quot.sound, propext]
+
+CKSmoothSupBlocks.lean: PASS, 6 reports, sha256=dbd332ac79bac2dcb6b08cd87db32f323d97dff5cd38aada044f7ac1bd228c98
+FarmerJohnson.CK.clipSupBox_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.clipSupBox_eq_self [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.clipSupBox_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_clipped_violation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_small_smooth_supBlock [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.exists_smooth_supBlock_of_lt [Classical.choice, Quot.sound, propext]
+
+CKSupTestingRecovery.lean: PASS, 6 reports, sha256=ccb9f346c69b7865e46d5ea1de56361fc2d79b37e018f0d7b0e56b1c7b3f86ae
+FarmerJohnson.CK.admissible_of_fiber_sup_tests [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteSupNormTestSup_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finite_sup_norm_testing_of_graphs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.graph_test_error_remove [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.pointedSupNormTestSup_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.pointed_sup_norm_testing_of_graphs [Classical.choice, Quot.sound, propext]
+
+CKSwitchAuxDetour.lean: PASS, 1 reports, sha256=6c46c46b429e64d105da2f6da91bdcb909b72ea22cf51a80f8e8e300956f6b2b
+FarmerJohnson.CK.no_short_aux_detour [Classical.choice, Quot.sound, propext]
+
+CKSwitchCriterion.lean: PASS, 2 reports, sha256=317cd8d0d3054cc96f55cd5b03ba8a9918568671ebb1ab940b0997b2598b4b93
+FarmerJohnson.CK.ck_failure_of_switches_and_profiles [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.frequentGirth_of_switches [Classical.choice, Quot.sound, propext]
+
+CKSwitchCycleCount.lean: PASS, 2 reports, sha256=130e50daf1b90d5c52380c9a6bc7dde04ae3a30875fbf1c88ee385000bb19898
+FarmerJohnson.CK.shortCycle_count_decreases [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.transferShortCycle_injective [Classical.choice, Quot.sound, propext]
+
+CKSwitchLabels.lean: PASS, 9 reports, sha256=4741c30b989fff4e0d715a824eb1214d1ba0540593af4d29f1434e7afafc359e
+FarmerJohnson.CK.switchCount_col [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchCount_decreases [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchCount_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchCount_row [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchLabelWeight_col [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchLabelWeight_decreases [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchLabelWeight_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switchLabelWeight_row [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switching_zero_mass_of_labels [Classical.choice, Quot.sound, propext]
+
+CKSwitchNoNewCycle.lean: PASS, 2 reports, sha256=c6a00bd46e9c0bbb3572903c50a04ca9a9707ea87b395e1814367e84b13db772
+FarmerJohnson.CK.switch_no_first_short_cycle [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switch_preserves_short_cycles [Classical.choice, Quot.sound, propext]
+
+CKSwitchNoNewCycleStrong.lean: PASS, 3 reports, sha256=589d0db30541cc0420db3e9b7e8273243a64ae0997f476863acc243bf9ec6669
+FarmerJohnson.CK.aux_detour_of_girth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switch_no_first_short_cycle_strong [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switch_preserves_short_cycles_strong [Classical.choice, Quot.sound, propext]
+
+CKSwitchingCounting.lean: PASS, 7 reports, sha256=8e5f93f1b2b94a18f286b9f01da6992cd609e7c00f82420cb0562dcd920815fc
+FarmerJohnson.CK.badSublevel_succ_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.badSublevel_zero [Quot.sound, propext]
+FarmerJohnson.CK.mem_badLevel [Quot.sound, propext]
+FarmerJohnson.CK.mem_badSublevel [Quot.sound, propext]
+FarmerJohnson.CK.switching_level_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switching_markov_sublevel [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switching_sublevel_bound [Classical.choice, Quot.sound, propext]
+
+CKSwitchingFromDegree.lean: PASS, 3 reports, sha256=5939efec57dbfd9e4b5371ac65589c3b68fc91872df4ce1455e2af1bdd5e0372
+FarmerJohnson.CK.switching_expected_count_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switching_outflow_sublevel [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switching_zero_mass_of_degree [Classical.choice, Quot.sound, propext]
+
+CKSwitchingMass.lean: PASS, 2 reports, sha256=7301da9010203f7248083d514998b49822747f7901c2f1d3072910f45157ee56
+FarmerJohnson.CK.finiteEventMass_badZero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.switching_zero_mass [Classical.choice, Quot.sound, propext]
+
+CKTailMoment.lean: PASS, 4 reports, sha256=1bd9b79bf4a478c93e450a8644483cff5fae9dec01d64fd037a66fc9f4322b86
+FarmerJohnson.CK.finite_tail_moment [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.pointwise_discrete_layer_cake [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.powerIncrement_geom_summable [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.powerIncrement_nonneg [Classical.choice, Quot.sound, propext]
+
+CKTestingEquality.lean: PASS, 5 reports, sha256=e50344db72b3442a011c0672041325d455e38d8687683969027bcccab676bac1
+FarmerJohnson.CK.ckTestSup_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ck_testing_of_graphs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.pointedCKTestSup_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.pointed_ck_testing_of_graphs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.pointed_supNormTest_le_pointedCK [Classical.choice, Quot.sound, propext]
+
+CKTreeHelly.lean: PASS, 5 reports, sha256=a37709304f5d298b1f2709641eccc13ec8ce1cc1eebc54618e8ed478621bbb45
+FarmerJohnson.CK.compact_tree_ball_helly [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.compact_tree_local_ball_helly [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.tree_ball_gate [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.tree_ball_helly_finset [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.tree_pair_ball [Classical.choice, Quot.sound, propext]
+
+CKTubeCutoff.lean: PASS, 2 reports, sha256=909853d7b71808bc4bdf2e789e1e6daf6e9d46e75f3fbff4fca156f76072a4b5
+FarmerJohnson.CK.tube_cutoff_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.tube_iff_infDist [Classical.choice, Quot.sound, propext]
+
+CKTubeExtension.lean: PASS, 3 reports, sha256=74f479d43498d91473baa2fe0675ccebc78c29362566775359e43a89a9e8a988
+FarmerJohnson.CK.tube_partial_chain [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.tube_partial_one_point [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.tube_retraction_of_localHelly [Classical.choice, Quot.sound, propext]
+
+CKTubeGlobal.lean: PASS, 1 reports, sha256=54fee0793842e17029fa85b4754a4c032350fc0bf07e06cd23c634f73e503d50
+FarmerJohnson.CK.graph_global_extension_of_localTrees [Classical.choice, Quot.sound, propext]
+
+CKUnconditional.lean: PASS, 5 reports, sha256=41acbfa4edbe9bf1c57ad672b2d13b9a1922b5a9ae8c48d38f6245b8d6fc84c8
+FarmerJohnson.CK.ck_smooth_failure [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.ck_testing_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finite_sup_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.frequent_girth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.graph_availability [Classical.choice, Quot.sound, propext]
+
+CKVertexLocalFourPoint.lean: PASS, 1 reports, sha256=2a39b3ed49c074aace25cdcfa32789d48c0c42c24f5b6943ecdd295d93965241
+FarmerJohnson.CK.weightedDist_vertex_ball_fourPoint [Classical.choice, Quot.sound, propext]
+
+CKVerticalLaw.lean: PASS, 11 reports, sha256=f66f219a904ab0dffd9250098753f6f6810dd85be2eeac0d22e46ceee18e73c6
+FarmerJohnson.CK.ambientK4Edge_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.badExpansionEvent_mass_eq_stdK4 [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.baseIndex_pair_ne [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_embedding_coordinates [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finiteEventMass_verticalAssignment [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.k4_edge_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.stdK4Adj_vertical [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.stdK4Expanded_vertical [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.stdK4Perm_inverse [propext]
+FarmerJohnson.CK.stdK4Perm_vertical [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.stdK4Perm_vertical_of_lt [Classical.choice, Quot.sound, propext]
+
+CKWalkEdgeSplit.lean: PASS, 3 reports, sha256=607046ae4524bf4d4b1f47e488ea838bb390546e8246abaef574de3a7233599f
+FarmerJohnson.CK.cycle_detour [Quot.sound, propext]
+FarmerJohnson.CK.walk_split_edge [propext]
+FarmerJohnson.CK.walk_split_no_repeat [Quot.sound, propext]
+
+CKWeightedEdgeGeodesic.lean: PASS, 3 reports, sha256=2182830714bb339271513f2866618bde44a0ec910241e58a8340bcfd114843e1
+FarmerJohnson.CK.EdgePoint.exists_weighted_geodesic_split [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_vertex_weighted [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.EdgePoint.splittable_walk [Classical.choice, Quot.sound, propext]
+
+CKWeightedGeodesic.lean: PASS, 2 reports, sha256=494a212c0a56b021f87c5a7870aeb8df2551df625f92916eee4e2a5cc829697b
+FarmerJohnson.CK.exists_weightedDist_walk [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightValues_sublevel_finite [Classical.choice, Quot.sound, propext]
+
+CKWeightedLiftExistence.lean: PASS, 3 reports, sha256=9a86dcad44c03fafaf34d7a2ce07b29d77c09161e93d2c3f1ff16b4d0c5e66a7
+FarmerJohnson.CK.finite_metric_separation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.finite_positive_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weighted_lift_of_event_limits [Classical.choice, Quot.sound, propext]
+
+CKWeightedVertexMetric.lean: PASS, 12 reports, sha256=b8861fb0eaa4704c4c0f199cdcd9a738973e82c68e44d05de0b4f7f28b9463ec
+FarmerJohnson.CK.walkWeight_append [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_reverse [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.walkWeight_reverseAux [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightValues_bddBelow [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_adj_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_comm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_label [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_le_weight [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_pos_of_ne [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_self [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CK.weightedDist_triangle [Classical.choice, Quot.sound, propext]
+
+CZeroCounterexample.lean: PASS, 2 reports, sha256=e93aae47aae38bdc518f108853e443c3be011dca93fa3bc6dfaa259395266297
+FarmerJohnson.IntegralBlock.exists_scalar_cZero_graph_obstruction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.transport_nonextension [Classical.choice, Quot.sound, propext]
+
+CZeroFlatten.lean: PASS, 4 reports, sha256=12a98eb4d6cd6dbae7eaff432c0de488a31a53250b7cd24bdb31366f1c83e9cf
+FarmerJohnson.IntegralBlock.flatCoord_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.flatCoord_encoded [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.flattenCZero_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.flatten_vanishes [Classical.choice, Quot.sound, propext]
+
+ConvexMollification.lean: PASS, 3 reports, sha256=d2f47fa45e8f1e6c3942a3f83f00055b187655947c5c3d80f87f05be62274e18
+FarmerJohnson.Mollification.exists_convex_smooth_approximation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.exists_finite_hull_smooth_approximation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.smooth_mem_convex [Classical.choice, Quot.sound, propext]
+
+CountableLInfExtension.lean: PASS, 4 reports, sha256=7881b5e5bc5c5211089c94ac3a86cbe1dc799d70227d646366374e31d6097229
+FarmerJohnson.IntegralExtension.ae_norm_diff_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralExtension.ae_norm_le_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralExtension.countable_LInf_extension [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralExtension.countable_factorization_extends [Classical.choice, Quot.sound, propext]
+
+CubeInvariant.lean: PASS, 6 reports, sha256=b4e0fa35cb85791a714b613f05297f4bdbb5a02429c87bfc8a8f849a669a583a
+FarmerJohnson.CubeInvariant.cube_energy_le_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.cube_energy_le_singletons [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.cube_first_moment_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.energy_comp_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.hammingDist_flip [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.quadrilateral_sq [Classical.choice, Quot.sound, propext]
+
+CubeRademacher.lean: PASS, 5 reports, sha256=0110fc7b76ce05d78a1d738315ed972b96c0e42b5513b803f1367d69f39c56b7
+FarmerJohnson.CubeInvariant.centralChoose_step [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.centralMean_sq_ge [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.centralMean_step [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.signTest_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.signTest_flip_difference [Classical.choice, Quot.sound, propext]
+
+DRCovariance.lean: PASS, 8 reports, sha256=c127addc973f5d4fad7a6668152d2ffa32a31b50e5a6d43d94b39d1ca9d9abd6
+FarmerJohnson.DR.continuous_det_covariance [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.covariance_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.covariance_bilinear [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.covariance_linear [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.covariance_posDef [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.covariance_posSemidef [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.covariance_single [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.exists_max_covariance [Classical.choice, Quot.sound, propext]
+
+DRDeterminant.lean: PASS, 3 reports, sha256=6fe6f1b36d440cd6bf5b5699f9958ee2eae33f831e27e8d9845370865a32529b
+FarmerJohnson.DR.det_convex_rank_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.det_rank_one_update [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.quad_inv_le_of_det_max [Classical.choice, Quot.sound, propext]
+
+DRFiniteNorming.lean: PASS, 2 reports, sha256=81a39ecc450a4342163a762624f4c92b06dabddaddece4726ad163b057919737
+FarmerJohnson.DR.finite_norming_family [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.frame_of_submodule [Classical.choice, Quot.sound, propext]
+
+DRFrameDeduction.lean: PASS, 3 reports, sha256=a7f11d35f5bc9223d247b6fbac019a154472e083ca2c999e88dcb208cced6608
+FarmerJohnson.DR.frame_implies_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.id_linearPiExtended_top_of_frames [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.weighted_vector_rpow [Classical.choice, Quot.sound, propext]
+
+DRInverseFrame.lean: PASS, 5 reports, sha256=286b733854628d1ac8522a67f10ed78668802018d5e0a5f079f177aeda80a1c1
+FarmerJohnson.DR.inverse_covariance_cross_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.inverse_covariance_pair [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.inverse_covariance_sq_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.inverse_covariance_trace [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.trace_mul_outer [Classical.choice, Quot.sound, propext]
+
+DRMain.lean: PASS, 4 reports, sha256=583f7479324124e998e7259ff5c8eff6188d5aa1abdfe3803f9e52556bfe4e5b
+FarmerJohnson.DR.dvoretzky_rogers [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.exists_frames_infiniteDimensional [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.exists_smooth_realL1_all_failure [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.finiteDimensional_frame [Classical.choice, Quot.sound, propext]
+
+DRNormingMoments.lean: PASS, 1 reports, sha256=e24182b0a98ac19f0e46fdae668131b5f5121a16bc2c4b6f61ce87b880aaca7a
+FarmerJohnson.DR.frame_of_norming_family [Classical.choice, Quot.sound, propext]
+
+Dilation.lean: PASS, 9 reports, sha256=9a113b86c9c03dbf82d45d24102beefe4ce3d2e266d44563ff330c00b99fcc03
+FarmerJohnson.Mollification.admissible_dilate_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.admissible_of_dilate [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.dilate_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.dilate_inverse [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.dilate_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.dilate_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.piLExtended_dilate [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.poweredDenominator_scaled_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.poweredNumerator_dilate_scaled [Classical.choice, Quot.sound, propext]
+
+ExponentMonotonicity.lean: PASS, 3 reports, sha256=72c6f8fb37a315dd9ce1cce965a1c67a05ed27611a733516752f4d75b446cd12
+FarmerJohnson.Summing.admissible_exponent_mono [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_exponent_mono [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.weighted_holder_for_inclusion [Classical.choice, Quot.sound, propext]
+
+FiniteBidual.lean: PASS, 4 reports, sha256=efcb4379462c076059df28992cca192389dbfc62e160282b89257bc7b98956b6
+FarmerJohnson.Bidual.bidualEquiv_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.bidualInverse_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.finite_bidual_surjective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.finrank_continuousDual [Classical.choice, Quot.sound, propext]
+
+FiniteCouplings.lean: PASS, 4 reports, sha256=ccd0f559fa2ff71f7c999c022035957aaa26ba7d748f1f3b50ce77505eabd6f7
+FarmerJohnson.FiniteCouplings.graphCoupling_valid [Classical.choice, Quot.sound, propext]
+FarmerJohnson.FiniteCouplings.mean_abs_le_transport [Classical.choice, Quot.sound, propext]
+FarmerJohnson.FiniteCouplings.mean_difference_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.FiniteCouplings.mean_lipschitz [Classical.choice, Quot.sound, propext]
+
+FiniteDimensionalClassification.lean: PASS, 5 reports, sha256=530c71426b332baa4efc8f9dca12f9183bd9ac8fd31a7a357135ef2c87798067
+FarmerJohnson.DR.admissible_of_scaled_distance [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.exists_smooth_compact_failure_of_L1_retract [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.piLExtended_retract [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.summing_of_finiteDimensional_source [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.summing_of_finiteDimensional_target [Classical.choice, Quot.sound, propext]
+
+FiniteDimensionalSumming.lean: PASS, 3 reports, sha256=dd0b3901b8d6a8967d8c22ce0bdc192b0f6ddb9bbe600de078cc58b5a9ebeb46
+FarmerJohnson.DR.finiteDimensional_id_linearAdmissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.finiteDimensional_id_linearPiExtended_lt_top [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.id_linearPiExtended_top_iff [Classical.choice, Quot.sound, propext]
+
+FiniteL1Cotype.lean: PASS, 1 reports, sha256=24b38d2d285a86b627972dd1289551ede7308281717fbcb4cf940cdbf0c0d6e9
+FarmerJohnson.IntegralBlock.weightedL1_cotype [Classical.choice, Quot.sound, propext]
+
+FiniteRangeMollification.lean: PASS, 3 reports, sha256=c64bf6989f818821ad73d2511861bcf443886e99d4036eea973b5f46f6909db0
+FarmerJohnson.Mollification.exists_bounded_smooth_approximation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.exists_submodule_smooth_approximation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.smooth_norm_le [Classical.choice, Quot.sound, propext]
+
+FiniteWeakDuality.lean: PASS, 8 reports, sha256=f5caea1ec7e653da9b3f07140cd83eb480e86641891ff88e9900b1a8a397c5c4
+FarmerJohnson.LinearRecovery.coeff_dual_bound_finite [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.coeff_dual_bound_infty [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.coeff_dual_witness_finite [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.coeff_dual_witness_infty [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.synthesis_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.synthesis_norm_eq_weakNorm_finite [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.synthesis_norm_eq_weakNorm_infty [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.weakNorm_nonneg [Classical.choice, Quot.sound, propext]
+
+GeneralDomination.lean: PASS, 2 reports, sha256=9ca9335eb5bcd30fcd378c9dcd9c1475ca2ef08541a34e949b44a02c952159b9
+FarmerJohnson.Summing.admissible_one_of_finite_domination [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_one_le_of_finite_domination [Classical.choice, Quot.sound, propext]
+
+GeneralSumming.lean: PASS, 9 reports, sha256=76a3991c2a58384fe1528b2e080f0e4e1fa3c8aa4cd4ac4f9f28ced415381d13
+FarmerJohnson.Summing.admissible_iff_finite_subsets [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.extend_real_subtype [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.ordinaryDenominator_subtype [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.poweredAdmissible_iff_finite_subsets [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.poweredDenominator_subtype [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.restrict_real_subtype [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.scalarValues_subtype [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.testAdmissible_iff_finite_subsets [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.testAdmissible_restrict [Classical.choice, Quot.sound, propext]
+
+GeneralSummingExactNorm.lean: PASS, 4 reports, sha256=622ef068a4d2a1447af252cd9ed7ea2fd94deac7ce54e6cbade141dac631dc65
+FarmerJohnson.Summing.ordinaryDenominator_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_eq_iSup_finite_subsets [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_le_iff_admissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_restrict [Classical.choice, Quot.sound, propext]
+
+GeneralSummingProperties.lean: PASS, 13 reports, sha256=fc47509fb893ffd0c62eb6cba4d36bacce6dd4eb4cb14b53589fde240e9b1666
+FarmerJohnson.Summing.admissible_precompose [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.constant_scalar_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.normalize_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.normalize_scalarValues [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_eq_top_of_not_summing [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_le_of_admissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_precompose [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.poweredScalarSum_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.scalarSum_le_idNumerator [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.scalarValues_bddAbove [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.scalarValues_comp_subset [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.scalarValues_nonempty [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.testAdmissible_precompose [Classical.choice, Quot.sound, propext]
+
+GlobalL1Testing.lean: PASS, 2 reports, sha256=4c4bdc262ac7744b9f17fda14234d117f612e4102bde8cac5d345c5ca1c8d8f4
+FarmerJohnson.Summing.global_admissible_of_finite_l1 [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_eq_finite_l1_tests [Classical.choice, Quot.sound, propext]
+
+GrothMatrixNorm.lean: PASS, 14 reports, sha256=b062ff70b19c9afeabba17281b5dfcdae62e48e209176f6794fffae9333d30e0
+FarmerJohnson.GrothTrace.bilinear_abs_le_rows [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.bilinear_abs_le_signNorm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.bilinear_rows [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.bilinear_sign_rows [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.bilinear_transpose [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.matrixOperator_norm_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.matrixOperator_norm_eq_cubeSup [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.matrixOperator_norm_eq_signNorm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.signBilinearNorm_ge [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.signBilinearNorm_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.signBit_abs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.signChoice_mul [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.signVector_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.unitCubeBilinearNorm_eq_signNorm [Classical.choice, Quot.sound, propext]
+
+GrothRademacherClip.lean: PASS, 11 reports, sha256=7266535092d03cf800dffd7dedb22d031cce6ad1e8e8776e19239f8d7e450512
+FarmerJohnson.GrothRound.clip8_abs_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.clip8_abs_le_self [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.clip8_error_sq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.clipVec_abs_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.clipVec_sq_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.cube_fourth_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.cube_second_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.errVec_sq_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.radVec_pair [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.radVec_sq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothRound.radVec_sub [Classical.choice, Quot.sound, propext]
+
+GrothSupremum.lean: PASS, 7 reports, sha256=3b52620d5a586813c253810cf14f8bc2fa44ed74bd0cc2c749abc1c1dc0513c4
+FarmerJohnson.GrothProof.absorb [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.dot_abs_le_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.small_left [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.small_right [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.vectorBilinear_scalarSum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.vectorNorm_ge [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.vectorValues_bdd [Classical.choice, Quot.sound, propext]
+
+GrothTrace.lean: PASS, 6 reports, sha256=bd4ec05b27a55f655c9daa2127e56b4282c2267bcf95564efccd5558a343a233
+FarmerJohnson.GrothTrace.euclideanSq_normalized_sign [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.euclideanSq_sign [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.groth_trace_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.groth_trace_bound_derivative [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.trace_column_matrix_row [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothTrace.trace_sign_embedding [Classical.choice, Quot.sound, propext]
+
+HilbertSmoothFailure.lean: PASS, 6 reports, sha256=c659821505cbac88534acabd9aac65bb87989bf5eedc09a2d7974912b304b1a9
+FarmerJohnson.HilbertFailure.basisVector_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.HilbertFailure.dual_basis_square_sum_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.HilbertFailure.exists_realL1_to_realL2_smooth_all_failure [Classical.choice, Quot.sound, propext]
+FarmerJohnson.HilbertFailure.id_linearPiExtended_top [Classical.choice, Quot.sound, propext]
+FarmerJohnson.HilbertFailure.id_not_linearAdmissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.HilbertFailure.weakNorm_basis_le_one [Classical.choice, Quot.sound, propext]
+
+InfiniteBlockFlatten.lean: PASS, 8 reports, sha256=43904a16bbb7c72d978c9a94d7e7cf75bd029fd037cb25611fcfc55aa3264247
+FarmerJohnson.BlockGluing.coordCode_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glueRealL1_attains [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glueRealL1_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glueRealL1_insert [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.insertBlock_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.readAll_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.readAll_insertBlock [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.readAll_norm_le [Classical.choice, Quot.sound, propext]
+
+InfiniteBlockGluing.lean: PASS, 9 reports, sha256=858e3e832b198523115cb6dba18a9dd2900c926e6f50989780b37671603fc416
+FarmerJohnson.BlockGluing.block_piLExtended_le_glue [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glue_absolute_summable [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glue_attains [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glue_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glue_piLExtended_between [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glue_single [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.glue_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.norm_hasSum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BlockGluing.single_isometry [Classical.choice, Quot.sound, propext]
+
+InfiniteL1Testing.lean: PASS, 4 reports, sha256=94732fb593d2d20508c64c37fa8ade32b2eafd334fdbe8bbb460d2942c4f977e
+FarmerJohnson.Summing.admissible_of_l1_subsets [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.finiteL1IntoLp_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.finiteL1IntoLp_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_eq_l1_tests [Classical.choice, Quot.sound, propext]
+
+Initial.lean: PASS, 6 reports, sha256=f5f56cc16c805fa163bec64f9b01dfdbad9a84b3d6e8fd000ca1a52f8aebf533
+FarmerJohnson.graphDist_symm []
+FarmerJohnson.graphDist_triangle []
+FarmerJohnson.graphDist_zero_iff []
+FarmerJohnson.scalar_six_pairs_p2 [Classical.choice, Quot.sound, propext]
+FarmerJohnson.sum_ranges_le_two [Classical.choice, Quot.sound, propext]
+FarmerJohnson.three_sq_le [Classical.choice, Quot.sound, propext]
+
+IntegralBallApproximation.lean: PASS, 1 reports, sha256=4518ae9f2e10455f523ad73f522305f2eb7604580dfe3435cc8a8789db7d4bd1
+FarmerJohnson.IntegralBlock.graph_ball_uniform_approximation [Classical.choice, Quot.sound, propext]
+
+IntegralBallNet.lean: PASS, 2 reports, sha256=ac1e56395cb18e5309f2dec71a2ef28078eaa3d1d39e0d02449e90a3c2925e0c
+FarmerJohnson.IntegralBlock.euclidean_ball_net [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.exists_graph_ball_net_block [Classical.choice, Quot.sound, propext]
+
+IntegralBlockAssembly.lean: PASS, 1 reports, sha256=6e04d7fe40327ca288534ffad10f6664ddd388dc0ec547bf9d95bf5440abf6bd
+FarmerJohnson.IntegralBlock.independent_wedge_summing [Classical.choice, Quot.sound, propext]
+
+IntegralBlockModel.lean: PASS, 2 reports, sha256=f594d97119e2706a34f39e041705e5c438905d6fb1cdec36e1c9543be6364397
+FarmerJohnson.IntegralBlock.blockMap_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.concrete_block_upper [Classical.choice, Quot.sound, propext]
+
+IntegralBlockUnion.lean: PASS, 2 reports, sha256=4d78d28bb739d1092440910b10429955a430df79808c9322aff3f50276fff7d0
+FarmerJohnson.IntegralBlock.no_extension_of_unbounded_blocks [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shrinking_union_compact [Classical.choice, Quot.sound, propext]
+
+IntegralBlockUpper.lean: PASS, 6 reports, sha256=76360fef9e65af464dfded9dd9312fc4117c2ee96c7fe13a50ec9a42123b0240
+FarmerJohnson.IntegralBlock.card_sign_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.finite_block_summing [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.test_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.tests_expected [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.weight_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.weight_total [Classical.choice, Quot.sound, propext]
+
+IntegralCZeroBlocks.lean: PASS, 6 reports, sha256=8555926d1d990f2c8d46846ad1cc0080dbff3b119c4142a5237d72b650dbc9f4
+FarmerJohnson.IntegralBlock.cZeroInsert_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.cZero_dist_single_cross [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.lpTop_dist_single_cross [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.lpTwo_dist_single_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.lpTwo_proj_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.single_vanishes [Classical.choice, Quot.sound, propext]
+
+IntegralCotypeDirectSum.lean: PASS, 3 reports, sha256=3734a3afc1ce8d48439490c6c0ce81273c7c65f790f624e3e09d8821edfd0ec9
+FarmerJohnson.IntegralBlock.cotype_second_of_first [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.lp_two_cotype_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.sign_mean_sq_le_mean_sq [Classical.choice, Quot.sound, propext]
+
+IntegralCotypeEmbedding.lean: PASS, 1 reports, sha256=0c5efeb97fe696d6cd6bbc57552297b45cf6352ea4503499b4d25cdca1d21156
+FarmerJohnson.IntegralBlock.graph_l1_distortion [Classical.choice, Quot.sound, propext]
+
+IntegralDerivativeMatrix.lean: PASS, 7 reports, sha256=049c6227ab2a98c74ef46b736ae588c539b86ad440f409e86692828beff12596
+FarmerJohnson.IntegralBlock.coeffMatrix_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.coeffMatrix_operator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.coeffMatrix_rowApply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.derivativeMatrix_norm_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.fderiv_matrix_norm_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphCoeffCLM_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphCoeffCLM_norm_le [Classical.choice, Quot.sound, propext]
+
+IntegralDerivativeTrace.lean: PASS, 9 reports, sha256=7c1f65eaa281941d805d8165c459d87edfdc80c6ee97e02c7724830b9d7313d5
+FarmerJohnson.IntegralBlock.euclideanCompose_fderiv [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.euclideanCompose_trace_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphDerivative_toMatrix [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphDerivative_trace [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphQCLM_coordinates [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphQCLM_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.signRCLM_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.signRCLM_basis [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.signRCLM_eq_embedding [Classical.choice, Quot.sound, propext]
+
+IntegralEmbedding.lean: PASS, 3 reports, sha256=a75a2afb362a199f934be07fed3ae03c8bfb389199e61e87fba2402f68d769a6
+FarmerJohnson.IntegralBlock.signEmbedding_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.signEmbedding_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.signedSum_choose [Classical.choice, Quot.sound, propext]
+
+IntegralExtensionObstruction.lean: PASS, 1 reports, sha256=0bda898c1d8dd7622717bcf8cbe35a76f779bc7e50d183db3acdf451c532aabc
+FarmerJohnson.IntegralBlock.no_LInf_factorization_of_no_extension [Classical.choice, Quot.sound, propext]
+
+IntegralFiniteNet.lean: PASS, 1 reports, sha256=e2be94d9b3a15c90cf6c3b1d6ab23523a3a5a892bbd251f6b4ee78084f66a977
+FarmerJohnson.IntegralBlock.compact_separated_net [Classical.choice, Quot.sound, propext]
+
+IntegralGlobalAssembly.lean: PASS, 1 reports, sha256=c1545fa01654f3efece929ec773ad5642de9d8e77722f9cc79a73ad39f6ae38c
+FarmerJohnson.IntegralBlock.arbitrary_wedge_summing [Classical.choice, Quot.sound, propext]
+
+IntegralGlobalCotype.lean: PASS, 1 reports, sha256=7588b30baafc369c23f877ad45d3b936859dc30edf4aa4e7bc13550cfa565ad3
+FarmerJohnson.IntegralBlock.global_graph_cotype [Classical.choice, Quot.sound, propext]
+
+IntegralGraphCotype.lean: PASS, 3 reports, sha256=6a021ed0173cda7ac14d195af6ee8b3204581a6324e95b6efc2da5eb262e7d37
+FarmerJohnson.IntegralBlock.graphL1Vector_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphL1Vector_signed [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_cotype_first [Classical.choice, Quot.sound, propext]
+
+IntegralGraphCotypeSpace.lean: PASS, 3 reports, sha256=2618843617cffa640ca1ba57b1150ba1083506b9ea5076ba0cfacf0211df1202
+FarmerJohnson.IntegralBlock.graphVector_signed [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphVector_surjective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_space_cotype_first [Classical.choice, Quot.sound, propext]
+
+IntegralGraphRadial.lean: PASS, 6 reports, sha256=5fdef7e63748d0db8416955e3d7d141b3a1ea047ccb4cdbd1b6305867d1af952
+FarmerJohnson.IntegralBlock.graphBlockMap_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_pair_domination [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_radial_domination [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_test_expected_absolute [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_test_radial [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.signEmbedding_norm [Classical.choice, Quot.sound, propext]
+
+IntegralGraphTarget.lean: PASS, 5 reports, sha256=9ce0a39483675b78c0fba2530e54ec3339e39f279cb87da90e67a16582030644
+FarmerJohnson.IntegralBlock.graphBlockMap_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphLinear_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphVector_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphVector_single [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_block_upper [Classical.choice, Quot.sound, propext]
+
+IntegralGrowth.lean: PASS, 1 reports, sha256=78f2702ec37c9a11ec689143284ace35ab1ba57e25d86b03f6a22f6652402225
+FarmerJohnson.IntegralBlock.extension_growth_from_divergence [Classical.choice, Quot.sound, propext]
+
+IntegralIndependentBlocks.lean: PASS, 3 reports, sha256=8180e512f36401eca5e2db04bff174bc064ab5d5c7c0820a7878f0956654197f
+FarmerJohnson.IntegralBlock.depMass_marginal [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.depMass_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.depMass_normalized [Classical.choice, Quot.sound, propext]
+
+IntegralNetBlock.lean: PASS, 2 reports, sha256=5d7cfee288a5b24462300b9dd0eeede8f7e58de7ef68d95d63034d30ea0e6348
+FarmerJohnson.IntegralBlock.exists_graph_net_block [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_net_block [Classical.choice, Quot.sound, propext]
+
+IntegralRadialCutoff.lean: PASS, 11 reports, sha256=2722f4ecf405e7c967ec43611f66b0f6ebe9447bc64b6ed670d9d19a19b6f2fe
+FarmerJohnson.IntegralBlock.posSq_contDiff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.posSq_hasDerivAt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialCutoff_contDiff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialCutoff_hasDerivAt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialCutoff_inner [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialCutoff_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialCutoff_zero_outer [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialWeight_continuous [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialWeight_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialWeight_zero_inner [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.radialWeight_zero_outer [Classical.choice, Quot.sound, propext]
+
+IntegralRadialTrace.lean: PASS, 9 reports, sha256=f970f9d0d4cb1683b0a50e8487c949c35645154465ba8c643d7e8c1c13651bab
+FarmerJohnson.IntegralBlock.shellCutoff_compact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shellCutoff_contDiff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shellCutoff_grad [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shellCutoff_integral_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shellMoment_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shellTrace_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shellWeight_compact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shellWeight_continuous [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.shell_trace_lower [Classical.choice, Quot.sound, propext]
+
+IntegralScaledDomination.lean: PASS, 4 reports, sha256=9ddfeb48e7d0020d836017ecafd8516448acd8e264b5d83ee8b445731ca15677
+FarmerJohnson.IntegralBlock.wedgeImage_cross_dist_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgeImage_none_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgeImage_same_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgeMap_summing [Classical.choice, Quot.sound, propext]
+
+IntegralScaledObstruction.lean: PASS, 2 reports, sha256=94b5cd83e431e65b545e9a976790e352c5accce6ca838789961b45af08232c90
+FarmerJohnson.IntegralBlock.scaled_block_extension [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.scaled_blocks_no_extension [Classical.choice, Quot.sound, propext]
+
+IntegralScaledUnion.lean: PASS, 8 reports, sha256=8bdddb5f87d0b648498b27bdcb5d3981266489483d61d2e5d8aba227d5c09796
+FarmerJohnson.IntegralBlock.wedgeDecode_encode [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgeEncode_decode [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgeMap_encode [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgePoint_cross_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgePoint_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgePoint_none_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgePoint_same_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.wedgeSet_compact_countable [Classical.choice, Quot.sound, propext]
+
+IntegralShellFlux.lean: PASS, 2 reports, sha256=3625fbad265e8a9633117da900c57b2e2f6f09cc54cb4c6ddc3c770ec3b0b5f2
+FarmerJohnson.IntegralBlock.shell_flux_approx [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.smooth_unit_ball_flux_trace [Classical.choice, Quot.sound, propext]
+
+IntegralSigns.lean: PASS, 7 reports, sha256=9c3d5196752c3cd8d85a45a3f33f31d1938f4e24d4d59558e82c2f8e3c41cdaf
+FarmerJohnson.IntegralSigns.abs_sign_diff_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralSigns.flip_at [Quot.sound, propext]
+FarmerJohnson.IntegralSigns.flip_other [Quot.sound, propext]
+FarmerJohnson.IntegralSigns.sign_abs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralSigns.sign_not [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralSigns.signedSum_difference_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralSigns.signedSum_sub [Classical.choice, Quot.sound, propext]
+
+IntegralSphereApproximation.lean: PASS, 3 reports, sha256=607eb2cc98ac09ddc7ce694160f7308e0afc8c9589623724302610c741b7a6fa
+FarmerJohnson.IntegralBlock.graphQ_block [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graphQ_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_sphere_approximation [Classical.choice, Quot.sound, propext]
+
+IntegralSphereFlux.lean: PASS, 2 reports, sha256=3c824dbb872ffcff399cdc8ec74d170acf65dece623b49cd74d9d6131e63e0a0
+FarmerJohnson.IntegralBlock.graph_sphere_flux_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.unit_sphere_flux_lower [Classical.choice, Quot.sound, propext]
+
+IntegralSphereNet.lean: PASS, 2 reports, sha256=656c0407306759fef304cd54fd4d3ad8623e9288a3d778c8adf9db5f6d3c266f
+FarmerJohnson.IntegralBlock.euclidean_sphere_net [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.l2_distance_le_l1 [Classical.choice, Quot.sound, propext]
+
+IntegralTraceIBP.lean: PASS, 6 reports, sha256=722d231067c06495ca8e800215344dcc0e8678db5610b75b23838174b2a7f579
+FarmerJohnson.IntegralBlock.fderiv_coord [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.traceCoord_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.traceField_continuous [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.traceField_eq_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.traceField_id [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.weighted_trace_identity [Classical.choice, Quot.sound, propext]
+
+IntegralWedgeDomination.lean: PASS, 4 reports, sha256=650c7e861e5a29024789ea57a8e04b24af52e8b8ab00586b7815f0f8ac662112
+FarmerJohnson.IntegralBlock.finite_wedge_summing [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.glScalar_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.glScalar_expect [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.glWeight_sum [Classical.choice, Quot.sound, propext]
+
+IntegralWedgeSigns.lean: PASS, 3 reports, sha256=5d78e9d6b172c3d35e8d4e473a6f7d6be80d28a1e03572b85e8cb4237189a5d2
+FarmerJohnson.IntegralBlock.abs_pair_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.signMean_cross [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.signMean_same [Classical.choice, Quot.sound, propext]
+
+K33Definitions.lean: PASS, 11 reports, sha256=caeab8f3608b31c538fbea3339625a098b439c3c8075568b813384474ea1a696
+FarmerJohnson.K33.denominator_ge_scalar [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.denominator_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.denominator_le_numerator [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.denominator_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.numerator_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.scalarSum_le_numerator [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.scalarSum_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.scalarValues_bddAbove [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.scalarValues_nonempty [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.sideWeights_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.zero_contraction [Classical.choice, Quot.sound, propext]
+
+K33FamilyCounting.lean: PASS, 11 reports, sha256=08469d4253a0e5ed114204ec9666dc59c7c83366680f1261ce9729b2713d5cf5
+FarmerJohnson.K33.baseline_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.baseline_good_disjoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.bitChoices_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.bitChoices_mem [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.family_average_ge_of_pointwise [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.family_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.family_sum_ge_disjoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.good_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.mem_baselineEvent [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.mem_goodEvent [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.same_side_family_lower [Classical.choice, Quot.sound, propext]
+
+K33GapReduction.lean: PASS, 14 reports, sha256=a80d413df15be0b64f7843601ea9f3ad764eb12e1058cc74ca0df2fcf71b7890
+FarmerJohnson.K33.denominator_ge_of_finite_family [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.exists_small_epsilon [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finiteDenominator_ge_scalar [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finiteDenominator_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finiteScalarSum_le_numerator [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finiteScalarValues_bddAbove [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finiteScalarValues_nonempty [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finiteZero_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finite_family_powered_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finite_family_sum_swap [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.gapConstant_gt_one_third [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.gap_inverse_root_lt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.inverse_root_lt_three [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.weighted_gap_reduction [Classical.choice, Quot.sound, propext]
+
+K33GoodSingleton.lean: PASS, 3 reports, sha256=c0640f17fe7cf19ab9f24451bf85dc7c76b46a924f4e6f591d7e0e7058a8b9d0
+FarmerJohnson.K33.exists_far_of_triple [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.exists_good_singleton_gap [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.opposite_good_singleton [Classical.choice, Quot.sound, propext]
+
+K33IdentityNorm.lean: PASS, 3 reports, sha256=9633afaa141c6217d8b54d08bca997916bfed00cf78e4c6bfc4fb4249a13fca8
+FarmerJohnson.K33.identity_admissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.identity_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.vertexDenominator [Classical.choice, Quot.sound, propext]
+
+K33Lift.lean: PASS, 19 reports, sha256=bcdae050c21b2c1a51edc34bc748bb60e5c1e56ea9cccbaaaac3849c426ad3d5
+FarmerJohnson.K33Lift.anchor_cross_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.anchor_cross_increment [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.bitRamp_abs_sub_le_eps [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.bitRamp_abs_sub_le_same [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.companion_cross_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.cross_difference_ge_one_sub [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.cross_false_bit [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.dist_cross_ge_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.dist_distinct_ge_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.dist_same_ge_two [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.liftedTest_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.liftedTest_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.opposite_bit_event [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.ramp_abs_sub_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.ramp_eq_eps [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.ramp_le_dist_sub_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.ramp_le_eps [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.ramp_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Lift.ramp_nonneg [Classical.choice, Quot.sound, propext]
+
+K33Metric.lean: PASS, 8 reports, sha256=6bfb7d82a67436fe7efe341fa7d7a2e75b2321343691fe498c5600dec6664928
+FarmerJohnson.K33.centeredScalarValues_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.normalizeScalar_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.normalizeScalar_difference [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.normalizeScalar_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.scalarContraction_iff_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.scalarSum_normalize [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.vertex_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.vertex_dist [Classical.choice, Quot.sound, propext]
+
+K33Packing.lean: PASS, 5 reports, sha256=02dd93442fd4387ccdf5dccc24d77eac74d55370e06f81e35b0b64ff56ae6755
+FarmerJohnson.K33Packing.exists_closedBall_packing_gap [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Packing.exists_closedBall_packing_gap_lt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Packing.exists_packing_gap_lt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Packing.near_antipodal_of_modulus [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33Packing.no_three_of_modulus [Classical.choice, Quot.sound, propext]
+
+K33Scalar.lean: PASS, 13 reports, sha256=bfc36ca7cf169004db72be969db8ae3ac7aff8b79138d7106d633e386abb2bbf
+FarmerJohnson.K33.lower3_le_upper3 [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.lower3_mem [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.ordered_three_rpow_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.rpow_factor_of_one_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.rpow_pair_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.sideAttaining_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.sideAttaining_scalar_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.side_denominator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.side_range_sum_le_two [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.side_scalar_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.side_scalar_sum_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.three_rpow_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.upper3_mem [Classical.choice, Quot.sound, propext]
+
+K33Test.lean: PASS, 6 reports, sha256=7a06b23639a9b6bbf490b16ee5180af59d8685bb9dae03f218f7a089b442c411
+FarmerJohnson.K33.graph_power_le_half_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.numerator_le_three_denominator [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.numerator_le_three_denominator_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.scalarTest_anchor [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.scalarTest_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.two_graph_power_le_sum [Classical.choice, Quot.sound, propext]
+
+K33Triangles.lean: PASS, 8 reports, sha256=aaf3eb57bcd0eb68da01d9c276af333824f2d289163f3ae820eed15a3b919d6b
+FarmerJohnson.K33.triangleCoords_dist_sq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleMap_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleMap_cross_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleMap_cross_dist_sq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleMap_dist_sq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleMap_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleMap_same_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleMap_same_dist_sq [Classical.choice, Quot.sound, propext]
+
+K33WeightedLists.lean: PASS, 10 reports, sha256=37078146936a889e04cee1518676bc8c22a447f5f217ba62b559150701acce3c
+FarmerJohnson.K33.admissible_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.exists_list_matrix [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.matrixWeights_denominator [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.matrixWeights_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.matrixWeights_numerator [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.matrixWeights_prod_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.matrixWeights_reindex [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.matrixWeights_scalarSum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.matrixWeights_sum_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.poweredAdmissible_iff [Classical.choice, Quot.sound, propext]
+
+L1HeadTail.lean: PASS, 6 reports, sha256=76dfc015846044b28a04af882118090024a7373e9dc13a0ffd86a18208336f8c
+FarmerJohnson.L1Smooth.chart_head [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.chart_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.chart_tail [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.head_tail_dist_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.head_tail_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.tail_norm [Classical.choice, Quot.sound, propext]
+
+L1SmoothGlue.lean: PASS, 8 reports, sha256=8a948e185a34bacf8aa7d98cf1a4bd01387a45fc28b548781d2e31648e3e1185
+FarmerJohnson.L1Smooth.block_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.block_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.block_tsupport_subset [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.exists_smooth_compact_glue [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.glue_chart [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.glue_compact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.glue_disjoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.L1Smooth.glue_locallyFinite [Classical.choice, Quot.sound, propext]
+
+LatticeCosets.lean: PASS, 8 reports, sha256=118d953de8579f760323c099a979ffb5350f808edfcc16627da126b28d51e1d3
+FarmerJohnson.LatticeCosets.columnMatching_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCosets.columnMatching_card [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCosets.columnMatching_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCosets.fiberTranslation [Quot.sound, propext]
+FarmerJohnson.LatticeCosets.fiber_nonempty [Quot.sound, propext]
+FarmerJohnson.LatticeCosets.projection_add [Quot.sound, propext]
+FarmerJohnson.LatticeCosets.projection_single [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCosets.projection_surjective [Classical.choice, Quot.sound, propext]
+
+LatticeCycle.lean: PASS, 7 reports, sha256=e80917c223e01046c7be10f50ced03af4877c80f2460bc7d83864e50a66e66b1
+FarmerJohnson.LatticeCycle.bits_ordered [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCycle.cycleNorm_neg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCycle.cycleNorm_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCycle.embed_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCycle.embed_step [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCycle.embed_step_neg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCycle.prefix_sum [Classical.choice, Quot.sound, propext]
+
+LinearRecoveryMain.lean: PASS, 7 reports, sha256=650114703b1ce836a4f90a376c339a71067ad12dc7cd60c03ca4ecaa8342b992
+FarmerJohnson.LinearRecovery.exists_realL1_attaining_linearPi [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.global_scalar_box_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.isGreatest_realL1_test_value [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.linearPiExtended_eq_cubeTestSup [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.linear_recovery_full [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.piLExtended_eq_linearPiExtended [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.squareBoxEstimatesFromOrdinary_proved [Classical.choice, Quot.sound, propext]
+
+LinearRecoveryMainConditional.lean: PASS, 6 reports, sha256=b0d65563436057833afdb3e6f4a2bd6c8b7a81256a54c55ef836f8eb67a26c28
+FarmerJohnson.LinearRecovery.cubeTestSup_le_linearPiExtended [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.exists_realL1_attaining_linearPi_of_box [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.linearPiExtended_eq_cubeTestSup_of_box [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.linearPiExtended_le_of_admissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.piLExtended_eq_cubeTestSup_of_box [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.piLExtended_le_linearPiExtended [Classical.choice, Quot.sound, propext]
+
+LinearRecoveryUpper.lean: PASS, 4 reports, sha256=f606dd115384108b73353ba86a23ad6692b23a81e882bd2f09df791a942ccb36
+FarmerJohnson.LinearRecovery.admissible_of_linear [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.functional_comp_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.piLExtended_le_of_linear [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LinearRecovery.weighted_norm_rpow [Classical.choice, Quot.sound, propext]
+
+LipZeroDual.lean: PASS, 8 reports, sha256=ade0a22db1f2a13a12228072fd2eee5be31b4b72691bdc7c5a407e8c64b881bd
+FarmerJohnson.LipZero.includeDualFun_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.includeDual_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.includeDual_value [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.restrictFun_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.restrict_evaluation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.restrict_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.sumEvaluationRetraction_left_inverse [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.sumEvaluationRetraction_lipschitz [Classical.choice, Quot.sound, propext]
+
+LipZeroIdentification.lean: PASS, 3 reports, sha256=cbc9803aee3dad62bdac601e7576f4a582b81c8c4a94717df7289d51f56b15c5
+FarmerJohnson.LipZero.evaluation_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.lipZero_norm_le_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.value_ofLipschitz_inverse [Classical.choice, Quot.sound, propext]
+
+LipZeroSpace.lean: PASS, 10 reports, sha256=7aad422d431111153348e58f3f2057ccedc1ad47b0fdba41126208f211c3952b
+FarmerJohnson.LipZero.evaluation_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.evaluation_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.ofLipschitz_eval [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.ofLipschitz_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.quotient_bound_of_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.value_diff_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.value_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.value_of_repr [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.value_quotient [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LipZero.value_zero [Classical.choice, Quot.sound, propext]
+
+LpTwoBidual.lean: PASS, 10 reports, sha256=3e2c4f7e16b77c28970bdb67a822c304ce4f7059c3806b4871b8d897497e910f
+FarmerJohnson.Bidual.exists_norming_le_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.recoverCoord_eval [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.recoverCoord_partial_sq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.recover_add [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.recover_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.recover_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.recover_smul [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.retract_left_inverse [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.retract_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.retract_norm_le [Classical.choice, Quot.sound, propext]
+
+LpTwoDual.lean: PASS, 6 reports, sha256=5eb4e125935973595ad81e2609d15ea640e6a2b6ccd4e8582b6582040f31d4e6
+FarmerJohnson.Bidual.coord_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.coord_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.dualCoord_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.finiteDual_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.finiteDual_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.lpTwo_partial_squares [Classical.choice, Quot.sound, propext]
+
+LpTwoDualDensity.lean: PASS, 5 reports, sha256=b0644f7db81589221bd40288c0875f140dc02cc9746132a90f453da751514e5e
+FarmerJohnson.Bidual.dualFamilyLp_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.dualFamily_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.dualFamily_hasSum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.dualFamily_partial_sq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.dual_norm_le_family [Classical.choice, Quot.sound, propext]
+
+LpTwoReflexive.lean: PASS, 5 reports, sha256=a73888421520ff2b3d4c496da52e4371e0d535ecadb6c0169cce08d096ceff21
+FarmerJohnson.Bidual.canonical_bidual_surjective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.dualFamily_finiteDual [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.dualFamily_sub [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.finiteDual_approx_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.finiteDual_tendsto [Classical.choice, Quot.sound, propext]
+
+LpTwoSeparable.lean: PASS, 3 reports, sha256=e4646d1a4683eeca9c404db57253deea1fb83873f1dc6b8ff926ab3a4c53e9ee
+FarmerJohnson.Bidual.finiteDimensional_separable [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.finiteInsert_continuous [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Bidual.lpTwo_separable [Classical.choice, Quot.sound, propext]
+
+MeasuredL1Classification.lean: PASS, 2 reports, sha256=ae23aa57579dc0cf4e1619060a7f7e181f4878bf47bdf110a9d3c67376693351
+FarmerJohnson.DR.measuredL1_all_lipschitz_summing_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.writeCLM_isometry [Classical.choice, Quot.sound, propext]
+
+MeasuredL1Dimension.lean: PASS, 10 reports, sha256=3983dfa3b4b7237c9d4c3c673d62e1652c6d6df35637f91984026dc4192554dd
+FarmerJohnson.DR.exists_disjoint_good_of_infinite_dimensional [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.exists_infinite_measuredL1_smooth_failure [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.finite_span_of_no_disjoint_good_sequence [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.finite_span_of_no_two [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.goodDescent_wellFounded [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.indicator_eq_of_two_null_diffs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.indicator_null [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.indicator_smul_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.measureL1_finiteDimensional_of_no_disjoint_good [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.measure_ne_top_of_subset [Classical.choice, Quot.sound, propext]
+
+MeasuredL1Retract.lean: PASS, 14 reports, sha256=f9bdeaf96953c19c3956b9e2b7065b605a23e6f244c70ecbd37365434da10513
+FarmerJohnson.DR.exists_measuredL1_smooth_failure [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.readCLM_apply [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.readCLM_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.readCoord_add [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.readCoord_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.readCoord_smul [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.readCoord_summable [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.read_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.read_unitIndicator [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.read_write [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.unitIndicator_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.writeCLM_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.write_norm_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.DR.write_summable [Classical.choice, Quot.sound, propext]
+
+Mollification.lean: PASS, 4 reports, sha256=3cd28c40f000bda69933026a47606e92f9a7a80258975537bc006fa78bf4a44e
+FarmerJohnson.Mollification.exists_smooth_approximation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.smooth_contDiff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.smooth_error [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.smooth_lipschitz [Classical.choice, Quot.sound, propext]
+
+OrdinaryCubeL1Attainment.lean: PASS, 9 reports, sha256=3b2747a25d5cf3cbc5160e81274d2ac51a92b8f46c8287a5a4ddc36cec42b2e8
+FarmerJohnson.OrdinaryMetricCube.cube_norm_le_pointedExtension [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.exists_cube_sequence [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.exists_realL1_attaining [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.exists_realL1_recover_cubeTestSup [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.pointedAssignment_edgeBound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.pointedExtension_embedding [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.pointedExtension_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.pointedExtension_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.piLExtended_congr_dist [Classical.choice, Quot.sound, propext]
+
+OrdinaryCubeLinearComp.lean: PASS, 1 reports, sha256=80a4a9aa66eb4e6732eb705eb504437f3f72659c71cb05e3186304a7ac8032cc
+FarmerJohnson.WeightedInterpolation.ordinaryCubePoweredBound_comp [Classical.choice, Quot.sound, propext]
+
+OrdinaryMetricCube.lean: PASS, 7 reports, sha256=359b065a1557bdf4a750c190d6010eb8694030e39e8076493acf8d7e8173a62e
+FarmerJohnson.OrdinaryMetricCube.cubeTestSup_le_piLExtended [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.cube_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.embedding_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.embedding_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.ordinaryCubePoweredBound_of_cubeTestSup_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.pack_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.OrdinaryMetricCube.packedScalarValues_eq [Classical.choice, Quot.sound, propext]
+
+ParityFibers.lean: PASS, 11 reports, sha256=52986910cf054c2608309fa753407f20cb2a95e54ab9f0f1ca464876eeab871e
+FarmerJohnson.ParityFibers.boundary_toggle [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.double_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.edgeBetween_incidence [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.edgeBetween_weight [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiberMatch_displacement [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiber_card_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiber_card_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiber_nonempty [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.toggle_fiber [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.toggle_involutive [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.weightedDist_toggle [Classical.choice, Quot.sound, propext]
+
+ParityL1.lean: PASS, 6 reports, sha256=2769c8c9de2920318f244ff5195f8fbd91e2b224dbedf0380b83da727791c60d
+FarmerJohnson.ParityFibers.l1Embedding_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.l1Embedding_injective [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.meanOfL1Contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.meanOnFibers_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.uniform_mean_match [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.uniform_probability_normalized [Classical.choice, Quot.sound, propext]
+
+ParitySampleGeometry.lean: PASS, 9 reports, sha256=04188302ba671399872a1233b72e989cdacf76cf7ef8dc423cf53810a818100b
+FarmerJohnson.ParityFibers.ambientLabel_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.ambientLabel_eq_on_support [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.sampleEmbedding_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.sampleEmbedding_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.sampleLabel_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.sampleLabel_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.sample_label_distance_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.tupleMass_inFiber [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.tupleMass_mem_support [Classical.choice, Quot.sound, propext]
+
+ParitySamplingMass.lean: PASS, 8 reports, sha256=f70f1a11c2f1ca5fd02f1485f8249bb02bf513bcd39a2c01121b6d630ac104a7
+FarmerJohnson.ParityFibers.fiberMass_coupled [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiberMass_ne_zero_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiberMass_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiberMass_sum_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiberMass_toggle [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.toggle_inFiber_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.weightedCube_diameter [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.weightedCube_dist [Classical.choice, Quot.sound, propext]
+
+ParitySeparation.lean: PASS, 10 reports, sha256=623a1d54d3dc811f57702386b700af91b9650e04a49877dae9d8107a96628d44
+FarmerJohnson.ParityFibers.active_toggle_erase [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.boundary_add [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.edgeMass_add_eq_weightedDist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.edgeMass_ge_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.edgeMass_ge_dist_aux [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.edgeMass_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.edgeMass_toggle [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.fiber_separation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.incident_active_edge [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.mem_activeEdges [Classical.choice, Quot.sound, propext]
+
+ParityTestingRecovery.lean: PASS, 7 reports, sha256=919f383f3273c5945b0360d39f345af051eadef255a483f9b27e28e96d2d0c06
+FarmerJohnson.ParityFibers.embedInImage_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.finite_l1_admissible_recovery [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.imagePick_embed [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.imagePick_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.parityImageLabel_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.parityImage_finite [Classical.choice, Quot.sound, propext]
+FarmerJohnson.ParityFibers.parity_label_admissible [Classical.choice, Quot.sound, propext]
+
+RademacherCube.lean: PASS, 6 reports, sha256=fba8c6878bfbb6e523586cfd4b6bd5e884b1d69c737cbaa7baae60d85f0d7319
+FarmerJohnson.Rademacher.average_eq_cubeAverage [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.cubeSum_cons [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.cube_first_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.cube_first_upper [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.second_fin_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.signedSum_cons [Classical.choice, Quot.sound, propext]
+
+RademacherFirstMoment.lean: PASS, 8 reports, sha256=140afd1dfe28156a51e26fc74157e69d72aa17423eeb813a7b3ad6c2e12b8524
+FarmerJohnson.Rademacher.average_cauchy_schwarz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.first_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.first_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.first_sq_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.first_upper [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.second_sq_le_first_third [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.third_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.third_sq_le_second_fourth [Classical.choice, Quot.sound, propext]
+
+RademacherMoments.lean: PASS, 13 reports, sha256=1ef6c03b3ec8975468f3a09f0b4b2d52527c145da1a46497e03508dbc1e63445
+FarmerJohnson.Rademacher.average_add [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.average_cons_pair [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.average_const [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.average_mono [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.average_mul [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.average_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.fourth_cons [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.fourth_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.fourth_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.fourth_upper [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.second_cons [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.second_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Rademacher.second_nonneg [Classical.choice, Quot.sound, propext]
+
+SamplingComparison.lean: PASS, 4 reports, sha256=1e94021eea7b3a90f294d5d4a2b944c988169db9ab8b16d8dde4835bbec9fc70
+FarmerJohnson.Sampling.iid_lifted_scalar_comparison [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampling_comparison_ordinary [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampling_error_remove [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampling_rate_tendsto_zero [Classical.choice, Quot.sound, propext]
+
+SamplingCoupling.lean: PASS, 12 reports, sha256=d3ba13e5e90ecf490b6917b79ea16827af607fbac848654c676cbb07a52b3c6f
+FarmerJohnson.Sampling.expect_abs_sub_le_expect_abs [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.fstTuple_cons [Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_add [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_average_coordinates [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_const [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_coupling_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_fst_marginal [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_mul_left [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_snd_marginal [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_sum_coordinates [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampling_mean_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sndTuple_cons [Quot.sound, propext]
+
+SamplingLiminf.lean: PASS, 2 reports, sha256=90dca1dee89cbea22dc57866d372603278ff049348e6244b3a5870aecf00144e
+FarmerJohnson.Sampling.sampling_average_admissible_frequently [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampling_piLExtended_le_liminf [Classical.choice, Quot.sound, propext]
+
+SamplingMetric.lean: PASS, 4 reports, sha256=2473920f19aa498bcabaca08d1c8dc6132c48c8a35bffb730334822963b16af1
+FarmerJohnson.Sampling.averageMap_eq_on_support [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampleTuple_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampleTuple_metric_eq_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampleTuple_scalar_contraction [Classical.choice, Quot.sound, propext]
+
+SamplingMinkowski.lean: PASS, 12 reports, sha256=ce68cbd21b3e7deaa0ce6eb184dc5505f7cfd4f751778413c13877d1254d347a
+FarmerJohnson.Sampling.liftWeight_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lift_Lp_constant [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lift_Lp_left_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lift_Lp_right_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lift_expect_constant [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lift_expect_left [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lift_expect_right [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lifted_sampling_comparison [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.weightedLp_add_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.weightedLp_from_fiber_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.weightedLp_neg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.weightedLp_nonneg [Classical.choice, Quot.sound, propext]
+
+SamplingOscillation.lean: PASS, 10 reports, sha256=a935a9d9ca4ee275da6ac3a7468c7b4104f7106f7427f32abfd23743e6dc0902
+FarmerJohnson.Sampling.averagedDist_coordinate_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.averagedDist_le_diameter [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.averaged_metric_deviation_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.averaged_metric_mean_oscillation [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.averaged_metric_variance_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.coordBound_of_averaged [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMoment_le_diameter_pow [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMoment_le_variance_rpow [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMoment_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productVariance_nonneg [Classical.choice, Quot.sound, propext]
+
+SamplingSupport.lean: PASS, 2 reports, sha256=11167ce532cb2e63f04146d6287c6839228d4ece0aba2842ad57a9be5a9acf63
+FarmerJohnson.Sampling.admissible_on_weight_support [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampling_finite_support_bound [Classical.choice, Quot.sound, propext]
+
+SamplingVariance.lean: PASS, 20 reports, sha256=2200d03b71c7c36cdcbcc8d67fccb0ece892b9e413279bf128c77f396a1278b9
+FarmerJohnson.Sampling.abs_sub_mean_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.averaged_variance_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.coordBound_head_mean [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.coordBound_tail [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.expect_abs_sub_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.expect_add [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.expect_const [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.expect_mono [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.expect_mul_left [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.expect_sub [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_succ [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productMean_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productVariance_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productVariance_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productVariance_succ [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.productVariance_zero [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.tupleMass_nonneg [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.tupleMass_sum_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.variance_eq_mean_sq_sub [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.variance_le_oscillation_sq [Classical.choice, Quot.sound, propext]
+
+SamplingVectorLift.lean: PASS, 5 reports, sha256=f0e9ff8f0cde34fe7c74b80fddcf8cf6a6c9017a17665a6ed875d0f6fd3093ac
+FarmerJohnson.Sampling.admissible_fintype [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lifted_denominator_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.lifted_numerator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampling_average_admissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampling_finite_test_bound [Classical.choice, Quot.sound, propext]
+
+ScalarInfExtension.lean: PASS, 6 reports, sha256=efde54ce5eb3d99054de5f680cac9a4fd5ed6d8a4bc4115de04d67818ac02b94
+FarmerJohnson.IntegralExtension.anchor_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralExtension.mcInf_anchor [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralExtension.mcInf_bdd [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralExtension.mcInf_extends [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralExtension.mcInf_lipschitz_diff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralExtension.mcInf_one_side [Classical.choice, Quot.sound, propext]
+
+SmoothL1Blocks.lean: PASS, 2 reports, sha256=9d18f433c13ddd8e95bc9d1c8e4cf33f81390bc86f8168a1841331669409b94b
+FarmerJohnson.Mollification.exists_smooth_L1Block_of_lt_linearPi [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.exists_smooth_L1Block_top [Classical.choice, Quot.sound, propext]
+
+SmoothL1Failure.lean: PASS, 2 reports, sha256=04b324ba2acb9d209eef57e130d47c03d24b87a15b24ae849d03bcbc43b75627
+FarmerJohnson.Mollification.exists_small_smooth_L1Block [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.exists_smooth_compact_realL1_all_exponents_failure [Classical.choice, Quot.sound, propext]
+
+SmoothTestPreservation.lean: PASS, 2 reports, sha256=692da2c7004bb7356d6db8ec7f7ddeed9c76f617d509975fd0a6845b70e5f4ac
+FarmerJohnson.Mollification.exists_smooth_finite_hull_failure [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Mollification.exists_uniform_radius_preserving_failure [Classical.choice, Quot.sound, propext]
+
+UniformPushforward.lean: PASS, 6 reports, sha256=37d8dbf71696196c357eb25025c7df8dc37c6f0f8760e633474aed68d35a0c9f
+FarmerJohnson.UniformPushforward.coupling_col [Classical.choice, Quot.sound, propext]
+FarmerJohnson.UniformPushforward.coupling_cost [Classical.choice, Quot.sound, propext]
+FarmerJohnson.UniformPushforward.coupling_row [Classical.choice, Quot.sound, propext]
+FarmerJohnson.UniformPushforward.mass_equiv [Classical.choice, Quot.sound, propext]
+FarmerJohnson.UniformPushforward.mass_sum_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.UniformPushforward.mass_support [Classical.choice, Quot.sound, propext]
+
+WeightedInterpolation.lean: PASS, 6 reports, sha256=a0ed979f0bdd63ee30e9b7d4c0ccabd15b266170e01d65f5f75ac9dd243b4efd
+FarmerJohnson.WeightedInterpolation.affine_parameter_change [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.edgeBound_tail [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.interpolant_mem_convexHull [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.interpolant_uniform_difference [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.interpolant_vertex [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.interpolant_weighted_bound [Classical.choice, Quot.sound, propext]
+
+ZBoxIntegration.lean: PASS, 3 reports, sha256=423f07b153826708c57aa19608c476250ec6916ddd15bea7d0c8a27133300ef2
+FarmerJohnson.BoxIntegration.longIntegral_le_short [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxIntegration.slopePower_le_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxIntegration.translated_slopeIntegral_le [Classical.choice, Quot.sound, propext]
+
+ZGrothRoundBound.lean: PASS, 3 reports, sha256=7725ee5b3f587d7121078757ac49d166f678c66044259415f17ed7561a6791ab
+FarmerJohnson.GrothProof.rounded_vector_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.scalarBilinear_cap [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.vectorBilinear_cap [Classical.choice, Quot.sound, propext]
+
+ZLatticeTransport.lean: PASS, 2 reports, sha256=9bcb7b37d7f22df7dab5c13b0486b9bdd7268e99a1b6e3a38e641cb981299b11
+FarmerJohnson.LatticeTransport.columnMatching_distance [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeTransport.weightedDist_embed [Classical.choice, Quot.sound, propext]
+
+ZZBoxContinuous.lean: PASS, 4 reports, sha256=795ef96924f3525f48ca12b356be11142fb02e42736b33432f1c585553dc7ece
+FarmerJohnson.BoxContinuous.continuous_box_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxContinuous.continuous_box_conjugate [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxContinuous.integratedSlope_tendsto [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxContinuous.slopePower_tendsto [Classical.choice, Quot.sound, propext]
+
+ZZCubeRademacherMean.lean: PASS, 8 reports, sha256=56c5058f2e9abd91e5e93f18a02bafdd880de6ef90d7e7da372dd6b1c782ff84
+FarmerJohnson.CubeInvariant.absMean_even [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.absMean_ge_sqrt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.absMean_odd [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.absMean_succ [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.absSum_succ [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.rademacher_mean_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.zeroCount_even [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.zeroCount_odd [Classical.choice, Quot.sound, propext]
+
+ZZIntegralGrowth128.lean: PASS, 3 reports, sha256=9149fc67f4594f02b192299f50ff6dab651cfd440809d6846e92ce81e1575fc1
+FarmerJohnson.IntegralBlock.euclideanSq_le_one_of_norm [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_flux_trace_inequality128 [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_net_extension_growth128 [Classical.choice, Quot.sound, propext]
+
+ZZIntegralTrace128.lean: PASS, 1 reports, sha256=4c93b26b45311eece6fbf917e35eaf26afda902da74a0807416f8046d7a0be11
+FarmerJohnson.IntegralBlock.euclideanCompose_trace_bound128 [Classical.choice, Quot.sound, propext]
+
+ZZK33Exact.lean: PASS, 10 reports, sha256=a393b61f8bf4e655826bb2ed39da22c2ce09ef834fe1f580e445b70a74c46cb6
+FarmerJohnson.K33.ordinaryConstant_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.ordinaryList_isLeast [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.ordinaryMatrix_admissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.ordinaryMatrix_isLeast [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.poweredConstant_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.poweredList_isLeast [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.poweredMatrix_isLeast [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.side_denominator_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.side_numerator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.side_test_equality [Classical.choice, Quot.sound, propext]
+
+ZZLatticeCoordinates.lean: PASS, 7 reports, sha256=44b45c0ef05bf4f1045b9ad052703851bd28f5aab0719b465f6d7f4510c2dd89
+FarmerJohnson.LatticeCoordinates.coordValue_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCoordinates.cycleNorm_add [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCoordinates.cycleNorm_diff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCoordinates.cycleNorm_intMul [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCoordinates.cycleNorm_natCast [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCoordinates.cycleNorm_sum [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeCoordinates.hamming_triangle [Classical.choice, Quot.sound, propext]
+
+ZZRealGrothendieck.lean: PASS, 4 reports, sha256=ade9a3bd4f4602e11905e1023c21a49d01ae00d41f34f5ecb63c1f42d42b0712
+FarmerJohnson.GrothProof.finiteGrothendieckBound128 [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.radBilinear_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.rounded_unit_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GrothProof.vectorNorm_le_128 [Classical.choice, Quot.sound, propext]
+
+ZZWeightedInterpolationRepeat.lean: PASS, 12 reports, sha256=7f3abea6261db34d32fc0fa9d93a3ce2a4406ca69d35598cea1c17559de15a81
+FarmerJohnson.WeightedInterpolation.blockMean_inBox [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.blockMean_repeatedVertex [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.clip_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.globalExtension_mem_convexHull [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.globalExtension_vertex [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.globalExtension_weighted_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.meshLength_bounds [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.meshLength_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.normalized_repeatedMap_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.repeatedMap_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.repeatedMap_vertex [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.repeatedVertex_distance [Classical.choice, Quot.sound, propext]
+
+ZZZBoxCells.lean: PASS, 5 reports, sha256=d87bbe48bca76ec72fe15ab99def4cb7f0a97b9cf793f58c962972e586b80a3c
+FarmerJohnson.BoxCells.box_partition [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxCells.cell_increment_error [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxCells.cells_disjoint [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxCells.strip_partition [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxCells.strip_translate_subset [Classical.choice, Quot.sound, propext]
+
+ZZZCubeInvariantExact.lean: PASS, 3 reports, sha256=c1bfbb322adf6653ceda65acb1879553e7ebd8bba861886ccbeb156ca3fdc76e
+FarmerJohnson.CubeInvariant.invariant_family_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.invariant_family_sup_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.signTest_moment_lower [Classical.choice, Quot.sound, propext]
+
+ZZZIntegralObstruction128.lean: PASS, 3 reports, sha256=35cd49a404f8e911b7cb9921524f76cb0bea93dbce3c8d5b4996e160c77bb089
+FarmerJohnson.IntegralBlock.exists_growth_graph_net_block128_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_flux_trace_inequality128_smooth [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.graph_net_extension_growth128_smooth [Classical.choice, Quot.sound, propext]
+
+ZZZK33OrdinarySup.lean: PASS, 5 reports, sha256=50bc187b7c95266e966083cdbe981a93a8e036b4659a73bae9b6356319769c3e
+FarmerJohnson.K33.listOrdinaryDenominator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.ordinaryScalarDenominator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.originalAdmissible_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.originalConstant_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.original_isLeast [Classical.choice, Quot.sound, propext]
+
+ZZZLatticeExtension.lean: PASS, 4 reports, sha256=f20034ca9c2e9275c7bed43a0ca3ddbfa6af48b31e3501c4f7674b1eec0ff6a4
+FarmerJohnson.LatticeExtension.coordExtend_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeExtension.coordExtend_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeExtension.coordExtend_fiber [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeExtension.weightedDist_triangle [Classical.choice, Quot.sound, propext]
+
+ZZZWeightedCubeDenominator.lean: PASS, 8 reports, sha256=ca5f90b0697ae3789b73670f0b098ee97833b4e006ea3dd740abd7e9c0a833ea
+FarmerJohnson.WeightedInterpolation.edgeBound_of_scalarContract [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.poweredScalarValues_bddAbove [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.poweredWeakDenominator_weight_compare [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.repeatedScalarValues_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.repeatedWeakDenominator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.scalar_contract_rescale [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.scalar_extend_repeated [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.weightedDist_repeated [Classical.choice, Quot.sound, propext]
+
+ZZZZBoxCellMeasure.lean: PASS, 5 reports, sha256=4388687ad5ec02cefd4c03ed5382380cb2666ccc208ad55a56f68f34551ec4ac
+FarmerJohnson.BoxCellMeasure.box_measure [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxCellMeasure.cell_measure [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxCellMeasure.strip_integral_partition [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxCellMeasure.unit_measure_finite [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxCellMeasure.unit_measure_pos [Classical.choice, Quot.sound, propext]
+
+ZZZZCubeInvariantSharp.lean: PASS, 4 reports, sha256=fa1466e59414f4d42c6586fe0c1eed7acf1b20b3a89a2f837ec20523709d06dc
+FarmerJohnson.CubeInvariant.diagonal_scalar [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.invariant_sharp_two_coordinates [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.twoCoordinate_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeInvariant.twoFlipDenominator_exact [Classical.choice, Quot.sound, propext]
+
+ZZZZIntegralFlux.lean: PASS, 2 reports, sha256=f94508dadd52b72b6c485e803ad41d9119a52c79c4da1698fd945c3a9a0c68f0
+FarmerJohnson.IntegralBlock.exists_growth_graph_net_block128 [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.smoothUnitBallFluxTracePrinciple [Classical.choice, Quot.sound, propext]
+
+ZZZZK33TrianglesExact.lean: PASS, 6 reports, sha256=cab6a53cb0b3059e9b73c02fc77b840b10b59abcb1de17b6e4ca22170b1986f4
+FarmerJohnson.K33.triangleDenominator_side [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleNumerator_side [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleNumerator_upper [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.trianglePoweredConstant_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.trianglePowered_isLeast [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_pointwise [Classical.choice, Quot.sound, propext]
+
+ZZZZK33UniformGap.lean: PASS, 7 reports, sha256=f7871a4946b8d98869af8a12c72f952d73ad12512300b2935a1daba06eba046a
+FarmerJohnson.K33.exists_uniform_gap [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.exists_uniform_gap_parameter [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.finite_lifted_gap [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.lifted_baseline [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.lifted_cross_all [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.lifted_family_pointwise [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.noThreeNear_of_isometry [Classical.choice, Quot.sound, propext]
+
+ZZZZLatticeVector.lean: PASS, 4 reports, sha256=855951bc6b2dec07cf7cb04152501f773cf53bf7f1c20de1d3ec8d459ff01bde
+FarmerJohnson.LatticeVector.lift_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeVector.lift_on_fiber [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeVector.norm_absVector [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeVector.norm_mono [Classical.choice, Quot.sound, propext]
+
+ZZZZWeightedCubeTransfer.lean: PASS, 5 reports, sha256=280af9f6d78ae56148c90bb3cdf7c529a9b01483243bd0adf632a7d5b9d14e37
+FarmerJohnson.WeightedInterpolation.exists_positive_common_lower [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.mesh_relative_approx [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.ordinaryDenominator_mul_le_weighted [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.weighted_cube_powered_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.weighted_mesh_transfer [Classical.choice, Quot.sound, propext]
+
+ZZZZZBoxScalar.lean: PASS, 3 reports, sha256=e3ceefc93980a4d9a46b06723bb06d2589f162e5b943ac6351689adb2c5319dd
+FarmerJohnson.BoxScalar.cellMean_approx [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxScalar.cellMean_energy [Classical.choice, Quot.sound, propext]
+FarmerJohnson.BoxScalar.scalar_box_bound [Classical.choice, Quot.sound, propext]
+
+ZZZZZCubeThree.lean: PASS, 4 reports, sha256=9531d00403cfc1e709695941cb150d58942e0973af5431e87804a4d3e34ab24f
+FarmerJohnson.CubeThree.hilbertValue_le [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeThree.scalarSup_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeThree.three_quad [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeThree.walsh_identity [Classical.choice, Quot.sound, propext]
+
+ZZZZZIntegralGlobalCounterexample.lean: PASS, 13 reports, sha256=54ed6c0e740e9ab659f71fc2770cb7023ed3fcb965606561c0f5f563832505dc
+FarmerJohnson.IntegralBlock.exists_global_graph_obstruction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsE_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsE_inj [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsE_norm_ge_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsMap_no_extension [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsMap_summing [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsScale_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsScale_radius [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsSet_compact_countable [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obstructionDim_ge [Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obstructionRadius_le_half [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obstructionRadius_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obstruction_fourth_root [Classical.choice, Quot.sound, propext]
+
+ZZZZZK33TriangleOrdinaryGap.lean: PASS, 13 reports, sha256=dab94d461fe3677b53c005b314709c28d3d6098739bc15f860e50e93eac895e3
+FarmerJohnson.K33.small_epsilon_cross [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleGapConstant_gt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleGapConstant_inverse [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleListNumerator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleListOrdinary_isLeast [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleOrdinaryAdmissible_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleOrdinaryConstant_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleOrdinaryConstant_manuscript [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleOrdinary_isLeast [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_lifted_pointwise [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_precomposition_constant_lt [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_precomposition_powered_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_uniform_powered_gap [Classical.choice, Quot.sound, propext]
+
+ZZZZZLatticeLift.lean: PASS, 6 reports, sha256=c729f3346b42678c5591c125a54f669f3cf8c38d91ae3459730aa8b572f3eb5f
+FarmerJohnson.LatticeLift.basis_weight_pos [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeLift.fullLift_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeLift.fullLift_fiber [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeLift.pairMatching_exact [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeLift.pointFiber_nonempty [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeLift.projection_onto [Classical.choice, Quot.sound, propext]
+
+ZZZZZWeightedCubeMetricBridge.lean: PASS, 7 reports, sha256=c7448a4b70e307fc1e6ea9aec4ea52e1b19dabbaca86e1069688ccd088941ea0
+FarmerJohnson.Sampling.averageMap_lipschitzWith_one [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampleBitsEquiv_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Sampling.sampleTuple_weightedCube_admissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.admissible_iff_powered_rpow [Classical.choice, Quot.sound, propext]
+FarmerJohnson.Summing.ordinaryDenominator_rpow_eq_powered [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.metric_finiteWeightedCube_poweredAdmissible [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedInterpolation.metric_weightedCube_poweredAdmissible [Classical.choice, Quot.sound, propext]
+
+ZZZZZZCubeThreeAttainment.lean: PASS, 5 reports, sha256=349e4bdf24e05666ac007d219f00247ec4739cd749af02228869a26599d677fa
+FarmerJohnson.CubeThree.coeffAC [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeThree.extremizer_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeThree.extremizer_edge_sq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeThree.extremizer_value [Classical.choice, Quot.sound, propext]
+FarmerJohnson.CubeThree.hilbertSup_exact [Classical.choice, Quot.sound, propext]
+
+ZZZZZZGridCube.lean: PASS, 6 reports, sha256=5e659c5cf6aa5c898bc54631d2fdb714d7134c72a39d4f7f46261c587f00217b
+FarmerJohnson.GridCube.affineDecode_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.affineDecode_encode [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.decode_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.decode_encode [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.encode_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.normalized_cube_contraction [Classical.choice, Quot.sound, propext]
+
+ZZZZZZIntegralFactorization.lean: PASS, 3 reports, sha256=c9df62bf965fe22e130ced413053d306d236dd3ca16f79fa4c8516631aa3f8b7
+FarmerJohnson.IntegralBlock.linfToLp_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsMap_no_factorization [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsMap_no_factorization_retract [Classical.choice, Quot.sound, propext]
+
+ZZZZZZK33TrianglePublished.lean: PASS, 8 reports, sha256=80ab1983e86af595e840cac14351d0e180785a6a4a433b3452b22937894f26f4
+FarmerJohnson.K33.triangleGeneralAdmissible_iff [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleGeneralDenominator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleGeneralNumerator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangleVertexMap_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_Hilbert_strict_testing_gap [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_piL_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_piL_manuscript [Classical.choice, Quot.sound, propext]
+FarmerJohnson.K33.triangle_precomp_admissible [Classical.choice, Quot.sound, propext]
+
+ZZZZZZWeightedBlock.lean: PASS, 3 reports, sha256=d91ffb61f2d77e731758d6e8a9e2370d77fbec2a77a4b36207bb115d5cfb7e68
+FarmerJohnson.WeightedBlock.cube_diameter [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedBlock.cube_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.WeightedBlock.embedding_isometry [Classical.choice, Quot.sound, propext]
+
+ZZZZZZZGridCubeDenominator.lean: PASS, 8 reports, sha256=9908e9985215fef24845710cbd326516433af608818173ea895ef9ce5cdcf6ed
+FarmerJohnson.GridCube.decodeGrid_contraction [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.decodeGrid_encodeGrid [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.encodeGrid_isometry [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.gridReal_decodeGrid [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.powered_denominator_eq [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.scalar_extend [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.scalar_restrict [Classical.choice, Quot.sound, propext]
+FarmerJohnson.GridCube.scalar_values_eq [Classical.choice, Quot.sound, propext]
+
+ZZZZZZZIntegralLipZero.lean: PASS, 2 reports, sha256=b1274782c89d1047c99f09b1633f894873ddaa9089e19752a6082e1fa8a708f0
+FarmerJohnson.IntegralBlock.exists_global_no_LipZero_factorization [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsMap_no_LipZero_factorization [Classical.choice, Quot.sound, propext]
+
+ZZZZZZZLatticeSampling.lean: PASS, 6 reports, sha256=83925e1ff4fb7ac2bfddedf020384049b48345474c0ffdcdbbccb0b9b7d11524
+FarmerJohnson.LatticeSampling.bmap_lipschitz [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeSampling.lattice_sampling_bound [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeSampling.matching_dist [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeSampling.μ_coupled [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeSampling.μ_fiber [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeSampling.μ_sum_one [Classical.choice, Quot.sound, propext]
+
+ZZZZZZZZLatticeRecovery.lean: PASS, 2 reports, sha256=4cd6838ac52855d5bd9a1847a50cd4749f43d209f676feedb1b9d205ad82f94c
+FarmerJohnson.LatticeSampling.averageMap_linear_comp [Classical.choice, Quot.sound, propext]
+FarmerJohnson.LatticeSampling.lattice_admissible_of_ordinary_cube_bound [Classical.choice, Quot.sound, propext]
+
+ZZZZZZZZScalarCZeroNonintegral.lean: PASS, 3 reports, sha256=67e328cbf86d9d9e865d571b499a262769a4ea5309e334296148500730eed4a0
+FarmerJohnson.IntegralBlock.exists_scalar_cZero_nonintegral [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.scalarCZero_no_LipZero_factorization [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.summing_one_lipschitz [Classical.choice, Quot.sound, propext]
+
+ZZZZZZZZZPublishedNonintegral.lean: PASS, 5 reports, sha256=568238f37e27f3e5b48430db5011045168dced0946d3836de06331899a8eab1d
+FarmerJohnson.IntegralBlock.obsTarget_complete [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsTarget_reflexive [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.obsTarget_separable [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.published_nonintegral [Classical.choice, Quot.sound, propext]
+FarmerJohnson.IntegralBlock.scalar_no_bidual_extension [Classical.choice, Quot.sound, propext]
+
+TOTAL: 301 modules; 1523 distinct declarations audited.
