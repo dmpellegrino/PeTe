@@ -23,3 +23,9 @@ lake env python3 -u verify.py
 Lean and Mathlib are pinned to v4.19.0. The script splits the unchanged proof source at complete namespace boundaries, compiles the modules sequentially with warnings treated as errors, and checks the reported axioms. A full check may require substantial time and memory. The generated proof objects are cached under `.lake/`.
 
 The private working repository, unrelated projects and internal development logs are not part of this public deposit.
+
+## Other formalizations
+
+- [Sharp discretization of Lp norms](LpDiscretization-Lean/)
+- [Optimal embeddings of finite-dimensional Rosenthal spaces](Rosenthal-Lean/)
+- [Bohnenblust–Hille inequalities and arithmetic progressions](BH-Progressions-Lean/) — Theorems A and B; 47 modules and 519 declarations verified in Lean 4.19.0.
