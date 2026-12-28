@@ -27,5 +27,4 @@ The private working repository, unrelated projects and internal development logs
 ## Other formalizations
 
 - [Sharp discretization of Lp norms](LpDiscretization-Lean/)
-- [Optimal embeddings of finite-dimensional Rosenthal spaces](Rosenthal-Lean/)
 - [Bohnenblust–Hille inequalities and arithmetic progressions](BH-Progressions-Lean/) — Theorems A and B; 47 modules and 519 declarations verified in Lean 4.19.0.
