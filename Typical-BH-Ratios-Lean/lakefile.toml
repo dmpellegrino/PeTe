@@ -1,0 +1,332 @@
+name = "typicalRatios"
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+[[require]]
+name = "geometricBrascampLieb"
+git = "https://github.com/hanyi162013-Yihan/geometric-brascamp-lieb.git"
+rev = "9155169a5ba8f7db77c01c446430e50c0daceb7d"
+
+[[lean_lib]]
+name = "Slepian"
+[[lean_lib]]
+name = "Ratios"
+[[lean_lib]]
+name = "Applications"
+[[lean_lib]]
+name = "Translation"
+[[lean_lib]]
+name = "Moments"
+[[lean_lib]]
+name = "Packing"
+[[lean_lib]]
+name = "Threshold"
+[[lean_lib]]
+name = "MeasureBound"
+[[lean_lib]]
+name = "LargeNumbers"
+[[lean_lib]]
+name = "Comparison"
+[[lean_lib]]
+name = "Large"
+[[lean_lib]]
+name = "Mills"
+[[lean_lib]]
+name = "Independent"
+[[lean_lib]]
+name = "RadialLaw"
+[[lean_lib]]
+name = "Evaluation"
+[[lean_lib]]
+name = "TheoremB"
+[[lean_lib]]
+name = "SharpA"
+[[lean_lib]]
+name = "CasesA"
+[[lean_lib]]
+name = "SmallEvent"
+[[lean_lib]]
+name = "FiberA"
+[[lean_lib]]
+name = "PairA"
+[[lean_lib]]
+name = "ProductA"
+[[lean_lib]]
+name = "JoinLaw"
+[[lean_lib]]
+name = "SplitA"
+[[lean_lib]]
+name = "TheoremA"
+[[lean_lib]]
+name = "Full"
+[[lean_lib]]
+name = "Height"
+[[lean_lib]]
+name = "RootE"
+[[lean_lib]]
+name = "FixedRoot"
+[[lean_lib]]
+name = "ScaleC"
+[[lean_lib]]
+name = "FullLimits"
+[[lean_lib]]
+name = "SupportMoments"
+[[lean_lib]]
+name = "GrowthC"
+[[lean_lib]]
+name = "CoordC"
+[[lean_lib]]
+name = "MomentC"
+[[lean_lib]]
+name = "TiltC"
+[[lean_lib]]
+name = "PowerC"
+[[lean_lib]]
+name = "QuotientC"
+[[lean_lib]]
+name = "TransferC"
+[[lean_lib]]
+name = "NumeratorC"
+[[lean_lib]]
+name = "MetricC"
+[[lean_lib]]
+name = "IsometryC"
+[[lean_lib]]
+name = "ProcessLp"
+[[lean_lib]]
+name = "TorusC"
+[[lean_lib]]
+name = "PhaseC"
+[[lean_lib]]
+name = "MaximumC"
+[[lean_lib]]
+name = "IncrementsC"
+[[lean_lib]]
+name = "BoxC"
+[[lean_lib]]
+name = "GridC"
+[[lean_lib]]
+name = "EntropyC"
+[[lean_lib]]
+name = "PointC"
+[[lean_lib]]
+name = "NetTailC"
+[[lean_lib]]
+name = "FirstGridC"
+[[lean_lib]]
+name = "ChainBase"
+[[lean_lib]]
+name = "ChainLimit"
+[[lean_lib]]
+name = "ChainNumbers"
+[[lean_lib]]
+name = "IncrementTail"
+[[lean_lib]]
+name = "ChainStep"
+[[lean_lib]]
+name = "ChainCover"
+[[lean_lib]]
+name = "ChainSup"
+[[lean_lib]]
+name = "AsymGrid"
+[[lean_lib]]
+name = "UpperC"
+[[lean_lib]]
+name = "TailScale"
+[[lean_lib]]
+name = "MeanScale"
+[[lean_lib]]
+name = "TailMean"
+[[lean_lib]]
+name = "TailIntegrable"
+[[lean_lib]]
+name = "Lemma62"
+[[lean_lib]]
+name = "OneSideC"
+[[lean_lib]]
+name = "ModeC"
+[[lean_lib]]
+name = "KernelScale"
+[[lean_lib]]
+name = "ScalarC"
+[[lean_lib]]
+name = "MarkovC"
+[[lean_lib]]
+name = "HaarC"
+[[lean_lib]]
+name = "KernelC"
+[[lean_lib]]
+name = "GeometricLimit"
+[[lean_lib]]
+name = "ExtractC"
+[[lean_lib]]
+name = "CauchyC"
+[[lean_lib]]
+name = "Lemma63"
+[[lean_lib]]
+name = "SelectC"
+[[lean_lib]]
+name = "SlepianCov"
+[[lean_lib]]
+name = "Mills64"
+[[lean_lib]]
+name = "Height64"
+[[lean_lib]]
+name = "Threshold64"
+[[lean_lib]]
+name = "Low64"
+[[lean_lib]]
+name = "Lower64"
+[[lean_lib]]
+name = "Grid64"
+[[lean_lib]]
+name = "Lemma64"
+[[lean_lib]]
+name = "Card65"
+[[lean_lib]]
+name = "Ball65"
+[[lean_lib]]
+name = "Uniform65"
+[[lean_lib]]
+name = "Lower65"
+[[lean_lib]]
+name = "Concentration65"
+[[lean_lib]]
+name = "RareC"
+[[lean_lib]]
+name = "SqueezeC"
+[[lean_lib]]
+name = "Proposition65"
+[[lean_lib]]
+name = "SandwichC"
+[[lean_lib]]
+name = "RateC"
+[[lean_lib]]
+name = "MainCE"
+[[lean_lib]]
+name = "UniformCi"
+[[lean_lib]]
+name = "RealNormD"
+[[lean_lib]]
+name = "RealLowerD"
+[[lean_lib]]
+name = "ScaleD"
+[[lean_lib]]
+name = "NumeratorD"
+[[lean_lib]]
+name = "RadiusD"
+[[lean_lib]]
+name = "Lemma72"
+[[lean_lib]]
+name = "ParityD"
+[[lean_lib]]
+name = "RealPolyD"
+[[lean_lib]]
+name = "IntervalD"
+[[lean_lib]]
+name = "VectorsD"
+[[lean_lib]]
+name = "PairNormalD"
+[[lean_lib]]
+name = "SmallBallD"
+[[lean_lib]]
+name = "UpperRatioD"
+[[lean_lib]]
+name = "HomD"
+[[lean_lib]]
+name = "MeasD"
+[[lean_lib]]
+name = "OneD"
+[[lean_lib]]
+name = "SphereD"
+[[lean_lib]]
+name = "Tail74"
+[[lean_lib]]
+name = "GrowthD"
+[[lean_lib]]
+name = "NecessityD"
+[[lean_lib]]
+name = "FlipD"
+[[lean_lib]]
+name = "BaseMaxD"
+[[lean_lib]]
+name = "AbelD"
+[[lean_lib]]
+name = "LevyD"
+[[lean_lib]]
+name = "MaximalD"
+[[lean_lib]]
+name = "ReflectD"
+[[lean_lib]]
+name = "InsertD"
+[[lean_lib]]
+name = "CubeTailD"
+[[lean_lib]]
+name = "Lower74"
+[[lean_lib]]
+name = "TightD"
+[[lean_lib]]
+name = "FixedD"
+[[lean_lib]]
+name = "RootD"
+[[lean_lib]]
+name = "VertexD"
+[[lean_lib]]
+name = "SignPackD"
+[[lean_lib]]
+name = "EdgeD"
+[[lean_lib]]
+name = "SwapD"
+[[lean_lib]]
+name = "SlepianD"
+[[lean_lib]]
+name = "RatioBoundD"
+[[lean_lib]]
+name = "SeparatedD"
+[[lean_lib]]
+name = "LimitD"
+[[lean_lib]]
+name = "TheoremD"
+[[lean_lib]]
+name = "SupportF"
+[[lean_lib]]
+name = "FormF"
+[[lean_lib]]
+name = "KernelF"
+[[lean_lib]]
+name = "ScaleF"
+[[lean_lib]]
+name = "TransferF"
+[[lean_lib]]
+name = "ReductionF"
+[[lean_lib]]
+name = "GridF"
+[[lean_lib]]
+name = "NumeratorF"
+[[lean_lib]]
+name = "DistanceF"
+[[lean_lib]]
+name = "CodeF"
+[[lean_lib]]
+name = "AlphabetF"
+[[lean_lib]]
+name = "EntropyF"
+[[lean_lib]]
+name = "PackingF"
+[[lean_lib]]
+name = "GaugeF"
+[[lean_lib]]
+name = "AffineF"
+[[lean_lib]]
+name = "RoundF"
+[[lean_lib]]
+name = "NetF"
+[[lean_lib]]
+name = "PointF"
+[[lean_lib]]
+name = "UpperEntropyF"
+[[lean_lib]]
+name = "UpperF"
+[[lean_lib]]
+name = "TheoremF"

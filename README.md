@@ -29,3 +29,4 @@ The private working repository, unrelated projects and internal development logs
 - [Sharp discretization of Lp norms](LpDiscretization-Lean/)
 - [Bohnenblust–Hille inequalities and arithmetic progressions](BH-Progressions-Lean/) — Theorems A and B; 47 modules and 519 declarations verified in Lean 4.19.0.
 - [Subexponential Bohnenblust–Hille inequalities on finite cyclic groups](CyclicBH-Lean/) — interaction order and total degree, Lean 4.32.0.
+- [Typical Bohnenblust–Hille Ratios](Typical-BH-Ratios-Lean/) — Theorems A through F, Lean 4.33.1.
