@@ -1,0 +1,5 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+'CyclicBH.cyclicInteraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicBH.cyclicTotalDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicBH.boundRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+6b6eb79ebf81cbffcfc978739abb11d2deb2188a0e1b142be46c6359b04382d6  CyclicBH_V07.lean
