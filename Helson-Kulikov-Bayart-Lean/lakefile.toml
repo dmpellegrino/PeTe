@@ -1,0 +1,1367 @@
+name = "helson_v19"
+defaultTargets = ["Helson", "Affinity", "Angular", "Means", "CircleMean", "DiskMap", "TestMean", "Area", "Change", "MeanBound", "Center", "Escape", "Invariance", "MaxCenter", "CommonSpin", "ScaleMajorant", "Gauss", "Overlap", "Interior", "Marginals", "Transfer", "LogWeight", "EntIntegrable", "ProductLog", "CompactDensity", "Ratio", "SwapCoord", "MarginalFormula", "SliceContinuous", "CorrelationDomain", "SectionFive", "PolynomialData", "DualBound", "DualHolder", "RadialPair", "RadialCorrelation", "AffinePower", "BoundaryWitness", "PolynomialWitness", "DiskSubmean", "SqrtAverage", "PolySlice", "SliceWeight", "SquareSlice", "CenteredMean", "MarginalStability", "CubicCut", "CutRadii", "CutSupport", "RadialCancel", "CutTaylor", "GapIntegration", "CutPoint", "LocalScale", "StabilityScale", "CenteredCut", "TwoCenters", "SecondPeak", "Separation", "RotationFromCuts", "LayerMass", "ClosedLayers", "CrossSign", "DiskValues", "LevelOrder", "LevelLimit", "RescaleLevels", "WeightedMean", "RealMean", "LayerBergman", "PositiveScale", "LevelApproximation", "PowerTangent", "IntegralSupport", "SmoothMarginal", "CrossMoment", "CrossCompare", "CrossIntegral", "LayerLogBase", "LayerLog", "LayerCut", "DistributionData", "LayerComparison", "CutInvariance", "DiskComparison", "AnalyticSlice", "AnalyticIntegral", "MarginalSupports", "JacClose", "SupportGap", "QuadraticReal", "PeakGrowth", "SupportSize", "UniformExpansion", "StabilityByLevels", "RegularizedStability", "QuotientIntegral", "MonotoneIntegral", "ClosedTailOrder", "LevelSlope", "DifferentialProfile", "FiberPolynomial", "FiberEntropy", "HeadLaw", "FiberBound", "JointStep", "JointDeficit", "AngleCons", "SpinBounds", "AngleSplit", "BoundedAverage", "PoissonAnalytic", "PoissonShift", "PoissonReproduce", "PoissonConvolution", "AngleProduct", "SpinSquare", "SpinSemigroup", "PointWitness", "PoissonSubmean", "RadialDecay", "RadialComparison", "PoissonPolynomial", "GeometryRotation", "ProfileRotation", "LaplaceMin", "DiskCapacity", "SobolevTails", "Variation", "VariationIncrement", "DualTail", "DualLayer", "EnergyCauchy", "DualCauchy", "DiskSobolev", "LevelSobolev", "VariationBand", "SmoothRamp", "RampFamily", "RampDerivative", "LeftSlope", "DiskIsoperimetry", "HarmonicReal", "CompactFlux", "DiskFlux", "BandFlux", "BandEnergy", "BandSlope", "BandLimit", "TruncatedTails", "CapacityProfile", "SmoothPair", "SmoothWitness", "SmoothIntegral", "SmoothC2", "LaplaceRules", "LaplacePositive", "LogBarrier", "WeightDeriv", "WeightLap", "SmoothPotential", "CapacityRotation", "SobolevRotation", "IsoperimetricRotation", "FluxComparison", "FluxGeometry", "RadialFlux", "SafeReciprocal", "DiskCalibration", "CheegerField", "CircleArea", "SharpCircle", "CompactCalibration", "FluxCutoff", "FluxLocal", "FluxJoin", "FluxHoles", "FluxPieces", "FluxLimit", "ComponentBlocks", "FluxRestriction", "BlockTransfer", "ConnectedLevels", "ConnectedRotation", "StripPrimitive", "StripIntegral", "StripParams", "StripBound", "StripSlice", "StripMass", "StripPerimeter", "StripRectangle", "StripTrace", "StripDerivative", "StripExterior", "StripSmooth", "StripTail", "StripArea", "StripConnected", "StripLimit", "StripProduct", "StripRamp", "StripBand", "StripBandTail", "StripLevel", "StripVariation", "StripSlopeLimit", "StripDegenerate", "HalfPlaneLevels", "StripInner", "StripSplit", "StripPartition", "HalfPlaneGeneral", "CayleyMap", "CayleyArea", "CayleySmooth", "CayleyCoords", "CayleyWeights", "CayleyTransfer", "DiskLevels", "DiskRotation", "LogKernel", "DegreeSymbol", "LogMultiplier", "LogTail", "LogCut", "MazurScalar", "MazurPoint", "MazurPair", "MazurEnergy", "MazurReverse", "AngleParameter", "SmallChange", "EnergyTime", "AngularMultiplier", "EscapeClock", "EscapeLayer", "EscapeMax", "EscapeLaw", "EscapeReject", "EscapeMask", "EscapeMass", "EscapeProduct", "OrbitKL", "OrbitReduction", "CoordinateTest", "FullTest", "SumTransfer", "IntegratedTest", "PolynomialTest", "RankBudget", "RankPoisson", "TestMass", "EscapeEstimate", "RadialMean", "EscapeCost", "EscapeRemainder", "StrongSupport", "LogSupport", "TailScalar", "TailIntegral", "TailBudget", "EscapeKL", "RejectionKL", "TorusEnergy", "Regularized", "PoissonModes", "PhaseEnergy", "BergmanSpectrum", "DiskBands", "RawPhase", "MeasurableSpin", "MeasurableBands", "CutEnergy", "RegularOperator", "IndicatorPair", "TensorSlice", "ProductCut", "BergmanCoordinate", "WeightedContraction", "JointLoss", "OrderedRegular", "JointTail", "BergmanTail", "MaskMass", "CrossCut", "CoordinateFamily", "FamilyTail", "CrossEnergy", "JointCommutation", "TimedCut", "ProjectionTime", "IntegratedBudget", "OuterLength", "WeightedRemainder", "SliceRotation", "EnergySums", "ProjectedEnergy", "ExceptionalTime", "ThreeCosts", "DepthCost", "ResidualMoment", "BoundedKernels", "RadialTime", "KernelEscape", "KernelTime", "RemainderTime", "TwoEnergies", "ConcreteKernel", "ConcreteRegular", "ConcreteSlice", "MazurRemainder", "SliceRemainder", "ConcreteBudget", "MarginalRemainder", "KernelInverse", "ResidualSplit", "Transport", "SliceSupport", "WeightedSlice", "OriginalResidual", "ProjectionBound", "PolynomialProjection", "KernelMotion", "KernelGain", "KernelTail", "RemainderDecay", "KernelConcentration", "KernelEarly", "PolynomialEarly", "InnerMass", "LocalMotion", "EarlyScale", "ClockEnvelope", "KernelUniform", "PolynomialKernel", "MazurInverseBound", "MazurHolder", "MazurSchwarz", "ClockDecay", "FractionalPoisson", "FractionalDecay", "FractionalSum", "LocalSlice", "RotationReduction", "KernelRatio", "LocalProduct", "OscillationMean", "RotationSplit", "LargeAngle", "BergmanAverage", "AverageControl", "LocalResidual", "PolynomialControl", "Empty60", "Energy60", "Entropy60", "ErrorBound60", "Loss60", "PartBound60", "Scalar60", "Multiplier60", "Subset60", "Partition60", "Absorption60", "Average60", "Chain61", "Mask61", "Slice61", "Normalize61", "SliceMass61", "Marginal61", "Orbit61", "Unscaled61", "Integrated61", "Transport62", "Pair62", "Gain62", "Cross62", "Transfer62", "Linear62", "Entropy62", "Decrease62", "Weighted62", "Jensen62", "RawLower62", "OrbitBound62", "MeanSymbol62", "Monomial62", "Operator62", "Averaged62", "Slope63", "Integrand63", "Power63", "Tilt63", "TiltDeriv63", "TiltBound63", "Path63", "PathCont63", "Pos63", "Compare63", "Major63", "Point63", "Differentiation63", "Growth63", "Endpoint63", "Compact64", "Direction64", "Torus64", "Coupling64", "Moment64", "Orthogonal64", "FinalMass64", "Boundary64", "Weighted64", "Haar64", "Parseval64", "Bare65", "BareCompare65", "BareDeriv65", "BareLimit65", "Contract65", "Partial65", "RadialIndex65", "SlicePoly65", "HaarSlice65", "SliceBound65", "Mean67", "Euler67", "Lower67", "Kwapien67", "Assemble67", "Upper67", "AngleEval68", "AngularZero68", "FluxPoint68", "Rotate68", "FluxIntegral68", "SpinZero68", "Stirling68", "Lower68", "Upper68", "Scale68", "Power69", "Moment69", "Round69", "Compare69", "Lower69", "Main69", "BayartUpper69", "BayartLower69", "Bayart69", "Symbol62", "Bound63"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+[[lean_lib]]
+name = "Helson"
+
+[[lean_lib]]
+name = "Affinity"
+
+[[lean_lib]]
+name = "Angular"
+
+[[lean_lib]]
+name = "Means"
+
+[[lean_lib]]
+name = "CircleMean"
+
+[[lean_lib]]
+name = "DiskMap"
+
+[[lean_lib]]
+name = "TestMean"
+
+[[lean_lib]]
+name = "Area"
+
+[[lean_lib]]
+name = "Change"
+
+[[lean_lib]]
+name = "MeanBound"
+
+[[lean_lib]]
+name = "Center"
+
+[[lean_lib]]
+name = "Escape"
+
+[[lean_lib]]
+name = "Invariance"
+
+[[lean_lib]]
+name = "MaxCenter"
+
+[[lean_lib]]
+name = "CommonSpin"
+
+[[lean_lib]]
+name = "ScaleMajorant"
+
+[[lean_lib]]
+name = "Gauss"
+
+[[lean_lib]]
+name = "Overlap"
+
+[[lean_lib]]
+name = "Interior"
+
+[[lean_lib]]
+name = "Marginals"
+
+[[lean_lib]]
+name = "Transfer"
+
+[[lean_lib]]
+name = "LogWeight"
+
+[[lean_lib]]
+name = "EntIntegrable"
+
+[[lean_lib]]
+name = "ProductLog"
+
+[[lean_lib]]
+name = "CompactDensity"
+
+[[lean_lib]]
+name = "Ratio"
+
+[[lean_lib]]
+name = "SwapCoord"
+
+[[lean_lib]]
+name = "MarginalFormula"
+
+[[lean_lib]]
+name = "SliceContinuous"
+
+[[lean_lib]]
+name = "CorrelationDomain"
+
+[[lean_lib]]
+name = "SectionFive"
+
+[[lean_lib]]
+name = "PolynomialData"
+
+[[lean_lib]]
+name = "DualBound"
+
+[[lean_lib]]
+name = "DualHolder"
+
+[[lean_lib]]
+name = "RadialPair"
+
+[[lean_lib]]
+name = "RadialCorrelation"
+
+[[lean_lib]]
+name = "AffinePower"
+
+[[lean_lib]]
+name = "BoundaryWitness"
+
+[[lean_lib]]
+name = "PolynomialWitness"
+
+[[lean_lib]]
+name = "DiskSubmean"
+
+[[lean_lib]]
+name = "SqrtAverage"
+
+[[lean_lib]]
+name = "PolySlice"
+
+[[lean_lib]]
+name = "SliceWeight"
+
+[[lean_lib]]
+name = "SquareSlice"
+
+[[lean_lib]]
+name = "CenteredMean"
+
+[[lean_lib]]
+name = "MarginalStability"
+
+[[lean_lib]]
+name = "CubicCut"
+
+[[lean_lib]]
+name = "CutRadii"
+
+[[lean_lib]]
+name = "CutSupport"
+
+[[lean_lib]]
+name = "RadialCancel"
+
+[[lean_lib]]
+name = "CutTaylor"
+
+[[lean_lib]]
+name = "GapIntegration"
+
+[[lean_lib]]
+name = "CutPoint"
+
+[[lean_lib]]
+name = "LocalScale"
+
+[[lean_lib]]
+name = "StabilityScale"
+
+[[lean_lib]]
+name = "CenteredCut"
+
+[[lean_lib]]
+name = "TwoCenters"
+
+[[lean_lib]]
+name = "SecondPeak"
+
+[[lean_lib]]
+name = "Separation"
+
+[[lean_lib]]
+name = "RotationFromCuts"
+
+[[lean_lib]]
+name = "CrossSign"
+
+[[lean_lib]]
+name = "CrossMoment"
+
+[[lean_lib]]
+name = "CrossCompare"
+
+[[lean_lib]]
+name = "CrossIntegral"
+
+[[lean_lib]]
+name = "DiskValues"
+
+[[lean_lib]]
+name = "LayerMass"
+
+[[lean_lib]]
+name = "LayerBergman"
+
+[[lean_lib]]
+name = "LayerLogBase"
+
+[[lean_lib]]
+name = "LayerLog"
+
+[[lean_lib]]
+name = "LayerCut"
+
+[[lean_lib]]
+name = "DistributionData"
+
+[[lean_lib]]
+name = "LayerComparison"
+
+[[lean_lib]]
+name = "LevelOrder"
+
+[[lean_lib]]
+name = "WeightedMean"
+
+[[lean_lib]]
+name = "RealMean"
+
+[[lean_lib]]
+name = "CutInvariance"
+
+[[lean_lib]]
+name = "DiskComparison"
+
+[[lean_lib]]
+name = "PowerTangent"
+
+[[lean_lib]]
+name = "IntegralSupport"
+
+[[lean_lib]]
+name = "AnalyticSlice"
+
+[[lean_lib]]
+name = "AnalyticIntegral"
+
+[[lean_lib]]
+name = "MarginalSupports"
+
+[[lean_lib]]
+name = "JacClose"
+
+[[lean_lib]]
+name = "SupportGap"
+
+[[lean_lib]]
+name = "QuadraticReal"
+
+[[lean_lib]]
+name = "PeakGrowth"
+
+[[lean_lib]]
+name = "SupportSize"
+
+[[lean_lib]]
+name = "UniformExpansion"
+
+[[lean_lib]]
+name = "StabilityByLevels"
+
+[[lean_lib]]
+name = "ClosedLayers"
+
+[[lean_lib]]
+name = "LevelLimit"
+
+[[lean_lib]]
+name = "RescaleLevels"
+
+[[lean_lib]]
+name = "PositiveScale"
+
+[[lean_lib]]
+name = "LevelApproximation"
+
+[[lean_lib]]
+name = "SmoothMarginal"
+
+[[lean_lib]]
+name = "RegularizedStability"
+
+[[lean_lib]]
+name = "QuotientIntegral"
+
+[[lean_lib]]
+name = "MonotoneIntegral"
+
+[[lean_lib]]
+name = "ClosedTailOrder"
+
+[[lean_lib]]
+name = "LevelSlope"
+
+[[lean_lib]]
+name = "DifferentialProfile"
+
+[[lean_lib]]
+name = "FiberPolynomial"
+
+[[lean_lib]]
+name = "FiberEntropy"
+
+[[lean_lib]]
+name = "HeadLaw"
+
+[[lean_lib]]
+name = "FiberBound"
+
+[[lean_lib]]
+name = "JointStep"
+
+[[lean_lib]]
+name = "JointDeficit"
+
+[[lean_lib]]
+name = "AngleCons"
+
+[[lean_lib]]
+name = "SpinBounds"
+
+[[lean_lib]]
+name = "AngleSplit"
+
+[[lean_lib]]
+name = "BoundedAverage"
+
+[[lean_lib]]
+name = "PoissonAnalytic"
+
+[[lean_lib]]
+name = "PoissonShift"
+
+[[lean_lib]]
+name = "PoissonReproduce"
+
+[[lean_lib]]
+name = "PoissonConvolution"
+
+[[lean_lib]]
+name = "AngleProduct"
+
+[[lean_lib]]
+name = "SpinSquare"
+
+[[lean_lib]]
+name = "SpinSemigroup"
+
+[[lean_lib]]
+name = "PointWitness"
+
+[[lean_lib]]
+name = "PoissonSubmean"
+
+[[lean_lib]]
+name = "RadialDecay"
+
+[[lean_lib]]
+name = "RadialComparison"
+
+[[lean_lib]]
+name = "PoissonPolynomial"
+
+[[lean_lib]]
+name = "GeometryRotation"
+
+[[lean_lib]]
+name = "ProfileRotation"
+
+[[lean_lib]]
+name = "LaplaceMin"
+
+[[lean_lib]]
+name = "DiskCapacity"
+
+[[lean_lib]]
+name = "SobolevTails"
+
+[[lean_lib]]
+name = "Variation"
+
+[[lean_lib]]
+name = "VariationIncrement"
+
+[[lean_lib]]
+name = "DualTail"
+
+[[lean_lib]]
+name = "DualLayer"
+
+[[lean_lib]]
+name = "EnergyCauchy"
+
+[[lean_lib]]
+name = "DualCauchy"
+
+[[lean_lib]]
+name = "DiskSobolev"
+
+[[lean_lib]]
+name = "LevelSobolev"
+
+[[lean_lib]]
+name = "VariationBand"
+
+[[lean_lib]]
+name = "SmoothRamp"
+
+[[lean_lib]]
+name = "RampFamily"
+
+[[lean_lib]]
+name = "RampDerivative"
+
+[[lean_lib]]
+name = "LeftSlope"
+
+[[lean_lib]]
+name = "DiskIsoperimetry"
+
+[[lean_lib]]
+name = "HarmonicReal"
+
+[[lean_lib]]
+name = "CompactFlux"
+
+[[lean_lib]]
+name = "DiskFlux"
+
+[[lean_lib]]
+name = "BandFlux"
+
+[[lean_lib]]
+name = "BandEnergy"
+
+[[lean_lib]]
+name = "BandSlope"
+
+[[lean_lib]]
+name = "BandLimit"
+
+[[lean_lib]]
+name = "TruncatedTails"
+
+[[lean_lib]]
+name = "CapacityProfile"
+
+[[lean_lib]]
+name = "SmoothPair"
+
+[[lean_lib]]
+name = "SmoothWitness"
+
+[[lean_lib]]
+name = "SmoothIntegral"
+
+[[lean_lib]]
+name = "SmoothC2"
+
+[[lean_lib]]
+name = "LaplaceRules"
+
+[[lean_lib]]
+name = "LaplacePositive"
+
+[[lean_lib]]
+name = "LogBarrier"
+
+[[lean_lib]]
+name = "WeightDeriv"
+
+[[lean_lib]]
+name = "WeightLap"
+
+[[lean_lib]]
+name = "SmoothPotential"
+
+[[lean_lib]]
+name = "CapacityRotation"
+
+[[lean_lib]]
+name = "SobolevRotation"
+
+[[lean_lib]]
+name = "IsoperimetricRotation"
+
+[[lean_lib]]
+name = "FluxComparison"
+
+[[lean_lib]]
+name = "FluxGeometry"
+
+[[lean_lib]]
+name = "RadialFlux"
+
+[[lean_lib]]
+name = "SafeReciprocal"
+
+[[lean_lib]]
+name = "DiskCalibration"
+
+[[lean_lib]]
+name = "CheegerField"
+
+[[lean_lib]]
+name = "CircleArea"
+
+[[lean_lib]]
+name = "SharpCircle"
+
+[[lean_lib]]
+name = "CompactCalibration"
+
+[[lean_lib]]
+name = "FluxCutoff"
+
+[[lean_lib]]
+name = "FluxLocal"
+
+[[lean_lib]]
+name = "FluxJoin"
+
+[[lean_lib]]
+name = "FluxHoles"
+
+[[lean_lib]]
+name = "FluxPieces"
+
+[[lean_lib]]
+name = "FluxLimit"
+
+[[lean_lib]]
+name = "ComponentBlocks"
+
+[[lean_lib]]
+name = "FluxRestriction"
+
+[[lean_lib]]
+name = "BlockTransfer"
+
+[[lean_lib]]
+name = "ConnectedLevels"
+
+[[lean_lib]]
+name = "ConnectedRotation"
+
+[[lean_lib]]
+name = "StripPrimitive"
+
+[[lean_lib]]
+name = "StripIntegral"
+
+[[lean_lib]]
+name = "StripParams"
+
+[[lean_lib]]
+name = "StripBound"
+
+[[lean_lib]]
+name = "StripSlice"
+
+[[lean_lib]]
+name = "StripMass"
+
+[[lean_lib]]
+name = "StripPerimeter"
+
+[[lean_lib]]
+name = "StripRectangle"
+
+[[lean_lib]]
+name = "StripTrace"
+
+[[lean_lib]]
+name = "StripDerivative"
+
+[[lean_lib]]
+name = "StripExterior"
+
+[[lean_lib]]
+name = "StripSmooth"
+
+[[lean_lib]]
+name = "StripTail"
+
+[[lean_lib]]
+name = "StripArea"
+
+[[lean_lib]]
+name = "StripConnected"
+
+[[lean_lib]]
+name = "StripLimit"
+
+[[lean_lib]]
+name = "StripProduct"
+
+[[lean_lib]]
+name = "StripRamp"
+
+[[lean_lib]]
+name = "StripBand"
+
+[[lean_lib]]
+name = "StripBandTail"
+
+[[lean_lib]]
+name = "StripLevel"
+
+[[lean_lib]]
+name = "StripVariation"
+
+[[lean_lib]]
+name = "StripSlopeLimit"
+
+[[lean_lib]]
+name = "StripDegenerate"
+
+[[lean_lib]]
+name = "HalfPlaneLevels"
+
+[[lean_lib]]
+name = "StripInner"
+
+[[lean_lib]]
+name = "StripSplit"
+
+[[lean_lib]]
+name = "StripPartition"
+
+[[lean_lib]]
+name = "HalfPlaneGeneral"
+
+[[lean_lib]]
+name = "CayleyMap"
+
+[[lean_lib]]
+name = "CayleyArea"
+
+[[lean_lib]]
+name = "CayleySmooth"
+
+[[lean_lib]]
+name = "CayleyCoords"
+
+[[lean_lib]]
+name = "CayleyWeights"
+
+[[lean_lib]]
+name = "CayleyTransfer"
+
+[[lean_lib]]
+name = "DiskLevels"
+
+[[lean_lib]]
+name = "DiskRotation"
+
+[[lean_lib]]
+name = "LogKernel"
+
+[[lean_lib]]
+name = "DegreeSymbol"
+
+[[lean_lib]]
+name = "LogMultiplier"
+
+[[lean_lib]]
+name = "LogTail"
+
+[[lean_lib]]
+name = "LogCut"
+
+[[lean_lib]]
+name = "MazurScalar"
+
+[[lean_lib]]
+name = "MazurPoint"
+
+[[lean_lib]]
+name = "MazurPair"
+
+[[lean_lib]]
+name = "MazurEnergy"
+
+[[lean_lib]]
+name = "MazurReverse"
+
+[[lean_lib]]
+name = "AngleParameter"
+
+[[lean_lib]]
+name = "SmallChange"
+
+[[lean_lib]]
+name = "EnergyTime"
+
+[[lean_lib]]
+name = "AngularMultiplier"
+
+[[lean_lib]]
+name = "EscapeClock"
+
+[[lean_lib]]
+name = "EscapeLayer"
+
+[[lean_lib]]
+name = "EscapeMax"
+
+[[lean_lib]]
+name = "EscapeLaw"
+
+[[lean_lib]]
+name = "EscapeReject"
+
+[[lean_lib]]
+name = "EscapeMask"
+
+[[lean_lib]]
+name = "EscapeMass"
+
+[[lean_lib]]
+name = "EscapeProduct"
+
+[[lean_lib]]
+name = "OrbitKL"
+
+[[lean_lib]]
+name = "OrbitReduction"
+
+[[lean_lib]]
+name = "CoordinateTest"
+
+[[lean_lib]]
+name = "FullTest"
+
+[[lean_lib]]
+name = "SumTransfer"
+
+[[lean_lib]]
+name = "IntegratedTest"
+
+[[lean_lib]]
+name = "PolynomialTest"
+
+[[lean_lib]]
+name = "RankBudget"
+
+[[lean_lib]]
+name = "RankPoisson"
+
+[[lean_lib]]
+name = "TestMass"
+
+[[lean_lib]]
+name = "EscapeEstimate"
+
+[[lean_lib]]
+name = "RadialMean"
+
+[[lean_lib]]
+name = "EscapeCost"
+
+[[lean_lib]]
+name = "EscapeRemainder"
+
+[[lean_lib]]
+name = "StrongSupport"
+
+[[lean_lib]]
+name = "LogSupport"
+
+[[lean_lib]]
+name = "TailScalar"
+
+[[lean_lib]]
+name = "TailIntegral"
+
+[[lean_lib]]
+name = "TailBudget"
+
+[[lean_lib]]
+name = "EscapeKL"
+
+[[lean_lib]]
+name = "RejectionKL"
+
+[[lean_lib]]
+name = "TorusEnergy"
+
+[[lean_lib]]
+name = "Regularized"
+
+[[lean_lib]]
+name = "PoissonModes"
+
+[[lean_lib]]
+name = "PhaseEnergy"
+
+[[lean_lib]]
+name = "BergmanSpectrum"
+
+[[lean_lib]]
+name = "DiskBands"
+
+[[lean_lib]]
+name = "RawPhase"
+
+[[lean_lib]]
+name = "MeasurableSpin"
+
+[[lean_lib]]
+name = "MeasurableBands"
+
+[[lean_lib]]
+name = "CutEnergy"
+
+[[lean_lib]]
+name = "RegularOperator"
+
+[[lean_lib]]
+name = "IndicatorPair"
+
+[[lean_lib]]
+name = "TensorSlice"
+
+[[lean_lib]]
+name = "ProductCut"
+
+[[lean_lib]]
+name = "BergmanCoordinate"
+
+[[lean_lib]]
+name = "WeightedContraction"
+
+[[lean_lib]]
+name = "JointLoss"
+
+[[lean_lib]]
+name = "OrderedRegular"
+
+[[lean_lib]]
+name = "JointTail"
+
+[[lean_lib]]
+name = "BergmanTail"
+
+[[lean_lib]]
+name = "MaskMass"
+
+[[lean_lib]]
+name = "CrossCut"
+
+[[lean_lib]]
+name = "CoordinateFamily"
+
+[[lean_lib]]
+name = "FamilyTail"
+
+[[lean_lib]]
+name = "CrossEnergy"
+
+[[lean_lib]]
+name = "JointCommutation"
+
+[[lean_lib]]
+name = "TimedCut"
+
+[[lean_lib]]
+name = "ProjectionTime"
+
+[[lean_lib]]
+name = "IntegratedBudget"
+
+[[lean_lib]]
+name = "OuterLength"
+
+[[lean_lib]]
+name = "WeightedRemainder"
+
+[[lean_lib]]
+name = "SliceRotation"
+
+[[lean_lib]]
+name = "EnergySums"
+
+[[lean_lib]]
+name = "ProjectedEnergy"
+
+[[lean_lib]]
+name = "ExceptionalTime"
+
+[[lean_lib]]
+name = "ThreeCosts"
+
+[[lean_lib]]
+name = "DepthCost"
+
+[[lean_lib]]
+name = "ResidualMoment"
+
+[[lean_lib]]
+name = "BoundedKernels"
+
+[[lean_lib]]
+name = "RadialTime"
+
+[[lean_lib]]
+name = "KernelEscape"
+
+[[lean_lib]]
+name = "KernelTime"
+
+[[lean_lib]]
+name = "RemainderTime"
+
+[[lean_lib]]
+name = "TwoEnergies"
+
+[[lean_lib]]
+name = "ConcreteKernel"
+
+[[lean_lib]]
+name = "ConcreteRegular"
+
+[[lean_lib]]
+name = "ConcreteSlice"
+
+[[lean_lib]]
+name = "MazurRemainder"
+
+[[lean_lib]]
+name = "SliceRemainder"
+
+[[lean_lib]]
+name = "ConcreteBudget"
+
+[[lean_lib]]
+name = "MarginalRemainder"
+
+[[lean_lib]]
+name = "KernelInverse"
+
+[[lean_lib]]
+name = "ResidualSplit"
+
+[[lean_lib]]
+name = "Transport"
+
+[[lean_lib]]
+name = "SliceSupport"
+
+[[lean_lib]]
+name = "WeightedSlice"
+
+[[lean_lib]]
+name = "OriginalResidual"
+
+[[lean_lib]]
+name = "ProjectionBound"
+
+[[lean_lib]]
+name = "PolynomialProjection"
+
+[[lean_lib]]
+name = "KernelMotion"
+
+[[lean_lib]]
+name = "KernelGain"
+
+[[lean_lib]]
+name = "KernelTail"
+
+[[lean_lib]]
+name = "RemainderDecay"
+
+[[lean_lib]]
+name = "KernelConcentration"
+
+[[lean_lib]]
+name = "KernelEarly"
+
+[[lean_lib]]
+name = "PolynomialEarly"
+
+[[lean_lib]]
+name = "InnerMass"
+
+[[lean_lib]]
+name = "LocalMotion"
+
+[[lean_lib]]
+name = "EarlyScale"
+
+[[lean_lib]]
+name = "ClockEnvelope"
+
+[[lean_lib]]
+name = "KernelUniform"
+
+[[lean_lib]]
+name = "PolynomialKernel"
+
+[[lean_lib]]
+name = "MazurInverseBound"
+
+[[lean_lib]]
+name = "MazurHolder"
+
+[[lean_lib]]
+name = "MazurSchwarz"
+
+[[lean_lib]]
+name = "ClockDecay"
+
+[[lean_lib]]
+name = "FractionalPoisson"
+
+[[lean_lib]]
+name = "FractionalDecay"
+
+[[lean_lib]]
+name = "FractionalSum"
+
+[[lean_lib]]
+name = "LocalSlice"
+
+[[lean_lib]]
+name = "RotationReduction"
+
+[[lean_lib]]
+name = "KernelRatio"
+
+[[lean_lib]]
+name = "LocalProduct"
+
+[[lean_lib]]
+name = "OscillationMean"
+
+[[lean_lib]]
+name = "RotationSplit"
+
+[[lean_lib]]
+name = "LargeAngle"
+
+[[lean_lib]]
+name = "BergmanAverage"
+
+[[lean_lib]]
+name = "AverageControl"
+
+[[lean_lib]]
+name = "LocalResidual"
+
+[[lean_lib]]
+name = "PolynomialControl"
+
+[[lean_lib]]
+name = "Empty60"
+
+[[lean_lib]]
+name = "Energy60"
+
+[[lean_lib]]
+name = "Entropy60"
+
+[[lean_lib]]
+name = "ErrorBound60"
+
+[[lean_lib]]
+name = "Loss60"
+
+[[lean_lib]]
+name = "PartBound60"
+
+[[lean_lib]]
+name = "Scalar60"
+
+[[lean_lib]]
+name = "Multiplier60"
+
+[[lean_lib]]
+name = "Subset60"
+
+[[lean_lib]]
+name = "Partition60"
+
+[[lean_lib]]
+name = "Absorption60"
+
+[[lean_lib]]
+name = "Average60"
+
+[[lean_lib]]
+name = "Chain61"
+
+[[lean_lib]]
+name = "Mask61"
+
+[[lean_lib]]
+name = "Slice61"
+
+[[lean_lib]]
+name = "Normalize61"
+
+[[lean_lib]]
+name = "SliceMass61"
+
+[[lean_lib]]
+name = "Marginal61"
+
+[[lean_lib]]
+name = "Orbit61"
+
+[[lean_lib]]
+name = "Unscaled61"
+
+[[lean_lib]]
+name = "Integrated61"
+
+[[lean_lib]]
+name = "Transport62"
+
+[[lean_lib]]
+name = "Pair62"
+
+[[lean_lib]]
+name = "Gain62"
+
+[[lean_lib]]
+name = "Cross62"
+
+[[lean_lib]]
+name = "Transfer62"
+
+[[lean_lib]]
+name = "Linear62"
+
+[[lean_lib]]
+name = "Entropy62"
+
+[[lean_lib]]
+name = "Decrease62"
+
+[[lean_lib]]
+name = "Weighted62"
+
+[[lean_lib]]
+name = "Jensen62"
+
+[[lean_lib]]
+name = "RawLower62"
+
+[[lean_lib]]
+name = "OrbitBound62"
+
+[[lean_lib]]
+name = "MeanSymbol62"
+
+[[lean_lib]]
+name = "Monomial62"
+
+[[lean_lib]]
+name = "Operator62"
+
+[[lean_lib]]
+name = "Averaged62"
+
+[[lean_lib]]
+name = "Slope63"
+
+[[lean_lib]]
+name = "Integrand63"
+
+[[lean_lib]]
+name = "Power63"
+
+[[lean_lib]]
+name = "Tilt63"
+
+[[lean_lib]]
+name = "TiltDeriv63"
+
+[[lean_lib]]
+name = "TiltBound63"
+
+[[lean_lib]]
+name = "Path63"
+
+[[lean_lib]]
+name = "PathCont63"
+
+[[lean_lib]]
+name = "Pos63"
+
+[[lean_lib]]
+name = "Compare63"
+
+[[lean_lib]]
+name = "Major63"
+
+[[lean_lib]]
+name = "Point63"
+
+[[lean_lib]]
+name = "Differentiation63"
+
+[[lean_lib]]
+name = "Growth63"
+
+[[lean_lib]]
+name = "Endpoint63"
+
+[[lean_lib]]
+name = "Compact64"
+
+[[lean_lib]]
+name = "Direction64"
+
+[[lean_lib]]
+name = "Torus64"
+
+[[lean_lib]]
+name = "Coupling64"
+
+[[lean_lib]]
+name = "Moment64"
+
+[[lean_lib]]
+name = "Orthogonal64"
+
+[[lean_lib]]
+name = "FinalMass64"
+
+[[lean_lib]]
+name = "Boundary64"
+
+[[lean_lib]]
+name = "Weighted64"
+
+[[lean_lib]]
+name = "Haar64"
+
+[[lean_lib]]
+name = "Parseval64"
+
+[[lean_lib]]
+name = "Bare65"
+
+[[lean_lib]]
+name = "BareCompare65"
+
+[[lean_lib]]
+name = "BareDeriv65"
+
+[[lean_lib]]
+name = "BareLimit65"
+
+[[lean_lib]]
+name = "Contract65"
+
+[[lean_lib]]
+name = "Partial65"
+
+[[lean_lib]]
+name = "RadialIndex65"
+
+[[lean_lib]]
+name = "SlicePoly65"
+
+[[lean_lib]]
+name = "HaarSlice65"
+
+[[lean_lib]]
+name = "SliceBound65"
+
+[[lean_lib]]
+name = "Mean67"
+
+[[lean_lib]]
+name = "Euler67"
+
+[[lean_lib]]
+name = "Lower67"
+
+[[lean_lib]]
+name = "Kwapien67"
+
+[[lean_lib]]
+name = "Assemble67"
+
+[[lean_lib]]
+name = "Upper67"
+
+[[lean_lib]]
+name = "AngleEval68"
+
+[[lean_lib]]
+name = "AngularZero68"
+
+[[lean_lib]]
+name = "FluxPoint68"
+
+[[lean_lib]]
+name = "Rotate68"
+
+[[lean_lib]]
+name = "FluxIntegral68"
+
+[[lean_lib]]
+name = "SpinZero68"
+
+[[lean_lib]]
+name = "Stirling68"
+
+[[lean_lib]]
+name = "Lower68"
+
+[[lean_lib]]
+name = "Upper68"
+
+[[lean_lib]]
+name = "Scale68"
+
+[[lean_lib]]
+name = "Power69"
+
+[[lean_lib]]
+name = "Moment69"
+
+[[lean_lib]]
+name = "Round69"
+
+[[lean_lib]]
+name = "Compare69"
+
+[[lean_lib]]
+name = "Lower69"
+
+[[lean_lib]]
+name = "Main69"
+
+[[lean_lib]]
+name = "BayartUpper69"
+
+[[lean_lib]]
+name = "BayartLower69"
+
+[[lean_lib]]
+name = "Bayart69"
+
+[[lean_lib]]
+name = "Symbol62"
+
+[[lean_lib]]
+name = "Bound63"
