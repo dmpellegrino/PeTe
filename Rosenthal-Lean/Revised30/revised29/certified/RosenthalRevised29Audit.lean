@@ -1,0 +1,13 @@
+import RosWeightedMainV48
+import RosWeightedLogGap
+import RosWeightedIndependentCorollary
+import RosWeightedGeomCorollaryFinal
+import RosWeightedSymmetricBasisSectionSize
+
+#print axioms RosenthalV48Main
+#print axioms RosWeighted.RosenthalV48TheoremA_minimum
+#print axioms RosWeighted.RosenthalRevised29Corollary61
+#print axioms RosWeighted.RosenthalRevised29_independent_conditional
+#print axioms RosWeighted.independent_model_of_norm_comparison
+#print axioms RosWeighted.RosenthalV48GeomCorollary
+#print axioms RosWeighted.RosenthalV48SymmetricBasis_corollary

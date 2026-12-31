@@ -1,0 +1,2 @@
+'RosIndependentTransferCore.coefficientMap_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosIndependentTransferCore.normalized_span_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]

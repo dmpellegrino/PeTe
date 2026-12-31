@@ -1,0 +1,20 @@
+RosLogGapAux.lean:108:76: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+RosLogGapAux.lean:108:76: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+RosLogGapAux.lean:142:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RosLogGapAux.lean:216:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RosLogGapAux.lean:282:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RosLogGapAux.lean:296:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RosLogGapAux.lean:332:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RosLogGap.weight_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosLogGap.target_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosLogGap.weights_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosLogGap.symmetric_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosLogGap.lower_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosLogGap.upper_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+RosWeightedLogGapCost.lean:12:0: warning: automatically included section variable(s) unused in theorem 'RosWeighted.logGapWeights_nonneg':
+  [Fact (1 ≤ p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ p)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+RosWeightedLogGapCost.lean:15:0: warning: automatically included section variable(s) unused in theorem 'RosWeighted.logGapWeights_le_one':
+  [Fact (1 ≤ p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ p)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+RosWeightedLogGapCost.lean:18:0: warning: automatically included section variable(s) unused in theorem 'RosWeighted.logGapWeights_antitone':
+  [Fact (1 ≤ p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ p)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+RosWeightedLogGapCost.lean:23:0: warning: automatically included section variable(s) unused in theorem 'RosWeighted.logGap_costAt':
+  [Fact (1 ≤ p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ p)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+RosWeightedLogGapCost.lean:39:0: warning: automatically included section variable(s) unused in theorem 'RosWeighted.logGap_F_le_cutoff':
+  [Fact (1 ≤ p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ p)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'RosWeighted.logGap_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.logGap_prefix_F' depends on axioms: [propext, Classical.choice, Quot.sound]

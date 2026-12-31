@@ -1,0 +1,1 @@
+'RosIndependentMomentCore.mixed_product_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]

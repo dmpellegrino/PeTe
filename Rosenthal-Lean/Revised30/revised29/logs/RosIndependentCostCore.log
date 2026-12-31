@@ -1,0 +1,10 @@
+RosIndependentCostCore.lean:36:0: warning: automatically included section variable(s) unused in theorem 'RosIndependentCostCore.F_le_cutoff':
+  [Fact (1 ≤ p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (1 ≤ p)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+RosIndependentCostCore.lean:73:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RosIndependentCostCore.F_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosIndependentCostCore.F_le_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosIndependentCostCore.F_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

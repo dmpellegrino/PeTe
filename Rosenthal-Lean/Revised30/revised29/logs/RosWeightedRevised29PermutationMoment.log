@@ -1,0 +1,2 @@
+'RosWeighted.revised29_permutation_bounded_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.revised29_permutation_weighted_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]

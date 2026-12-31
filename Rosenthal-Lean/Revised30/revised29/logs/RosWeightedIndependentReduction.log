@@ -1,0 +1,3 @@
+'RosWeighted.independent_F_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.independent_X_eq_zero_of_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.independent_corollary_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+RosIndependentTransferCore.lean:53:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RosIndependentTransferCore.lean:75:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RosIndependentTransferCore.to_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosIndependentTransferCore.from_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosIndependentTransferCore.cost_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosIndependentTransferCore.least_dimension_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

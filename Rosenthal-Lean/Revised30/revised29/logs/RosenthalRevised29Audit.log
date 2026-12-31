@@ -1,0 +1,7 @@
+'RosenthalV48Main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.RosenthalV48TheoremA_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.RosenthalRevised29Corollary61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.RosenthalRevised29_independent_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.independent_model_of_norm_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.RosenthalV48GeomCorollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.RosenthalV48SymmetricBasis_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]

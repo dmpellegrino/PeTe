@@ -1,0 +1,3 @@
+'RosWeighted.logGap_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.logGap_prefix_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosWeighted.RosenthalRevised29Corollary61' depends on axioms: [propext, Classical.choice, Quot.sound]

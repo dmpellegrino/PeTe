@@ -1,0 +1,10 @@
+RosenthalRevised29SymmetricAux.lean:42:18: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+RosenthalRevised29SymmetricAux.lean:42:45: warning: unused variable `hω`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'RosenthalRevised29SymmetricAux.sumPower_compare_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosenthalRevised29SymmetricAux.clippedWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+RosenthalRevised29SymmetricAux.lean:126:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RosenthalRevised29SymmetricAux.sectionCost_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RosenthalRevised29SymmetricAux.symmetric_lower_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

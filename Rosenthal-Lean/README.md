@@ -2,6 +2,10 @@
 
 Daniel M. Pellegrino and Eduardo V. Teixeira.
 
+**Latest certificate: [Revised30 (checkpoint 21)](Revised30/README.md).** Theorems A and B and all four corollaries are covered, with the three classical inputs explicitly identified. See the [terminal axiom audit](Revised30/revised29/logs/RosenthalRevised29Audit.log) and reproduction instructions. The public preprint is [arXiv:2612.01974](https://arxiv.org/abs/2612.01974).
+
+## Historical checkpoint
+
 Companion to [arXiv:2612.01974v2](https://arxiv.org/abs/2612.01974v2) (19 pages, revised 29 December 2026). This directory contains the unchanged 286-module weighted-space checkpoint (V48, checkpoint 19), with the following correspondence to the published statements:
 
 | Article v2 | Lean declarations |
