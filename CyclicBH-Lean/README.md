@@ -90,3 +90,44 @@ Reproduction: use the same Lean version as V08, run `lake build`, and
 then `lake env lean -DwarningAsError=true AuditV09.lean`. Local verification
 uses direct Lean invocations with the Mathlib dependencies on LEAN_PATH.
 The V09 audit and source checksums are in `verification_V09.txt`.
+
+## V10 checkpoint (2026-12-31)
+
+V10 is additive to V07–V09. Its new entry point is `CyclicBH_V10.lean`.
+It adds 59 public named theorems and lemmas (215 audited in total).
+
+* **BohrBinomialV10**, **BohrAsymptoticV10**, and **BohrRegimesV10**:
+  prove the joint binomial asymptotic (6.9) by an elementary finite
+  estimate; formalize the joint radius asymptotic (6.7) and both regimes
+  of Corollary 6.3 including (6.10), without additional hypotheses.
+  Combined with V09, the statements in Section 6 are certified.
+* **RecurrenceV10**: exact Bernstein coefficient estimate
+  (Lemma 3.5) and exact mixed-polarization estimate (Lemma 3.6) in the
+  unnormalized binomial coefficient convention used by the V07
+  `polar` construction. The loss is exactly choose(2*d,2*m).
+* **OrbitV10**: actual permutation orbit cardinalities for tuples in
+  which only the dummy symbol may repeat, exact factorial ratio,
+  and mixed-coefficient bound (3.37) for concatenated blocks satisfying
+  this condition.
+* **PottsV10**: positive normalized product kernel, exact Fourier
+  multiplier (3.3), Parseval and noise-energy estimate, real-to-complex
+  domination, conversion from complete-graph log-Sobolev parameter to
+  gamma, and exact Corollaries 3.2–3.3 / block-row estimate (4.6–4.8)
+  conditional on the sharp real hypercontractivity input stated as
+  `RealPottsHC`. No assertion of the classical sharp log-Sobolev
+  theorem or Gross's implication is introduced as an axiom.
+* **BleiOverlapV10**: weighted Hölder allowing zero weights/marginals
+  and interpolation for overlapping projections conditional on the
+  generalized fiber-product (Finner) inequality.
+
+The main remaining work for the sharper assertion of Theorem A is the
+full overlapping-cover inequality, the sharp real hypercontractive
+input and the integration of all exact ingredients into Proposition
+4.3. The sharp recurrence remains an explicit hypothesis of the V09
+asymptotic reduction, not an artificially introduced axiom.
+
+Reproduction: with the existing Lean/Mathlib toolchain, run
+`lake build` and then `lake env lean -DwarningAsError=true AuditV10.lean`.
+Local verification compiled each new module directly with the existing
+Mathlib cache and ran the joint audit. See `verification_V10.txt` for
+the complete audit and source checksums.

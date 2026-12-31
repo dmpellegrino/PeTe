@@ -1,6 +1,6 @@
 name = "CyclicBH"
-version = "0.3.0"
-defaultTargets = ["CyclicBH_V09"]
+version = "0.4.0"
+defaultTargets = ["CyclicBH_V10"]
 
 [[lean_lib]]
 name = "CyclicBH_V07"
@@ -63,3 +63,27 @@ name = "SharpLimitV09"
 
 [[lean_lib]]
 name = "CyclicBH_V09"
+
+[[lean_lib]]
+name = "BohrBinomialV10"
+
+[[lean_lib]]
+name = "BohrAsymptoticV10"
+
+[[lean_lib]]
+name = "BohrRegimesV10"
+
+[[lean_lib]]
+name = "PottsV10"
+
+[[lean_lib]]
+name = "OrbitV10"
+
+[[lean_lib]]
+name = "BleiOverlapV10"
+
+[[lean_lib]]
+name = "RecurrenceV10"
+
+[[lean_lib]]
+name = "CyclicBH_V10"
