@@ -1,0 +1,3 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+'APSS.pitt_probabilistic_clm' depends on axioms: [propext, Classical.choice, Quot.sound]
+2370c7c1ac405d11e71755ff7fac4fe57d9ea0f9860f616d8927dd1114ad6089  infinite/APSS_PittCLM.lean

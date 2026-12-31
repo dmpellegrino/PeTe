@@ -1,0 +1,9 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+../../sharpness/APSS_TheoremASharpnessQOne.lean:68:19: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../sharpness/APSS_TheoremASharpnessQOne.lean:68:19: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'APSS.theoremA_sharp_qone' depends on axioms: [propext, Classical.choice, Quot.sound]
+65e72f81e2bc4b6e389ec9e763fc120e4ced197c8d6754eabde553357a151bac  sharpness/APSS_TheoremASharpnessQOne.lean

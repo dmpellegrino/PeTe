@@ -1,0 +1,8 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+../../sharpness/APSS_TheoremASharpnessAssembly.lean:78:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'APSS.theoremA_sharp_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_sparse_normalized_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_sparse_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+9ae1e01570dc179edd46392e0fa00776aa6bcce85b3bbcd1d30234d1c0863790  sharpness/APSS_TheoremASharpnessAssembly.lean

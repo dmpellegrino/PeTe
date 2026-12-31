@@ -1,0 +1,34 @@
+import APSSFormalization
+import APSS_TheoremAFiniteComplete
+import APSS_TheoremAInfinityOne
+import APSS_TheoremAInfinityUpper
+import APSS_TheoremASharpnessAssembly
+import APSS_TheoremASharpnessQOne
+import APSS_TheoremASharpnessInfinity
+import APSS_TheoremASharpnessCorner
+import APSS_PittCLM
+import APSS_PittGaussianCompact
+import APSS_PittTheoremDCompact
+import APSS_PittSharpness
+
+#print axioms APSS.theoremA_sharp_finite
+#print axioms APSS.theoremA_sharp_qone
+#print axioms APSS.theoremA_sharp_infinity
+#print axioms APSS.theoremA_sharp_corner
+#print axioms APSS.pitt_probabilistic_clm
+#print axioms APSS.pitt_diag_exists_compact_clm
+#print axioms APSS.pitt_diag_gaussian_no_clm
+#print axioms APSS.theoremB_all_exponents
+#print axioms APSS.theoremC_all_exponents_actual
+#print axioms APSS.theoremC_all_exponents_failure_probability_one
+
+#print axioms APSS.pitt_classical_compact
+#print axioms APSS.pitt_probabilistic_compact
+#print axioms APSS.theoremD_sharp
+#print axioms APSS.pitt_gaussian_preserves_bounded_iff
+#print axioms APSS.pitt_gaussian_preserves_compact_iff
+
+#print axioms APSS.theoremA_finite_complete
+#print axioms APSS.theoremA_qone
+#print axioms APSS.theoremA_infinity_upper
+#print axioms APSS.theoremA_infinity_one

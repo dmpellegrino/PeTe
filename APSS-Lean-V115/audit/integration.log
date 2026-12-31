@@ -1,0 +1,37 @@
+Lean 4.32.0, Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997; baseline PeTe 5bbf0d2680b171de330486b1b18ed988cb722078.
+info: APSSFormalization.lean:14:0: 'APSS.theoremB_all_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: APSSFormalization.lean:15:0: 'APSS.theoremC_all_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: APSSFormalization.lean:16:0: 'APSS.theoremC_all_exponents_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: APSSFormalization.lean:17:0: 'APSS.theoremC_all_exponents_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: APSSFormalization.lean:18:0: 'APSS.theoremC_all_exponents_failure_probability_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: APSSFormalization.lean:19:0: 'APSS.APSSActualMatrixBound_norm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3483 jobs).
+../../integrated/APSS_TheoremAInfinityUpper.lean:29:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../integrated/APSS_TheoremAInfinityUpper.lean:36:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'APSS.theoremA_infinity_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremA_sharp_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremA_sharp_qone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremA_sharp_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremA_sharp_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_probabilistic_clm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_diag_exists_compact_clm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_diag_gaussian_no_clm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremB_all_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremC_all_exponents_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremC_all_exponents_failure_probability_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_classical_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_probabilistic_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremD_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_gaussian_preserves_bounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_gaussian_preserves_compact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremA_finite_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremA_qone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremA_infinity_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.theoremA_infinity_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+e467bbd78a1a2457f8783043c643a575f988c66d223e6b9a4b8a4942286b3b3b  integrated/APSSV115Verified.lean
+
+Aggregate compile: success.

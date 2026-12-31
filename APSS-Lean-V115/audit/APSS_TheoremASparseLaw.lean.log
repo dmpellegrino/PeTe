@@ -1,0 +1,8 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+'APSS.sharpSparse_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharpSparse_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharpSparse_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharpSparseProduct_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharpSparseProduct_integral_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharpSparseExactlyOne_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+d5215f32428327d171c004411bb587153f3fdcc487466bc9f712316d77951d10  sharpness/APSS_TheoremASparseLaw.lean

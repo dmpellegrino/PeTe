@@ -1,0 +1,16 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+../../sharpness/APSS_TheoremASharpnessArithmetic.lean:53:5: warning: Variable name `hx` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../sharpness/APSS_TheoremASharpnessArithmetic.lean:104:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'APSS.sharp_power_bound_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_from_two_power_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_bernoulli_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_exactly_one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_sparse_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_sparse_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+087eae10c25ca18dd006c685caf8e004333117db8fc5616997a105c7b77816c3  sharpness/APSS_TheoremASharpnessArithmetic.lean

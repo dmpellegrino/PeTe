@@ -1,0 +1,10 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+../../sharpness/APSS_TheoremASharpnessOperator.lean:37:44: warning: Variable name `ha` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'APSS.sharp_operator_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_operator_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_operator_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+7e06957f9cf6a37b4306a88498d44fe053f55862ee32dcd7e2fb3d9a22c8cf73  sharpness/APSS_TheoremASharpnessOperator.lean

@@ -1,0 +1,7 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+'APSS.sharp_sparse_dense_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_integrable_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_integral_event_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_sparse_exactly_one_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharp_sparse_diagonal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+748ae1f704f4ec44ce5d666621a4493670973b4f336be73a1f6a01902f65756d  sharpness/APSS_TheoremASharpnessExpectation.lean

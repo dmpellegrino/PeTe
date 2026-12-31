@@ -1,0 +1,5 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+'APSS.sharp_finite_power_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharpDiagonal_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.sharpDense_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+7728d4a9a939bb353dcbd8d8f9c4958d82923e0773256cbbf877a6933128240a  sharpness/APSS_TheoremASharpnessMatrices.lean

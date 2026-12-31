@@ -1,0 +1,34 @@
+Lean 4.32.0, Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+../../dsharp/APSS_PittSharpnessSign.lean:71:8: warning: 'congr 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../dsharp/APSS_PittSharpnessSign.lean:116:32: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../dsharp/APSS_PittSharpnessSign.lean:116:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../dsharp/APSS_PittSharpnessSign.lean:68:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../dsharp/APSS_PittSharpnessSign.lean:72:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../dsharp/APSS_PittSharpnessSign.lean:72:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../dsharp/APSS_PittSharpnessSign.lean:111:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../dsharp/APSS_PittSharpnessSign.lean:116:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'APSS.pittSignValue_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pittSignMatrix_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+8d8e9d93580e9ce699e13dec8402fc237f0909cc989a661cde6e790d6d73f2d1  dsharp/APSS_PittSharpnessSign.lean

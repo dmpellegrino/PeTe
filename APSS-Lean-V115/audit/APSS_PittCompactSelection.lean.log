@@ -1,0 +1,14 @@
+Lean 4.32.0, Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997.
+../../pittcompact/APSS_PittCompactSelection.lean:40:81: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../pittcompact/APSS_PittCompactSelection.lean:52:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'APSS.pitt_finite_head_uniform_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_noncompact_next_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+eff0f5784733c546e8c18e031e1eef053be45e9147badad0bfe5d3a66971777c  pittcompact/APSS_PittCompactSelection.lean

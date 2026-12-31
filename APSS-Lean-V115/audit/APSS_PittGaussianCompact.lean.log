@@ -1,0 +1,36 @@
+Lean 4.32.0; Mathlib pinned to 81a5d257c8e410db227a6665ed08f64fea08e997.
+../../gaussian/APSS_PittGaussianCompact.lean:54:8: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+../../gaussian/APSS_PittGaussianCompact.lean:59:23: warning: This simp argument is unused:
+  lp.single_apply_self
+
+Hint: Omit it from the simp argument list.
+  simp [l̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵_̵s̵e̵l̵f̵,̵mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../gaussian/APSS_PittGaussianCompact.lean:60:14: warning: This simp argument is unused:
+  lp.single_apply_ne _ _ _ hij
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵l̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵_̵n̵e̵ ̵_̵ ̵_̵ ̵_̵ ̵h̵i̵j̵,̵h̵i̵j̵]̵s̲i̲m̲p̲ ̲[̲h̲i̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../gaussian/APSS_PittGaussianCompact.lean:105:36: warning: This simp argument is unused:
+  lp.single_apply_self
+
+Hint: Omit it from the simp argument list.
+  simp [pittDiagMatrix,̵l̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵_̵s̵e̵l̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../gaussian/APSS_PittGaussianCompact.lean:106:29: warning: This simp argument is unused:
+  lp.single_apply_ne _ _ _ h
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵i̵t̵t̵D̵i̵a̵g̵M̵a̵t̵r̵i̵x̵,̵h̵,̵l̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵_̵n̵e̵ ̵_̵ ̵_̵ ̵_̵[̲p̲i̲t̲t̲D̲i̲a̲g̲M̲a̲t̲r̲i̲x̲,̲ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../gaussian/APSS_PittGaussianCompact.lean:96:2: warning: Try this: intro ω hω h
+'APSS.pitt_diag_exists_compact_clm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_diag_gaussian_no_clm' depends on axioms: [propext, Classical.choice, Quot.sound]
+f2c08565aa48271d5c77f3bd93b1475aa3f91c6fa5d80f2ef8fa50101538a01f  gaussian/APSS_PittGaussianCompact.lean

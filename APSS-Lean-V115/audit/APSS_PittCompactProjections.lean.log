@@ -1,0 +1,16 @@
+Lean 4.32.0, Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997.
+../../pittcompact/APSS_PittCompactProjections.lean:22:23: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+../../pittcompact/APSS_PittCompactProjections.lean:44:23: warning: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+../../pittcompact/APSS_PittCompactProjections.lean:60:24: warning: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+../../pittcompact/APSS_PittCompactProjections.lean:90:26: warning: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+'APSS.pittProj_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APSS.pitt_compact_of_uniform_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+3cf8a837685fbad697de8f5d46fba2cad817ef89d2b4480ab576867a922284e5  pittcompact/APSS_PittCompactProjections.lean
