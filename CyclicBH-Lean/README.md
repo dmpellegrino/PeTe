@@ -61,3 +61,32 @@ with precompiled Mathlib and its dependencies on LEAN_PATH. Every source
 module was compiled with `-DwarningAsError=true` and the resulting modules
 were used for the joint audit. The full audit output and checksums are
 included in `verification_V08.txt`.
+
+## V09 checkpoint (2026-12-31)
+
+This checkpoint follows the statements in arXiv:2608.05366v2, particularly
+Sections 4–6. All V07 and V08 source files and their audit records remain
+unchanged. The new entry point is `CyclicBH_V09.lean`.
+
+* **LayerCounting**, **HomogeneousBohr**, **SidonRadius**, and
+  **SidonEquivalence**: exact layer cardinality, optimal BH–Hölder lower
+  estimate (including degree one), the actual supremum definition of the
+  homogeneous Bohr radius and its identity with the inverse d-th root of
+  the Sidon constant (6.1–6.3).
+* **RandomSigns**, **FourierSynthesis**, and **LayerRandomSigns**: finite
+  exponential-moment proof of Lemma 6.1 and the random-sign upper estimate
+  for the exact interaction Bohr radius. Together with the lower estimate,
+  this gives the two finite inequalities (6.5).
+* **SharpConstantV09** and **SharpLimitV09**: certify the numerical bounds
+  in Lemma 4.7 needed for the upper estimate, the eventual admissibility
+  of the rounded split, the coarse exponential bound for the optimal BH
+  constants, and the precise constants c_2 and c_q. Theorem A's sharp
+  asymptotic bound follows in Lean **conditional on the exact recurrence
+  of Proposition 4.3**, which is an explicit hypothesis, not an axiom.
+  The sharp recurrence itself, and the joint asymptotics (6.7) and
+  Corollary 6.3, are not yet certified.
+
+Reproduction: use the same Lean version as V08, run `lake build`, and
+then `lake env lean -DwarningAsError=true AuditV09.lean`. Local verification
+uses direct Lean invocations with the Mathlib dependencies on LEAN_PATH.
+The V09 audit and source checksums are in `verification_V09.txt`.

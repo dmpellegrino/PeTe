@@ -1,6 +1,6 @@
 name = "CyclicBH"
-version = "0.2.0"
-defaultTargets = ["CyclicBH_V08"]
+version = "0.3.0"
+defaultTargets = ["CyclicBH_V09"]
 
 [[lean_lib]]
 name = "CyclicBH_V07"
@@ -33,3 +33,33 @@ name = "IntegrationExtension"
 
 [[lean_lib]]
 name = "CyclicBH_V08"
+
+[[lean_lib]]
+name = "LayerCounting"
+
+[[lean_lib]]
+name = "HomogeneousBohr"
+
+[[lean_lib]]
+name = "SidonRadius"
+
+[[lean_lib]]
+name = "SidonEquivalence"
+
+[[lean_lib]]
+name = "RandomSigns"
+
+[[lean_lib]]
+name = "FourierSynthesis"
+
+[[lean_lib]]
+name = "LayerRandomSigns"
+
+[[lean_lib]]
+name = "SharpConstantV09"
+
+[[lean_lib]]
+name = "SharpLimitV09"
+
+[[lean_lib]]
+name = "CyclicBH_V09"
