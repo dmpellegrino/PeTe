@@ -1,6 +1,6 @@
 name = "CyclicBH"
-version = "0.5.0"
-defaultTargets = ["CyclicBH_V11"]
+version = "0.6.0"
+defaultTargets = ["CyclicBH_V12"]
 
 [[lean_lib]]
 name = "CyclicBH_V07"
@@ -120,3 +120,39 @@ name = "SharpConsequencesV11"
 
 [[lean_lib]]
 name = "CyclicBH_V11"
+
+[[lean_lib]]
+name = "BernoulliConstantV12"
+
+[[lean_lib]]
+name = "BernoulliLSV12"
+
+[[lean_lib]]
+name = "GrossChainV12"
+
+[[lean_lib]]
+name = "GrossV12"
+
+[[lean_lib]]
+name = "GrossNoiseRangeV12"
+
+[[lean_lib]]
+name = "GrossTheoremAV12"
+
+[[lean_lib]]
+name = "LSReductionV12"
+
+[[lean_lib]]
+name = "LSGroupingV12"
+
+[[lean_lib]]
+name = "LSScalingV12"
+
+[[lean_lib]]
+name = "SharpLSV12"
+
+[[lean_lib]]
+name = "FinalConsequencesV12"
+
+[[lean_lib]]
+name = "CyclicBH_V12"

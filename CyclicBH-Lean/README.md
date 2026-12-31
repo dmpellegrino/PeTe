@@ -179,3 +179,50 @@ propext, Classical.choice, Quot.sound or no axioms. No sorry or
 artificial axioms are used. See `verification_V11.txt`.
 A reproducible Lake target is also provided; a fresh Lake build was
 not executed in this environment.
+
+## V12 checkpoint (2026-12-31): main results completed
+
+The missing sharp one-site HC input of V11 is now proved in Lean.
+V12 contains an unconditional proof of **Theorem A for every q >= 2**
+with the exact published leading coefficient and logarithmic remainder,
+and the dimension-free total-degree conclusion of Corollary 1.1.
+It adds 46 public named theorem/lemma declarations (328 total audited).
+All preceding proof modules and their verification records are preserved.
+
+* **BernoulliConstantV12**, **BernoulliLSV12**: the two-point
+  log-Sobolev inequality with its sharp coefficient, including asymmetric
+  weights, zero entries by continuity, and the equal-weight limit.
+  The coefficient is bounded by 4 gamma_q for an empirical nontrivial
+  split of a uniform q-point law.
+* **LSReductionV12**, **LSGroupingV12**, **LSScalingV12**: compact sphere
+  maximization, Lagrange multipliers, reduction to at most two values by
+  strict convexity, exact empirical Bernoulli entropy and variance,
+  followed by homogeneous rescaling to general real vectors.
+* **GrossChainV12**, **GrossV12**, **GrossNoiseRangeV12**: the scalar
+  Dirichlet form chain inequality and Gross differentiation argument for
+  the one-site noise semigroup with the varying exponent, extension by
+  continuity to nonnegative functions that may vanish, and tensorization
+  to all dimensions and the whole permissible noise interval.
+* **SharpLSV12**: integrates the above results to certify the sharp
+  complete-graph inequality `uniformLSI_sharp`, the full real Potts
+  estimate `sharpRealPottsHC`, exact Proposition 4.3
+  `optimalUniformBH_sharpRecurrence`, and `cyclicBH_TheoremA`.
+  None of these has an auxiliary log-Sobolev or hypercontractivity
+  hypothesis.
+* **FinalConsequencesV12**: complex hypercontractivity, Corollary 3.2,
+  Proposition 4.6 and the total-degree consequence
+  `cyclicBH_Corollary_1_1`, without external analytic assumptions.
+
+Together with the unconditional Section 6 results in V09–V10, the
+principal mathematical statements of the article are now certified.
+The formalization is not a line-by-line reproduction of the manuscript:
+for example, the analytic input cited in Appendix A has been proved
+directly, and some intermediate estimates use alternate finite proofs.
+
+All V12 modules and the aggregator `CyclicBH_V12.lean` compiled directly
+with Lean 4.32.0, the existing Mathlib cache, and
+`-DwarningAsError=true`. Joint `AuditV12.lean` reports only propext,
+Classical.choice, Quot.sound, or no axioms. The proof of Theorem A has
+no sorry or artificial axiom. The full audit and checksums are in
+`verification_V12.txt`. A fresh Lake build was not executed locally;
+the Lake entry point is updated to V12.
