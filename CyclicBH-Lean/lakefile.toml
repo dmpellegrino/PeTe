@@ -1,6 +1,6 @@
 name = "CyclicBH"
-version = "0.4.0"
-defaultTargets = ["CyclicBH_V10"]
+version = "0.5.0"
+defaultTargets = ["CyclicBH_V11"]
 
 [[lean_lib]]
 name = "CyclicBH_V07"
@@ -87,3 +87,36 @@ name = "RecurrenceV10"
 
 [[lean_lib]]
 name = "CyclicBH_V10"
+
+[[lean_lib]]
+name = "BleiFinnerV11"
+
+[[lean_lib]]
+name = "HypercontractiveV11"
+
+[[lean_lib]]
+name = "BinaryPottsV11"
+
+[[lean_lib]]
+name = "PottsVarianceV11"
+
+[[lean_lib]]
+name = "SharpRecurrenceV11"
+
+[[lean_lib]]
+name = "DegreeOneV11"
+
+[[lean_lib]]
+name = "EndpointV11"
+
+[[lean_lib]]
+name = "BinaryEndpointV11"
+
+[[lean_lib]]
+name = "BinaryTheoremAV11"
+
+[[lean_lib]]
+name = "SharpConsequencesV11"
+
+[[lean_lib]]
+name = "CyclicBH_V11"

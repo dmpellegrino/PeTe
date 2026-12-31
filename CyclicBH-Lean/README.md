@@ -131,3 +131,51 @@ Reproduction: with the existing Lean/Mathlib toolchain, run
 Local verification compiled each new module directly with the existing
 Mathlib cache and ran the joint audit. See `verification_V10.txt` for
 the complete audit and source checksums.
+
+## V11 checkpoint (2026-12-31)
+
+V11 extends V10 without modifying any earlier proof modules. It adds 67
+public named theorem/lemma declarations, all compiled and audited (282
+in the joint audit). The entry point is `CyclicBH_V11.lean`.
+
+* **BleiFinnerV11**: full normalized and unnormalized Finner inequality
+  by coordinate induction, the uniform subset covering identity, and
+  the geometric-mean and powered forms of the overlapping Blei
+  inequality (Lemma 3.4), without hypotheses beyond the finite setup.
+* **HypercontractiveV11**: general finite-kernel tensorization, with the
+  exact probability normalization; the single-site estimate implies
+  real Potts hypercontractivity in every finite dimension.
+* **BinaryPottsV11**: the sharp real binary hypercontractive inequality
+  for all 1 < p <= 2, including the scalar calculus proof.
+* **SharpRecurrenceV11**: canonical sorted padded supports, injective
+  row/column compression and the exact recurrence of Proposition 4.3
+  throughout 2 <= m <= d, conditional *only* on sharp real Potts HC.
+  The full overlapping Blei and exact mixed polarization are proved.
+  Theorem A is derived under that classical input alone.
+* **DegreeOneV11**: Lemma 4.4, with the stronger elementary bound
+  1 + 4(q-1) in place of 1 + 2 pi(q-1).
+* **EndpointV11**, **BinaryEndpointV11**: exact endpoint interpolation
+  and coarse recurrence of Lemma 4.5 and Proposition 4.6, conditional
+  on real HC at p=3/2 in general and unconditional for q=2.
+* **BinaryTheoremAV11**: Theorem A including the leading constant 2
+  and announced remainder is fully certified for q=2.
+* **PottsVarianceV11**, **SharpConsequencesV11**: the remaining sharp
+  HC input for general q is equivalently a scalar inequality over q
+  nonnegative values, namely mean(g)^2 + rho^2 Var(g) <=
+  mean(g^p)^(2/p), at rho=(p-1)^gamma_q. Theorem A is proved conditional
+  on exactly this one-site inequality at the BH exponents. The
+  total-degree consequence uses the actual optimal uniform constant.
+
+For q >= 3 the sharp one-site inequality is NOT claimed to be
+formalized. The paper-specific recurrence, asymptotic calculation,
+and tensorization no longer contain unresolved steps. Section 6 and
+the non-sharp dimension-free subexponential result for arbitrary q
+remain unconditional from earlier checkpoints.
+
+Verification: direct compilation of all V11 modules and the entry
+point using the existing Lean 4.32.0/Mathlib cache with
+`-DwarningAsError=true`; the joint `AuditV11.lean` reports only
+propext, Classical.choice, Quot.sound or no axioms. No sorry or
+artificial axioms are used. See `verification_V11.txt`.
+A reproducible Lake target is also provided; a fresh Lake build was
+not executed in this environment.
