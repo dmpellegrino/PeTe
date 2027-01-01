@@ -6,11 +6,17 @@ The main theorem is `ArithmeticMeans.theoremA` in `ArithmeticMeans.lean`.
 The file uses zero-based indexing. Tail x y means y is the conjugate mean of x, and C x is the arithmetic mean. The predicate Attains uses a nonzero nonnegative x and equality of the two norms with the sharp factor. bestConstant_spec gives leastness in the equivalent p-th power formulation.
 
 ## Verification
-Lean 4.32.0 and the Mathlib commit in lakefile.toml. With the pinned toolchain run lake update, lake exe cache get, then lake build. Run lake env lean ArithmeticMeans.lean for the axiom audit. The included axioms.txt records direct Lean verification against that Mathlib checkout. All 304 theorem audits use only propext, Classical.choice and Quot.sound.
+Lean 4.32.0 and the Mathlib commit in lakefile.toml. With the pinned toolchain run lake update, lake exe cache get, then lake build. Run `lake env lean ArithmeticMeans.lean` and `lake env lean Mesh.lean` for the axiom audit. The included axioms.txt records direct Lean verification against that Mathlib checkout. All 313 theorem audits use only propext, Classical.choice and Quot.sound.
 
 ## Proof guide
 
-Theorem 6.2 gives the finite-support error bound (`approximation11`). The subsequent mesh and series truncation estimates in the manuscript are separate analytic calculations and are outside the scope of this Lean verification.
+### Finite approximation (Section 6, manuscript V52)
+
+- Lemma 6.1 and Theorem 6.2 use formula13, finite_attainment13 and approximation11 in ArithmeticMeans.lean.
+- Corollary 6.3 is certifiedApproximation51 in Mesh.lean. The suffix 51 tracks the draft that motivated this module. nodesFinite51 verifies finiteness of the admissible grid, normalizedMax51 normalizes a maximizer, mesh51 proves the one-sided rounding estimate, and step51, zetaTail51 and truncate51 bound truncation of the output after L entries. gridMax51 proves existence of the finite maximum and bounds the two errors. The final theorem combines these estimates with approximation11. It concerns exact real arithmetic. Floating-point rounding and the decimal enclosure of the critical exponent are outside this audit.
+- Proposition 6.4 follows from the finite-support perturbation results below.
+
+### Transition and attainment
 - theoremA_first and unique_phase_boundary establish the transition.
 - station12, adjacent12 and splice12 supply the maximizing controls and admissibility. prefix_limit12 and bellman_eq_V12 identify the Bellman value under the level condition verified at critical.
 - bellman_critical12 supplies the premise of critical_strict11. critical_original12 and subcritical_original exclude equality at and below the transition.
