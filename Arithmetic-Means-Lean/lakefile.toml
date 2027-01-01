@@ -1,8 +1,11 @@
 name = "arithmeticMeans"
-defaultTargets = ["ArithmeticMeans"]
+defaultTargets = ["ArithmeticMeans", "Mesh"]
 
 [[lean_lib]]
 name = "ArithmeticMeans"
+
+[[lean_lib]]
+name = "Mesh"
 
 [[require]]
 name = "mathlib"
