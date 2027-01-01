@@ -1,14 +1,16 @@
-# Arithmetic and conjugate means — V14
+# Arithmetic and conjugate means
 
 Daniel Núñez-Alarcón and Daniel M. Pellegrino. [arXiv:2612.17777](https://arxiv.org/abs/2612.17777).
 
-The main result of manuscript V15 is ArithmeticMeans.theoremA in ArithmeticMeans.lean.
+The main theorem is `ArithmeticMeans.theoremA` in `ArithmeticMeans.lean`.
 The file uses zero-based indexing. Tail x y means y is the conjugate mean of x, and C x is the arithmetic mean. The predicate Attains uses a nonzero nonnegative x and equality of the two norms with the sharp factor. bestConstant_spec gives leastness in the equivalent p-th power formulation.
 
 ## Verification
 Lean 4.32.0 and the Mathlib commit in lakefile.toml. With the pinned toolchain run lake update, lake exe cache get, then lake build. Run lake env lean ArithmeticMeans.lean for the axiom audit. The included axioms.txt records direct Lean verification against that Mathlib checkout. All 304 theorem audits use only propext, Classical.choice and Quot.sound.
 
 ## Proof guide
+
+Theorem 6.2 gives the finite-support error bound (`approximation11`). The subsequent mesh and series truncation estimates in the manuscript are separate analytic calculations and are outside the scope of this Lean verification.
 - theoremA_first and unique_phase_boundary establish the transition.
 - station12, adjacent12 and splice12 supply the maximizing controls and admissibility. prefix_limit12 and bellman_eq_V12 identify the Bellman value under the level condition verified at critical.
 - bellman_critical12 supplies the premise of critical_strict11. critical_original12 and subcritical_original exclude equality at and below the transition.
@@ -19,7 +21,7 @@ Lean 4.32.0 and the Mathlib commit in lakefile.toml. With the pinned toolchain r
 - formula13 and mass13 give the numerator and denominator for finite support. finite_attainment13, restricted_mono13 and restricted_limit13 give attainment, monotonicity and convergence for the finite best constants in p-th powers.
 - improve13 constructs a block perturbation. quotient_gain13 proves strict improvement of the norm quotient with finite support. restricted_one13, restricted_strict13 and strict_zeta13 prove the comparison with the zeta series.
 
-## Scalar recurrence and asymptotic equivalent in V15
+## Scalar recurrence and asymptotic equivalent
 
 For the manuscript coefficients d_{n,N} and e_{n,N}, set i = n-1 and m = N-n. Evaluate rec14 p a m i with a = barrierC p and a = barrierB p, respectively. In particular the first coefficient uses m = N-1, so m+2 = N+1 in the error bounds.
 
