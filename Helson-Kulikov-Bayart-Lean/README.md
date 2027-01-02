@@ -8,6 +8,8 @@ The Lean 4.19.0 sources implement the V69 formalization. The recorded audit (`ve
 - `Helson.helson69` (`Main69.lean`): Corollary 1.1.
 - `Helson.bayart69` (`Bayart69.lean`): Corollary 1.2 for homogeneous polynomials, q = 2.
 
+In manuscript revision V69, Theorem A and Corollaries 1.1 and 1.2 retain the statements listed above. The manuscript and the Lean development are versioned independently. The formal proofs may differ from the proofs in the paper.
+
 The remaining extensions to general even q, total degree, and Dirichlet polynomials are not claimed to be in this formalization.
 
 ## Reproduction
